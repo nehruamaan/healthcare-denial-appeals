@@ -1,0 +1,16 @@
+{
+ "case_id": "LF-09",
+ "policy_key": "aetna.cpb0743",
+ "payer": "Aetna",
+ "policy_id": "CPB 0743",
+ "pathway": "lumbar_fusion",
+ "request_date": "2026-10-12",
+ "patient_id": "25494748-602d-a952-32c2-3cb41ab13b0e",
+ "kind": "test",
+ "denial_reason": "The HbA1c requirement for diabetic members has not been met.",
+ "service": [
+  "22630",
+  "Lumbar interbody fusion"
+ ],
+ "lob": "Commercial"
+}

@@ -1,0 +1,246 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Pedro Rico; MRN SYN-6275deb4; date of birth 1988-05-07; age 38; sex M; chart date 2026-10-06.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1989-04-22",
+  "text": "Active problem: History of seizure (situation), since 1989-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1989-04-22",
+  "text": "Active problem: Seizure disorder (disorder), since 1989-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1997-03-13",
+  "text": "Active problem: Chronic sinusitis (disorder), since 1997-03-13.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2006-07-08",
+  "text": "Active problem: Lack of access to transportation (finding), since 2006-07-08.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2006-07-08",
+  "text": "Active problem: Received higher education (finding), since 2006-07-08.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2006-07-29",
+  "text": "Active problem: Loss of teeth (disorder), since 2006-07-29.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2007-07-14",
+  "text": "Active problem: Transport problem (finding), since 2007-07-14.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2013-02-11",
+  "text": "Active problem: Sepsis (disorder), since 2013-02-11.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2014-02-03",
+  "text": "Active problem: Chronic neck pain (finding), since 2014-02-03.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2014-02-03",
+  "text": "Active problem: Chronic low back pain (finding), since 2014-02-03.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2014-02-03",
+  "text": "Active problem: Chronic pain (finding), since 2014-02-03.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "problem",
+  "date": "2014-07-26",
+  "text": "Active problem: Refugee (person), since 2014-07-26.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "problem",
+  "date": "2020-08-29",
+  "text": "Active problem: Social isolation (finding), since 2020-08-29.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "problem",
+  "date": "2024-09-21",
+  "text": "Active problem: Medication review due (situation), since 2024-09-21.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "problem",
+  "date": "2026-10-03",
+  "text": "Active problem: Not in labor force (finding), since 2026-10-03.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "medication",
+  "date": "2026-10-03",
+  "text": "Active medication: Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet, started 2026-10-03.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "medication",
+  "date": "2014-03-20",
+  "text": "Active medication: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, started 2014-03-20.",
+  "tags": []
+ },
+ {
+  "id": "C19",
+  "kind": "medication",
+  "date": "2026-10-03",
+  "text": "Active medication: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet], started 2026-10-03.",
+  "tags": []
+ },
+ {
+  "id": "C20",
+  "kind": "medication",
+  "date": "2026-10-03",
+  "text": "Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-10-03.",
+  "tags": []
+ },
+ {
+  "id": "C21",
+  "kind": "vital",
+  "date": "2026-10-03",
+  "text": "Systolic blood pressure: 144 mmHg on 2026-10-03.",
+  "tags": []
+ },
+ {
+  "id": "C22",
+  "kind": "vital",
+  "date": "2026-10-03",
+  "text": "Diastolic blood pressure: 89 mmHg on 2026-10-03.",
+  "tags": []
+ },
+ {
+  "id": "C23",
+  "kind": "vital",
+  "date": "2026-10-03",
+  "text": "Height: 174 cm on 2026-10-03.",
+  "tags": []
+ },
+ {
+  "id": "C24",
+  "kind": "social",
+  "date": "2026-10-03",
+  "text": "Tobacco smoking status: Ex-smoker (finding) (recorded 2026-10-03).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-08-27",
+  "text": "Sleep study report (sleep_study) 2026-08-27 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-27",
+  "text": "Home sleep apnea test (type III portable monitor), one night, technically adequate recording of 6 hours. Patient: Pedro Rico, 38-year-old man.",
+  "tags": [
+   "sleep_test_type"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-27",
+  "text": "Respiratory event index (AHI) 5.0 events per hour. Lowest oxygen saturation 88%. No significant central events.",
+  "tags": [
+   "ahi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-27",
+  "text": "Interpretation: obstructive sleep apnea, mild range.",
+  "tags": []
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-11",
+  "text": "Sleep medicine clinic note (clinic_note) 2026-09-11 Dr. A. Rahman",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-11",
+  "text": "Reports excessive daytime sleepiness, Epworth Sleepiness Scale 12/24, unrefreshing sleep and poor concentration at work.",
+  "tags": [
+   "osa_symptoms"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-11",
+  "text": "No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.",
+  "tags": [
+   "cardiovascular_disease"
+  ]
+ },
+ {
+  "id": "D02.p3",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-11",
+  "text": "Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the home sleep test dated 2026-08-27.",
+  "tags": []
+ }
+]

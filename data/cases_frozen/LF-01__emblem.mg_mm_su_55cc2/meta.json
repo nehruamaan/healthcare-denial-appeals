@@ -1,0 +1,16 @@
+{
+ "case_id": "LF-01",
+ "policy_key": "emblem.mg_mm_su_55cc2",
+ "payer": "EmblemHealth",
+ "policy_id": "MG.MM.SU.55cC2",
+ "pathway": "lumbar_fusion",
+ "request_date": "2026-10-25",
+ "patient_id": "4f3413dc-f81f-72b8-ecb7-15075da90e07",
+ "kind": "test",
+ "denial_reason": "The Cobb angle does not meet the criteria for fusion for scoliosis.",
+ "service": [
+  "22630",
+  "Lumbar interbody fusion"
+ ],
+ "lob": "Commercial"
+}

@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-10",
+ "policy_key": "independenthealth.m20140724001",
+ "payer": "Independent Health",
+ "policy_id": "M20140724001",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-24",
+ "patient_id": "060aa7a8-9653-5ae4-1b0a-29e4d7c175bd",
+ "kind": "test",
+ "denial_reason": "No behavioral health evaluation within 3 months of the request was submitted.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial (large group)"
+}

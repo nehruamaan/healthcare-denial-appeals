@@ -1,0 +1,22 @@
+SYNTHETIC PATIENT CHART, case SL-07 (all content is synthetic; no real patient data)
+[C01] Patient Florencia Pagan; MRN SYN-7c913488; date of birth 1971-10-02; age 55; sex F; chart date 2026-10-11.
+[C02] Active problem: Received higher education (finding), since 1989-11-25.
+[C03] Active problem: Past pregnancy history of miscarriage (situation), since 2002-09-04.
+[C04] Active problem: Prediabetes (finding), since 2017-10-21.
+[C05] Active problem: Anemia (disorder), since 2017-10-21.
+[C06] Active problem: Refugee (person), since 2021-10-02.
+[C07] Active problem: Full-time employment (finding), since 2023-10-14.
+[C08] Systolic blood pressure: 100 mmHg on 2026-10-31.
+[C09] Diastolic blood pressure: 80 mmHg on 2026-10-31.
+[C10] Height: 166 cm on 2026-10-31.
+[C11] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-10-31).
+
+[D01] DOCUMENT: CPAP compliance download, 30-day period | date 2026-10-04 | author DME supplier
+[D01.p1] Report period: 2026-09-04 to 2026-10-04 (30 consecutive days), device auto-CPAP, serial redacted.
+[D01.p2] Percent of nights with device use: 72%. Average usage 4.5 hours per night of use.
+[D01.p3] Residual AHI on therapy 2.5 events per hour; leak within acceptable range.
+
+[D02] DOCUMENT: Sleep medicine 90-day follow-up | date 2026-10-06 | author Dr. P. Banerjee
+[D02.p1] Initial 90-day CPAP trial completed. Baseline AHI was 18 events per hour; residual AHI on device is now low, an improvement.
+[D02.p2] Daytime sleepiness and morning headaches have resolved; patient reports feeling rested.
+[D02.p3] Plan: request continuation of CPAP coverage after the 90-day trial.

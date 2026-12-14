@@ -1,0 +1,29 @@
+SYNTHETIC PATIENT CHART, case LF-09 (all content is synthetic; no real patient data)
+[C01] Patient Earline Kuvalis; MRN SYN-25494748; date of birth 1979-07-28; age 47; sex F; chart date 2026-10-12.
+[C02] Active problem: Educated to high school level (finding), since 1997-09-20.
+[C03] Active problem: Diabetes mellitus type 2 (disorder), since 2021-08-07.
+[C04] Active problem: Hypertriglyceridemia (disorder), since 2022-08-13.
+[C05] Active problem: Hyperglycemia (disorder), since 2022-08-13.
+[C06] Active problem: Metabolic syndrome X (disorder), since 2022-08-13.
+[C07] Active problem: Full-time employment (finding), since 2025-04-19.
+[C08] Active problem: Neuropathy due to type 2 diabetes mellitus (disorder), since 2025-04-19.
+[C09] Active problem: Past pregnancy history of miscarriage (situation), since 2026-02-14.
+[C10] Active problem: Limited social contact (finding), since 2026-09-05.
+[C11] Active problem: Stress (finding), since 2026-09-05.
+[C12] Active medication: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet, started 2026-09-05.
+[C13] Systolic blood pressure: 113 mmHg on 2026-09-05.
+[C14] Diastolic blood pressure: 72 mmHg on 2026-09-05.
+[C15] Height: 163 cm on 2026-09-05.
+[C16] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-09-05).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-22 | author Dr. A. Rahman
+[D01.p1] Earline Kuvalis, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Type 2 diabetes. HbA1c 7.2% drawn 2026-09-28, two weeks before this visit. No weakness or cauda equina signs, so no urgent surgical indication.
+[D01.p4] Neurogenic claudication with leg pain on walking and significant functional impairment. 4 months of conservative care: in-person physical therapy plus NSAIDs, within the past year. No weakness or cauda equina signs.
+
+[D02] DOCUMENT: MRI lumbar spine and flexion-extension radiographs | date 2026-09-04 | author Radiology
+[D02.p1] Degenerative spondylolisthesis, Meyerding grade II, L4 on L5, with 5 mm of translation on flexion-extension films. Moderate to severe central canal stenosis at L4-L5 on MRI.
+
+[D03] DOCUMENT: Physical therapy discharge summary | date 2026-09-17 | author Physical therapist
+[D03.p1] In-person physical therapy over 4 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.

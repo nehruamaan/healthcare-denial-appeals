@@ -1,0 +1,35 @@
+SYNTHETIC PATIENT CHART, case LF-07 (all content is synthetic; no real patient data)
+[C01] Patient Anja Reinger; MRN SYN-fa14931f; date of birth 1975-04-11; age 51; sex F; chart date 2026-10-10.
+[C02] Active problem: Chronic sinusitis (disorder), since 1988-11-07.
+[C03] Active problem: Received higher education (finding), since 1993-06-04.
+[C04] Active problem: Essential hypertension (disorder), since 2003-06-20.
+[C05] Active problem: Prediabetes (finding), since 2004-06-25.
+[C06] Active problem: Anemia (disorder), since 2004-06-25.
+[C07] Active problem: Full-time employment (finding), since 2011-08-05.
+[C08] Active problem: Past pregnancy history of miscarriage (situation), since 2011-12-03.
+[C09] Active problem: Chronic neck pain (finding), since 2014-02-02.
+[C10] Active problem: Chronic pain (finding), since 2014-02-02.
+[C11] Active problem: Localized  primary osteoarthritis of the hand (disorder), since 2018-10-23.
+[C12] Active problem: Loss of teeth (disorder), since 2022-10-28.
+[C13] Active problem: Medication review due (situation), since 2026-10-30.
+[C14] Active medication: Acetaminophen 325 MG Oral Tablet [Tylenol], started 2026-10-30.
+[C15] Active medication: Hydrochlorothiazide 25 MG Oral Tablet, started 2026-10-30.
+[C16] Active medication: Naproxen sodium 220 MG Oral Tablet, started 2018-10-23.
+[C17] Active medication: amLODIPine 2.5 MG Oral Tablet, started 2026-10-30.
+[C18] Active medication: lisinopril 10 MG Oral Tablet, started 2026-10-30.
+[C19] Systolic blood pressure: 125 mmHg on 2026-10-30.
+[C20] Diastolic blood pressure: 79 mmHg on 2026-10-30.
+[C21] Height: 156 cm on 2026-10-30.
+[C22] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-10-30).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-20 | author Dr. M. Okafor
+[D01.p1] Anja Reinger, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Not diabetic.
+[D01.p4] Persistent mechanical low back pain with functional loss (unable to do household chores or work shifts). 7 months of conservative care: in-person physical therapy plus NSAIDs, within the past year, without lasting relief.
+
+[D02] DOCUMENT: Lumbar radiographs with flexion-extension views | date 2026-09-02 | author Radiology
+[D02.p1] Pars interarticularis defect at L5 (isthmic spondylolisthesis) seen on the lateral radiograph. Meyerding grade II anterolisthesis of L5 on S1; 5 mm of translation between flexion and extension.
+
+[D03] DOCUMENT: Physical therapy discharge summary | date 2026-09-15 | author Physical therapist
+[D03.p1] In-person physical therapy over 7 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.

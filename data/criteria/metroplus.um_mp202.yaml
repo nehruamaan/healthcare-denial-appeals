@@ -1,0 +1,31 @@
+policy_key: metroplus.um_mp202
+drafted_by: claude (draft; needs human second pass)
+groups:
+  bariatric_initial.ROOT: {logic: ALL}
+  bariatric_initial.SEVERITY: {logic: ANY, parent: bariatric_initial.ROOT}
+  bariatric_initial.CLASS1: {logic: ALL, parent: bariatric_initial.SEVERITY}
+  bariatric_initial.SEVERE_CM: {logic: ANY, parent: bariatric_initial.CLASS1}
+  bariatric_initial.PROGRAM_LEN: {logic: ANY, parent: bariatric_initial.ROOT}
+  bariatric_initial.PROGRAM_6M: {logic: ALL, parent: bariatric_initial.PROGRAM_LEN}
+  bariatric_initial.PROGRAM_3M: {logic: ALL, parent: bariatric_initial.PROGRAM_LEN}
+criteria:
+  - {id: MP202.BAR.AGE, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: age, op: ">=", value: 18, unit: years, population: adults, page: 2, section: "D.1.a", excerpt: "Adults aged 18 years or older:"}
+  - {id: MP202.BAR.BMI35, pathway: bariatric_initial, group: bariatric_initial.SEVERITY, fact: bmi_before_preop_program, op: ">", value: 35, unit: kg/m2, page: 2, section: "D.1.a.i.1", excerpt: "Body Mass Index (BMI) greater than 35 kg/m2measured prior to the", ambiguity: "Greater than 35, so exactly 35.0 is not clearly covered. Cases at exactly 35 are scored separately."}
+  - {id: MP202.BAR.BMI30_34, pathway: bariatric_initial, group: bariatric_initial.CLASS1, fact: bmi_before_preop_program, op: between, value: [30, 34.9], unit: kg/m2, page: 2, section: "D.1.a.i.2", excerpt: "BMI greater than 30-34.9 kg/m2 measured prior to the preoperative program", ambiguity: "Written as greater than 30-34.9."}
+  - {id: MP202.BAR.CM.CAD, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: cad_with_surgical_intervention, op: present, value: true, page: 2, section: "D.1.a.i.2.a", excerpt: "History of coronary artery disease with surgical intervention"}
+  - {id: MP202.BAR.CM.CHD, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: coronary_heart_disease_objective, op: present, value: true, page: 2, section: "D.1.a.i.2.b", excerpt: "Coronary heart disease, with objective documentation"}
+  - {id: MP202.BAR.CM.OSA, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: ahi_or_rdi_psg, op: ">=", value: 30, unit: events/hour, page: 2, section: "D.1.a.i.2.c", excerpt: "confirmed on polysomnography with an AHI"}
+  - {id: MP202.BAR.CM.HTN, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: medically_refractory_hypertension, op: present, value: true, page: 2, section: "D.1.a.i.2.d", excerpt: "Medically refractory hypertension (systolic blood pressure greater"}
+  - {id: MP202.BAR.CM.T2DM, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: type2_diabetes, op: present, value: true, page: 2, section: "D.1.a.i.2.e", excerpt: "Type 2 Diabetes Mellitus"}
+  - {id: MP202.BAR.CM.NASH, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: nash, op: present, value: true, page: 3, section: "D.1.a.i.2.f", excerpt: "Non-alcoholic steatohepatitis (NASH)"}
+  - {id: MP202.BAR.PROGRAM.6M, pathway: bariatric_initial, group: bariatric_initial.PROGRAM_6M, fact: supervised_program_months_without_gaps, op: ">=", value: 6, unit: months, timing: "within the last 2 years", page: 3, section: "D.1.c.i", excerpt: "program for ≥ 6 months without significant gaps (or 3 months if", ambiguity: "Physician-directed program."}
+  - {id: MP202.BAR.PROGRAM.3M_MULTI, pathway: bariatric_initial, group: bariatric_initial.PROGRAM_3M, fact: multidisciplinary_bariatric_program_months, op: ">=", value: 3, unit: months, timing: "within the last 2 years", page: 3, section: "D.1.c.i", excerpt: "provided through a multidisciplinary bariatric surgery program"}
+  - {id: MP202.BAR.PROGRAM.MONTHLY_RECORDS, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: monthly_program_documentation, op: present, value: true, page: 3, section: "D.1.c.i", excerpt: "The program must include monthly documentation of all the following components:", ambiguity: "Weight and vitals, diet, physical activity, behavioral interventions."}
+  - {id: MP202.BAR.PSYCH, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: psychological_clearance, op: present, value: true, page: 4, section: "D.1.c.vii", excerpt: "Psychological clearance by a mental health professional."}
+  - {id: MP202.BAR.OTHER.PHARMACO, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: pharmacotherapy_considered, op: present, value: true, page: 3, section: "D.1.c.ii", excerpt: "Consideration of pharmacotherapy with U.S. Food and Drug Administration (FDA)-", ambiguity: "Only if appropriate."}
+  - {id: MP202.BAR.OTHER.CARDIAC, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: cardiac_clearance_if_cardiac_history, op: present, value: true, page: 4, section: "D.1.c.v", excerpt: "Cardiac clearance by a cardiologist for persons with a history of cardiac disease."}
+not_required:
+  - {pathway: bariatric_initial, text: "No tobacco or nicotine rule."}
+  - {pathway: bariatric_initial, text: "No timing rule for the psychological evaluation."}
+  - {pathway: bariatric_initial, text: "No minimum number of sessions; the test is months of program participation."}
+  - {pathway: bariatric_initial, text: "Hyperlipidemia is not a qualifying comorbidity at BMI 30 to 34.9."}

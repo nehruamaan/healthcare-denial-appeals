@@ -1,0 +1,28 @@
+SYNTHETIC PATIENT CHART, case LF-02 (all content is synthetic; no real patient data)
+[C01] Patient Laraine Bednar; MRN SYN-9255b577; date of birth 1982-05-06; age 44; sex F; chart date 2026-10-05.
+[C02] Active problem: Adolescent idiopathic scoliosis (disorder), since 1993-04-23.
+[C03] Active problem: Transport problem (finding), since 2001-04-12.
+[C04] Active problem: Received higher education (finding), since 2001-04-12.
+[C05] Active problem: Lack of access to transportation (finding), since 2001-06-07.
+[C06] Active problem: Past pregnancy history of miscarriage (situation), since 2002-09-17.
+[C07] Active problem: Recurrent urinary tract infection (disorder), since 2003-12-04.
+[C08] Active problem: Medication review due (situation), since 2024-05-16.
+[C09] Active problem: Sleep disorder (disorder), since 2025-04-25.
+[C10] Active problem: Obstructive sleep apnea syndrome (disorder), since 2025-05-27.
+[C11] Active problem: Full-time employment (finding), since 2026-05-21.
+[C12] Active problem: Essential hypertension (disorder), since 2026-05-21.
+[C13] Active medication: Chlorpheniramine Maleate 2 MG/ML Oral Solution, started 1986-02-09.
+[C14] Active medication: amLODIPine 2.5 MG Oral Tablet, started 2026-05-21.
+[C15] Systolic blood pressure: 131 mmHg on 2026-10-18.
+[C16] Diastolic blood pressure: 89 mmHg on 2026-10-18.
+[C17] Height: 153 cm on 2026-05-21.
+[C18] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-05-21).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-15 | author Dr. J. Alvarez
+[D01.p1] Laraine Bednar, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Not diabetic.
+[D01.p4] Progressive adult idiopathic scoliosis with functional impairment (cannot stand more than 20 minutes or walk a block). 4 months of conservative care with in-person physical therapy and NSAIDs within the past year, without relief.
+
+[D02] DOCUMENT: Standing full-length spine radiographs | date 2026-08-26 | author Radiology
+[D02.p1] Lumbar curve Cobb angle measured at 45 degrees; skeletally mature. No spinal cord compression.

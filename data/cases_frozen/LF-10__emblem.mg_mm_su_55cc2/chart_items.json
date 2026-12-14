@@ -1,0 +1,241 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Ana Ryan; MRN SYN-61f0d3ca; date of birth 1974-12-04; age 51; sex F; chart date 2026-10-13.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1986-03-07",
+  "text": "Active problem: Chronic sinusitis (disorder), since 1986-03-07.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1990-04-03",
+  "text": "Active problem: Chronic intractable migraine without aura (disorder), since 1990-04-03.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1990-07-23",
+  "text": "Active problem: Chronic pain (finding), since 1990-07-23.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "1990-08-29",
+  "text": "Active problem: Impacted molars (disorder), since 1990-08-29.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "1992-11-26",
+  "text": "Active problem: Dependent drug abuse (disorder), since 1992-11-26.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "1993-01-27",
+  "text": "Active problem: Lack of access to transportation (finding), since 1993-01-27.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "1993-01-27",
+  "text": "Active problem: Only received primary school education (finding), since 1993-01-27.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "1994-02-02",
+  "text": "Active problem: Transport problem (finding), since 1994-02-02.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2010-05-10",
+  "text": "Active problem: Osteoarthritis of hip (disorder), since 2010-05-10.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2014-01-31",
+  "text": "Active problem: Chronic neck pain (finding), since 2014-01-31.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2014-01-31",
+  "text": "Active problem: Chronic low back pain (finding), since 2014-01-31.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "problem",
+  "date": "2016-07-06",
+  "text": "Active problem: Victim of intimate partner abuse (finding), since 2016-07-06.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "problem",
+  "date": "2016-10-04",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2016-10-04.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "problem",
+  "date": "2017-03-01",
+  "text": "Active problem: Has a criminal record (finding), since 2017-03-01.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "problem",
+  "date": "2023-04-05",
+  "text": "Active problem: Medication review due (situation), since 2023-04-05.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "problem",
+  "date": "2025-04-16",
+  "text": "Active problem: Stress (finding), since 2025-04-16.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "problem",
+  "date": "2026-04-22",
+  "text": "Active problem: Full-time employment (finding), since 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C19",
+  "kind": "medication",
+  "date": "2026-04-23",
+  "text": "Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-04-23.",
+  "tags": []
+ },
+ {
+  "id": "C20",
+  "kind": "medication",
+  "date": "2010-05-11",
+  "text": "Active medication: Naproxen sodium 220 MG Oral Tablet, started 2010-05-11.",
+  "tags": []
+ },
+ {
+  "id": "C21",
+  "kind": "vital",
+  "date": "2026-04-23",
+  "text": "Systolic blood pressure: 128 mmHg on 2026-04-23.",
+  "tags": []
+ },
+ {
+  "id": "C22",
+  "kind": "vital",
+  "date": "2026-04-23",
+  "text": "Diastolic blood pressure: 82 mmHg on 2026-04-23.",
+  "tags": []
+ },
+ {
+  "id": "C23",
+  "kind": "vital",
+  "date": "2026-04-23",
+  "text": "Height: 155 cm on 2026-04-23.",
+  "tags": []
+ },
+ {
+  "id": "C24",
+  "kind": "social",
+  "date": "2026-04-23",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-04-23).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-23",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-23 Dr. J. Alvarez",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-23",
+  "text": "Ana Ryan, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-23",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-23",
+  "text": "Not diabetic.",
+  "tags": [
+   "type2_diabetes"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-23",
+  "text": "Three years of chronic low back pain without leg symptoms. Has completed 12 months of conservative care including in-person physical therapy and NSAIDs within the past year.",
+  "tags": [
+   "conservative_care_months",
+   "cnlbp_only"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-08-29",
+  "text": "MRI lumbar spine (imaging) 2026-08-29 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-08-29",
+  "text": "L4-L5 disc desiccation and height loss consistent with degenerative disc disease. No spinal stenosis. No spondylolisthesis.",
+  "tags": [
+   "ddd_only",
+   "stenosis_on_imaging"
+  ]
+ }
+]

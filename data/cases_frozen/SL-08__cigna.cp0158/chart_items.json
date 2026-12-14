@@ -1,0 +1,228 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Abram Gerlach; MRN SYN-8b8f1e13; date of birth 1981-06-11; age 45; sex M; chart date 2026-10-12.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1999-08-05",
+  "text": "Active problem: Received higher education (finding), since 1999-08-05.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "2001-01-04",
+  "text": "Active problem: Asthma (disorder), since 2001-01-04.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2001-08-16",
+  "text": "Active problem: Victim of intimate partner abuse (finding), since 2001-08-16.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2005-05-12",
+  "text": "Active problem: Social isolation (finding), since 2005-05-12.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2007-09-20",
+  "text": "Active problem: Has a criminal record (finding), since 2007-09-20.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2026-01-01",
+  "text": "Active problem: Full-time employment (finding), since 2026-01-01.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2026-10-14",
+  "text": "Active problem: Sinusitis (disorder), since 2026-10-14.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2026-11-30",
+  "text": "Active problem: Chronic sinusitis (disorder), since 2026-11-30.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "medication",
+  "date": "2026-12-10",
+  "text": "Active medication: 120 ACTUAT fluticasone propionate 0.11 MG/ACTUAT Metered Dose Inhaler [Flovent], started 2026-12-10.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "medication",
+  "date": "2026-12-10",
+  "text": "Active medication: albuterol 0.83 MG/ML Inhalation Solution, started 2026-12-10.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "vital",
+  "date": "2026-12-10",
+  "text": "Systolic blood pressure: 115 mmHg on 2026-12-10.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "vital",
+  "date": "2026-12-10",
+  "text": "Diastolic blood pressure: 86 mmHg on 2026-12-10.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "vital",
+  "date": "2026-12-10",
+  "text": "Height: 182 cm on 2026-12-10.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "social",
+  "date": "2026-12-10",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-12-10).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-06-14",
+  "text": "Polysomnography report (sleep_study) 2026-06-14 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-06-14",
+  "text": "Attended in-laboratory polysomnography. Patient: Abram Gerlach, 45-year-old man.",
+  "tags": [
+   "sleep_test_type"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-06-14",
+  "text": "Apnea-hypopnea index 32 events per hour. Lowest SpO2 82%.",
+  "tags": [
+   "ahi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-06-14",
+  "text": "Event breakdown: central and mixed apneas together account for 10% of the total AHI; the remainder are obstructive.",
+  "tags": [
+   "central_plus_mixed_pct_of_ahi"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-08-13",
+  "text": "Drug-induced sleep endoscopy report (dise_report) 2026-08-13 Dr. J. Alvarez",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "dise_report",
+  "date": "2026-08-13",
+  "text": "Drug-induced sleep endoscopy under propofol sedation with dynamic evaluation of velum, oropharynx, tongue base and epiglottis.",
+  "tags": []
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "dise_report",
+  "date": "2026-08-13",
+  "text": "Velum: anterior-posterior collapse only; no complete concentric collapse at the soft palate level. Tongue base: partial collapse.",
+  "tags": [
+   "complete_concentric_collapse_soft_palate"
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2026-08-28",
+  "text": "Positive airway pressure history (pap_history) 2026-08-28 Sleep medicine",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "pap_history",
+  "date": "2026-08-28",
+  "text": "Auto-CPAP trial of 3 months with two mask refits and humidification changes.",
+  "tags": []
+ },
+ {
+  "id": "D03.p2",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "pap_history",
+  "date": "2026-08-28",
+  "text": "Device downloads show use of 4 hours or less per night on most nights; the patient cannot tolerate pressure and cannot use PAP more than 4 hours a night on 5 nights a week.",
+  "tags": [
+   "pap_intolerance"
+  ]
+ },
+ {
+  "id": "D04",
+  "kind": "document_header",
+  "date": "2026-09-12",
+  "text": "Surgical consultation, upper airway stimulation (clinic_note) 2026-09-12 Dr. J. Alvarez",
+  "tags": []
+ },
+ {
+  "id": "D04.p1",
+  "kind": "doc_paragraph",
+  "doc": "D04",
+  "doc_type": "clinic_note",
+  "date": "2026-09-12",
+  "text": "Height 182 cm, weight 102.8 kg, body mass index 31 kg/m2.",
+  "tags": [
+   "bmi"
+  ]
+ },
+ {
+  "id": "D04.p2",
+  "kind": "doc_paragraph",
+  "doc": "D04",
+  "doc_type": "clinic_note",
+  "date": "2026-09-12",
+  "text": "Request: implantation of a hypoglossal nerve stimulator (Inspire upper airway stimulation system) for moderate to severe obstructive sleep apnea.",
+  "tags": []
+ }
+]

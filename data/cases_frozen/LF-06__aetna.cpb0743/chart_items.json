@@ -1,0 +1,189 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Tamie Herzog; MRN SYN-7512bbb4; date of birth 1977-03-11; age 49; sex F; chart date 2026-10-09.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1995-05-05",
+  "text": "Active problem: Received higher education (finding), since 1995-05-05.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1995-05-05",
+  "text": "Active problem: Housing unsatisfactory (finding), since 1995-05-05.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2012-12-16",
+  "text": "Active problem: History of tubal ligation (situation), since 2012-12-16.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2017-03-17",
+  "text": "Active problem: Medication review due (situation), since 2017-03-17.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2021-03-26",
+  "text": "Active problem: Stress (finding), since 2021-03-26.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2025-04-04",
+  "text": "Active problem: Unemployed (finding), since 2025-04-04.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2025-04-04",
+  "text": "Active problem: Refugee (person), since 2025-04-04.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "vital",
+  "date": "2025-04-04",
+  "text": "Systolic blood pressure: 126 mmHg on 2025-04-04.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "vital",
+  "date": "2025-04-04",
+  "text": "Diastolic blood pressure: 80 mmHg on 2025-04-04.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "vital",
+  "date": "2025-04-04",
+  "text": "Height: 163 cm on 2025-04-04.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "social",
+  "date": "2025-04-04",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2025-04-04).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-19",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-19 Dr. M. Okafor",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-19",
+  "text": "Tamie Herzog, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-19",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-19",
+  "text": "Not diabetic.",
+  "tags": [
+   "type2_diabetes"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-19",
+  "text": "Persistent mechanical low back pain with functional loss (unable to do household chores or work shifts). 4 months of conservative care: in-person physical therapy plus NSAIDs, within the past year, without lasting relief.",
+  "tags": [
+   "persistent_back_pain_with_functional_loss",
+   "conservative_care_months",
+   "symptomatic_unremitting_pain_radiculopathy_or_claudication"
+  ]
+ },
+ {
+  "id": "D01.p5",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-19",
+  "text": "No severe or progressive neurologic symptoms; strength full.",
+  "tags": [
+   "severe_or_rapidly_progressive_neuro_symptoms"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-01",
+  "text": "Lumbar radiographs with flexion-extension views (imaging) 2026-09-01 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-01",
+  "text": "Pars interarticularis defect at L5 (isthmic spondylolisthesis) seen on the lateral radiograph. Meyerding grade I anterolisthesis of L5 on S1; 2 mm of translation between flexion and extension.",
+  "tags": [
+   "pars_defect_on_xray",
+   "meyerding_grade",
+   "translation_mm"
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2026-09-14",
+  "text": "Physical therapy discharge summary (pt_summary) 2026-09-14 Physical therapist",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "pt_summary",
+  "date": "2026-09-14",
+  "text": "In-person physical therapy over 4 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.",
+  "tags": [
+   "conservative_care_months",
+   "conservative_care_weeks"
+  ]
+ }
+]

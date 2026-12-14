@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-03",
+ "policy_key": "independenthealth.m20140724001",
+ "payer": "Independent Health",
+ "policy_id": "M20140724001",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-17",
+ "patient_id": "d20bc0bc-3051-ae6f-f391-ceec7ec0370f",
+ "kind": "test",
+ "denial_reason": "The documented comorbidities are not life-threatening or disabling conditions at this BMI.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial (large group)"
+}

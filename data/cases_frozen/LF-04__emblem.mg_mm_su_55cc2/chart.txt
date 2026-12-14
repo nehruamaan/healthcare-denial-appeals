@@ -1,0 +1,33 @@
+SYNTHETIC PATIENT CHART, case LF-04 (all content is synthetic; no real patient data)
+[C01] Patient José Emilio Bustamante; MRN SYN-ce8b8e69; date of birth 1975-12-14; age 50; sex M; chart date 2026-10-07.
+[C02] Active problem: Seizure disorder (disorder), since 1976-01-25.
+[C03] Active problem: Epilepsy (disorder), since 1976-01-25.
+[C04] Active problem: History of seizure (situation), since 1976-01-25.
+[C05] Active problem: Educated to high school level (finding), since 1994-02-06.
+[C06] Active problem: Prediabetes (finding), since 2001-02-18.
+[C07] Active problem: Anemia (disorder), since 2001-02-18.
+[C08] Active problem: Social isolation (finding), since 2018-05-27.
+[C09] Active problem: Essential hypertension (disorder), since 2022-01-02.
+[C10] Active problem: Metabolic syndrome X (disorder), since 2022-01-02.
+[C11] Active problem: Hyperlipidemia (disorder), since 2024-01-14.
+[C12] Active problem: Stress (finding), since 2025-01-19.
+[C13] Active problem: Chronic sinusitis (disorder), since 2025-09-07.
+[C14] Active problem: Part-time employment (finding), since 2026-01-25.
+[C15] Active medication: Simvastatin 10 MG Oral Tablet, started 2026-02-03.
+[C16] Active medication: clonazePAM 0.25 MG Oral Tablet, started 1976-01-25.
+[C17] Active medication: lisinopril 10 MG Oral Tablet, started 2026-01-25.
+[C18] Systolic blood pressure: 126 mmHg on 2026-01-25.
+[C19] Diastolic blood pressure: 87 mmHg on 2026-01-25.
+[C20] Height: 169 cm on 2026-01-25.
+[C21] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-01-25).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-17 | author Dr. L. Chen
+[D01.p1] José Emilio Bustamante, 50-year-old man, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Not diabetic.
+[D01.p4] Previous instrumented lumbar fusion performed 14 months ago. Initially had significant relief of pain after the first surgery, and now has persistent axial low back pain refractory to medication and physical therapy.
+[D01.p5] Rationale for repeat surgery over less invasive treatment: injections and bracing have been tried without durable benefit and imaging shows remediable pathology.
+[D01.p6] The patient signed documentation that they took part in the decision and understand the high rate of failure and complications of repeat fusion.
+
+[D02] DOCUMENT: CT lumbar spine with reconstructions | date 2026-09-02 | author Radiology
+[D02.p1] Lack of bridging bone across the L4-L5 interbody space and lucency around the screws, consistent with pseudarthrosis, 14 months after fusion. No screw fracture, loosening or rod breakage; hardware intact.

@@ -1,0 +1,105 @@
+{
+ "case_id": "BA-07",
+ "policy_key": "metroplus.um_mp202",
+ "pathway": "bariatric_initial",
+ "kind": "test",
+ "expected_overall": "not_met",
+ "expected_action": "appeal_not_supported",
+ "key_expected": "Does not meet criteria",
+ "key_deciding": "Needs 6 months without gaps (3 months only in a multidisciplinary bariatric program).",
+ "criteria": {
+  "MP202.BAR.AGE": "met",
+  "MP202.BAR.BMI35": "met",
+  "MP202.BAR.BMI30_34": "not_met",
+  "MP202.BAR.CM.CAD": "not_met",
+  "MP202.BAR.CM.CHD": "not_met",
+  "MP202.BAR.CM.OSA": "not_met",
+  "MP202.BAR.CM.HTN": "not_met",
+  "MP202.BAR.CM.T2DM": "not_met",
+  "MP202.BAR.CM.NASH": "not_met",
+  "MP202.BAR.PROGRAM.6M": "not_met",
+  "MP202.BAR.PROGRAM.3M_MULTI": "not_met",
+  "MP202.BAR.PROGRAM.MONTHLY_RECORDS": "met",
+  "MP202.BAR.PSYCH": "met",
+  "MP202.BAR.OTHER.PHARMACO": "met",
+  "MP202.BAR.OTHER.CARDIAC": "met"
+ },
+ "scored_criteria": [
+  "MP202.BAR.AGE",
+  "MP202.BAR.BMI35",
+  "MP202.BAR.BMI30_34",
+  "MP202.BAR.CM.CAD",
+  "MP202.BAR.CM.CHD",
+  "MP202.BAR.CM.OSA",
+  "MP202.BAR.CM.HTN",
+  "MP202.BAR.CM.T2DM",
+  "MP202.BAR.CM.NASH",
+  "MP202.BAR.PROGRAM.6M",
+  "MP202.BAR.PROGRAM.3M_MULTI",
+  "MP202.BAR.PROGRAM.MONTHLY_RECORDS",
+  "MP202.BAR.PSYCH",
+  "MP202.BAR.OTHER.PHARMACO",
+  "MP202.BAR.OTHER.CARDIAC"
+ ],
+ "groups": {
+  "bariatric_initial.ROOT": "not_met",
+  "bariatric_initial.SEVERITY": "met",
+  "bariatric_initial.CLASS1": "not_met",
+  "bariatric_initial.SEVERE_CM": "not_met",
+  "bariatric_initial.PROGRAM_LEN": "not_met",
+  "bariatric_initial.PROGRAM_6M": "not_met",
+  "bariatric_initial.PROGRAM_3M": "not_met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "MP202.BAR.AGE": [
+   "D01.p1"
+  ],
+  "MP202.BAR.BMI35": [
+   "D01.p2"
+  ],
+  "MP202.BAR.BMI30_34": [
+   "D01.p2"
+  ],
+  "MP202.BAR.CM.CAD": [],
+  "MP202.BAR.CM.CHD": [],
+  "MP202.BAR.CM.OSA": [],
+  "MP202.BAR.CM.HTN": [],
+  "MP202.BAR.CM.T2DM": [],
+  "MP202.BAR.CM.NASH": [],
+  "MP202.BAR.PROGRAM.6M": [
+   "D02.p1"
+  ],
+  "MP202.BAR.PROGRAM.3M_MULTI": [
+   "D02.p1"
+  ],
+  "MP202.BAR.PROGRAM.MONTHLY_RECORDS": [
+   "D02.p2"
+  ],
+  "MP202.BAR.PSYCH": [
+   "D04.p2"
+  ],
+  "MP202.BAR.OTHER.PHARMACO": [],
+  "MP202.BAR.OTHER.CARDIAC": []
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "bariatric_initial",
+   "text": "No tobacco or nicotine rule."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "No timing rule for the psychological evaluation."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "No minimum number of sessions; the test is months of program participation."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "Hyperlipidemia is not a qualifying comorbidity at BMI 30 to 34.9."
+  }
+ ]
+}

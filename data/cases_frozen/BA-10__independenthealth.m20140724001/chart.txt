@@ -1,0 +1,30 @@
+SYNTHETIC PATIENT CHART, case BA-10 (all content is synthetic; no real patient data)
+[C01] Patient Carlyn Paucek; MRN SYN-060aa7a8; date of birth 1979-12-03; age 46; sex F; chart date 2026-10-24.
+[C02] Active problem: Risk activity involvement (finding), since 1995-01-09.
+[C03] Active problem: Received higher education (finding), since 1998-01-26.
+[C04] Active problem: Past pregnancy history of miscarriage (situation), since 2020-03-14.
+[C05] Active problem: Anemia (disorder), since 2023-12-18.
+[C06] Active problem: Prediabetes (finding), since 2023-12-18.
+[C07] Active problem: Stress (finding), since 2025-12-22.
+[C08] Active problem: Not in labor force (finding), since 2025-12-22.
+[C09] Active medication: Vitamin B12 5 MG/ML Injectable Solution, started 2023-12-26.
+[C10] Systolic blood pressure: 117 mmHg on 2025-12-23.
+[C11] Diastolic blood pressure: 87 mmHg on 2025-12-23.
+[C12] Height: 160 cm on 2025-12-23.
+[C13] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2025-12-23).
+
+[D01] DOCUMENT: Bariatric surgery consultation | date 2026-10-17 | author Dr. L. Chen
+[D01.p1] Carlyn Paucek, 46-year-old woman, referred for bariatric surgery (sleeve gastrectomy or Roux-en-Y gastric bypass).
+[D01.p2] Measured at the start of the preoperative program: height 160 cm, weight 104.4 kg, BMI 41 kg/m2.
+[D01.p3] Comorbidities: none documented; no cardiac history; no prior bariatric surgery.
+[D01.p4] Tobacco: never smoker. No history of substance use disorder.
+[D01.p5] Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.
+[D01.p6] The surgeon and facility are credentialed for bariatric surgery by the plan.
+[D01.p7] Behavioral health evaluation: not obtained. No psychological or behavioral evaluation is on file.
+
+[D02] DOCUMENT: Medically supervised weight management program summary | date 2026-10-10 | author Weight management clinic
+[D02.p1] Physician- and dietitian-supervised weight management, 26 weekly sessions over 6 months, from 2026-04-11 to 2026-10-10 (ended 2 weeks before this request).
+[D02.p2] Each month's record documents vital signs including weight, the current dietary plan, the physical activity program and behavioral interventions. Weight loss was not sustained and the patient regained to baseline.
+
+[D03] DOCUMENT: Registered dietitian nutritional evaluation | date 2026-09-04 | author Clinical nutrition
+[D03.p1] Comprehensive nutritional assessment completed, including diet history, micronutrient screening and counseling on pre- and post-operative eating.

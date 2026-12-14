@@ -1,0 +1,204 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient \u00d3scar Ara\u00f1a; MRN SYN-f1d90bf7; date of birth 1963-10-24; age 63; sex M; chart date 2026-10-09.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1964-10-14",
+  "text": "Active problem: Chronic sinusitis (disorder), since 1964-10-14.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1981-12-17",
+  "text": "Active problem: Received higher education (finding), since 1981-12-17.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1992-01-02",
+  "text": "Active problem: Has a criminal record (finding), since 1992-01-02.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2003-10-30",
+  "text": "Active problem: Essential hypertension (disorder), since 2003-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2004-10-13",
+  "text": "Active problem: Sleep disorder (disorder), since 2004-10-13.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2004-12-01",
+  "text": "Active problem: Obstructive sleep apnea syndrome (disorder), since 2004-12-01.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2014-02-01",
+  "text": "Active problem: Chronic pain (finding), since 2014-02-01.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2014-02-01",
+  "text": "Active problem: Chronic neck pain (finding), since 2014-02-01.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2014-02-01",
+  "text": "Active problem: Chronic low back pain (finding), since 2014-02-01.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2026-03-05",
+  "text": "Active problem: Full-time employment (finding), since 2026-03-05.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "medication",
+  "date": "2014-06-01",
+  "text": "Active medication: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, started 2014-06-01.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "medication",
+  "date": "2026-03-05",
+  "text": "Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-03-05.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "medication",
+  "date": "2026-03-05",
+  "text": "Active medication: lisinopril 10 MG Oral Tablet, started 2026-03-05.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "vital",
+  "date": "2026-03-05",
+  "text": "Systolic blood pressure: 117 mmHg on 2026-03-05.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "vital",
+  "date": "2026-03-05",
+  "text": "Diastolic blood pressure: 80 mmHg on 2026-03-05.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "vital",
+  "date": "2026-03-05",
+  "text": "Height: 178 cm on 2026-03-05.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "social",
+  "date": "2026-03-05",
+  "text": "Tobacco smoking status: Ex-smoker (finding) (recorded 2026-03-05).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-08-30",
+  "text": "Sleep study report (sleep_study) 2026-08-30 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-30",
+  "text": "Attended in-laboratory polysomnography, total sleep time 380 minutes. Patient: \u00d3scar Ara\u00f1a, 61-year-old man.",
+  "tags": [
+   "sleep_test_type"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-30",
+  "text": "Apnea-hypopnea index (AHI) 12 events per hour overall; no marked positional dependence. Nadir SpO2 86%.",
+  "tags": [
+   "ahi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-30",
+  "text": "Interpretation: obstructive sleep apnea, mild range.",
+  "tags": []
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-14",
+  "text": "Sleep medicine clinic note (clinic_note) 2026-09-14 Dr. A. Rahman",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-14",
+  "text": "Denies daytime sleepiness (Epworth 3/24). Bed partner reports snoring. No cognitive complaints, no insomnia.",
+  "tags": [
+   "osa_symptoms"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-14",
+  "text": "History of hypertension, on lisinopril 20 mg daily with home readings around 148/92 mmHg.",
+  "tags": [
+   "cardiovascular_disease"
+  ]
+ },
+ {
+  "id": "D02.p3",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-14",
+  "text": "Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-08-30.",
+  "tags": []
+ }
+]

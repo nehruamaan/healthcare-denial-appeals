@@ -1,0 +1,13 @@
+Aetna Precertification Unit
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-19
+Member: Laraine204 Bednar518, MRN SYN-9255b577
+Plan type: Commercial
+Payer policy cited: Aetna CPB 0743
+Service requested: Lumbar interbody fusion (code 22630), request dated 2026-10-05
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: The Cobb angle must exceed 50 degrees; the reported angle does not.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

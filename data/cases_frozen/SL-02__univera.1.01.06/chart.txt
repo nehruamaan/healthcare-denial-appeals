@@ -1,0 +1,35 @@
+SYNTHETIC PATIENT CHART, case SL-02 (all content is synthetic; no real patient data)
+[C01] Patient Pedro Rico; MRN SYN-6275deb4; date of birth 1988-05-07; age 38; sex M; chart date 2026-10-06.
+[C02] Active problem: History of seizure (situation), since 1989-04-22.
+[C03] Active problem: Seizure disorder (disorder), since 1989-04-22.
+[C04] Active problem: Chronic sinusitis (disorder), since 1997-03-13.
+[C05] Active problem: Lack of access to transportation (finding), since 2006-07-08.
+[C06] Active problem: Received higher education (finding), since 2006-07-08.
+[C07] Active problem: Loss of teeth (disorder), since 2006-07-29.
+[C08] Active problem: Transport problem (finding), since 2007-07-14.
+[C09] Active problem: Sepsis (disorder), since 2013-02-11.
+[C10] Active problem: Chronic neck pain (finding), since 2014-02-03.
+[C11] Active problem: Chronic low back pain (finding), since 2014-02-03.
+[C12] Active problem: Chronic pain (finding), since 2014-02-03.
+[C13] Active problem: Refugee (person), since 2014-07-26.
+[C14] Active problem: Social isolation (finding), since 2020-08-29.
+[C15] Active problem: Medication review due (situation), since 2024-09-21.
+[C16] Active problem: Not in labor force (finding), since 2026-10-03.
+[C17] Active medication: Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet, started 2026-10-03.
+[C18] Active medication: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, started 2014-03-20.
+[C19] Active medication: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet], started 2026-10-03.
+[C20] Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-10-03.
+[C21] Systolic blood pressure: 144 mmHg on 2026-10-03.
+[C22] Diastolic blood pressure: 89 mmHg on 2026-10-03.
+[C23] Height: 174 cm on 2026-10-03.
+[C24] Tobacco smoking status: Ex-smoker (finding) (recorded 2026-10-03).
+
+[D01] DOCUMENT: Sleep study report | date 2026-08-27 | author Sleep Disorders Center
+[D01.p1] Home sleep apnea test (type III portable monitor), one night, technically adequate recording of 6 hours. Patient: Pedro Rico, 38-year-old man.
+[D01.p2] Respiratory event index (AHI) 5.0 events per hour. Lowest oxygen saturation 88%. No significant central events.
+[D01.p3] Interpretation: obstructive sleep apnea, mild range.
+
+[D02] DOCUMENT: Sleep medicine clinic note | date 2026-09-11 | author Dr. A. Rahman
+[D02.p1] Reports excessive daytime sleepiness, Epworth Sleepiness Scale 12/24, unrefreshing sleep and poor concentration at work.
+[D02.p2] No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.
+[D02.p3] Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the home sleep test dated 2026-08-27.

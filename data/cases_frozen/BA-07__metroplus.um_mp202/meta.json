@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-07",
+ "policy_key": "metroplus.um_mp202",
+ "payer": "MetroPlus",
+ "policy_id": "UM-MP202",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-21",
+ "patient_id": "6275db11-d13f-3576-ca29-c3f6247ac2dc",
+ "kind": "test",
+ "denial_reason": "The supervised weight-management program was shorter than the required six months.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Medicaid managed care"
+}

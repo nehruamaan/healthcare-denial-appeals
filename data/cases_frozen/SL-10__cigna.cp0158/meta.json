@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-10",
+ "policy_key": "cigna.cp0158",
+ "payer": "Cigna",
+ "policy_id": "CP 0158",
+ "pathway": "hgns",
+ "request_date": "2026-10-14",
+ "patient_id": "93a4ee80-d2b8-bcd8-9bce-7033afe2df53",
+ "kind": "test",
+ "denial_reason": "Central and mixed apneas exceed the allowed share of the total AHI.",
+ "service": [
+  "64582",
+  "Implantation of hypoglossal nerve stimulator"
+ ],
+ "lob": "Commercial"
+}

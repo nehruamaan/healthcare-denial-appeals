@@ -1,0 +1,141 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Tashia Steuber; MRN SYN-fc4a1a62; date of birth 1974-06-04; age 52; sex F; chart date 2026-10-05.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1992-07-28",
+  "text": "Active problem: Received higher education (finding), since 1992-07-28.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "2013-02-15",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2013-02-15.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2022-07-05",
+  "text": "Active problem: Limited social contact (finding), since 2022-07-05.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2024-06-04",
+  "text": "Active problem: Full-time employment (finding), since 2024-06-04.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "vital",
+  "date": "2026-09-08",
+  "text": "Systolic blood pressure: 138 mmHg on 2026-09-08.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "vital",
+  "date": "2026-09-08",
+  "text": "Diastolic blood pressure: 95 mmHg on 2026-09-08.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "vital",
+  "date": "2026-09-08",
+  "text": "Height: 164 cm on 2026-09-08.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "social",
+  "date": "2026-09-08",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-09-08).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-08-26",
+  "text": "Sleep study report (sleep_study) 2026-08-26 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-26",
+  "text": "Attended in-laboratory polysomnography, total sleep time 404 minutes. Patient: Tashia Steuber, 52-year-old woman.",
+  "tags": [
+   "sleep_test_type"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-26",
+  "text": "Apnea-hypopnea index (AHI) 22 events per hour overall; no marked positional dependence. Nadir SpO2 88%.",
+  "tags": [
+   "ahi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-26",
+  "text": "Interpretation: obstructive sleep apnea, moderate range.",
+  "tags": []
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-10",
+  "text": "Sleep medicine clinic note (clinic_note) 2026-09-10 Dr. L. Chen",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-10",
+  "text": "Denies daytime sleepiness (Epworth 5/24). Bed partner reports snoring. No cognitive complaints, no insomnia.",
+  "tags": [
+   "osa_symptoms"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-10",
+  "text": "No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.",
+  "tags": [
+   "cardiovascular_disease"
+  ]
+ },
+ {
+  "id": "D02.p3",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-10",
+  "text": "Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-08-26.",
+  "tags": []
+ }
+]

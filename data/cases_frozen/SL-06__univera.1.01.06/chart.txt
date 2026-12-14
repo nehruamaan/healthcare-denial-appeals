@@ -1,0 +1,33 @@
+SYNTHETIC PATIENT CHART, case SL-06 (all content is synthetic; no real patient data)
+[C01] Patient Talitha Bogisich; MRN SYN-23c94034; date of birth 1977-01-07; age 49; sex F; chart date 2026-10-10.
+[C02] Active problem: Adolescent idiopathic scoliosis (disorder), since 1987-04-21.
+[C03] Active problem: Lack of access to transportation (finding), since 1995-03-24.
+[C04] Active problem: Received higher education (finding), since 1995-03-24.
+[C05] Active problem: Housing unsatisfactory (finding), since 1995-03-24.
+[C06] Active problem: Transport problem (finding), since 1996-03-29.
+[C07] Active problem: Past pregnancy history of miscarriage (situation), since 2008-02-02.
+[C08] Active problem: Prediabetes (finding), since 2008-04-11.
+[C09] Active problem: Chronic neck pain (finding), since 2014-02-02.
+[C10] Active problem: Chronic low back pain (finding), since 2014-02-02.
+[C11] Active problem: Chronic pain (finding), since 2014-02-02.
+[C12] Active problem: Osteoarthritis of knee (disorder), since 2018-10-29.
+[C13] Active problem: Stress (finding), since 2021-01-22.
+[C14] Active problem: History of appendectomy (situation), since 2024-11-20.
+[C15] Active problem: Medication review due (situation), since 2025-01-31.
+[C16] Active problem: Part-time employment (finding), since 2025-01-31.
+[C17] Active medication: Naproxen sodium 220 MG Oral Tablet, started 2018-10-29.
+[C18] Active medication: {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day], started 2026-03-20.
+[C19] Systolic blood pressure: 122 mmHg on 2025-01-31.
+[C20] Diastolic blood pressure: 88 mmHg on 2025-01-31.
+[C21] Height: 166 cm on 2025-01-31.
+[C22] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2025-01-31).
+
+[D01] DOCUMENT: CPAP compliance download, 30-day period | date 2026-10-03 | author DME supplier
+[D01.p1] Report period: 2026-09-03 to 2026-10-03 (30 consecutive days), device auto-CPAP, serial redacted.
+[D01.p2] Percent of nights with device use: 65%. Average usage 5.0 hours per night of use.
+[D01.p3] Residual AHI on therapy 2.1 events per hour; leak within acceptable range.
+
+[D02] DOCUMENT: Sleep medicine 90-day follow-up | date 2026-10-05 | author Dr. S. Moretti
+[D02.p1] Initial 90-day CPAP trial completed. Baseline AHI was 18 events per hour; residual AHI on device is now low, an improvement.
+[D02.p2] Daytime sleepiness and morning headaches have resolved; patient reports feeling rested.
+[D02.p3] Plan: request continuation of CPAP coverage after the 90-day trial.

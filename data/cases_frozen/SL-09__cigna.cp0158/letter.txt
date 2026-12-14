@@ -1,0 +1,13 @@
+Cigna Healthcare Medical Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-27
+Member: Scarlet110 Zemlak964, MRN SYN-82e8875f
+Plan type: Commercial
+Payer policy cited: Cigna CP 0158
+Service requested: Implantation of hypoglossal nerve stimulator (code 64582), request dated 2026-10-13
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: The member's BMI exceeds the limit for hypoglossal nerve stimulation.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

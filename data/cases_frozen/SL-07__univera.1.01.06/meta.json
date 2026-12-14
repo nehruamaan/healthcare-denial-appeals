@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-07",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_continuation",
+ "request_date": "2026-10-11",
+ "patient_id": "7c913488-8c54-7aa0-a452-83dbc3ad8377",
+ "kind": "test",
+ "denial_reason": "Compliance and clinical benefit after the 90-day trial have not been demonstrated.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, continuation after 90-day trial"
+ ],
+ "lob": "Commercial"
+}

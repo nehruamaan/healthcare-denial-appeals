@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-08",
+ "policy_key": "cigna.cp0051",
+ "payer": "Cigna",
+ "policy_id": "CP 0051",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-22",
+ "patient_id": "c154e690-c7c2-6c11-1c26-5da24bd89770",
+ "kind": "test",
+ "denial_reason": "The member is an active smoker, which is not permitted for bariatric surgery.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial"
+}

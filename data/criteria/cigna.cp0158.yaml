@@ -1,0 +1,20 @@
+policy_key: cigna.cp0158
+drafted_by: claude (draft; needs human second pass)
+groups:
+  hgns.ROOT: {logic: ALL}
+  hgns.PAP: {logic: ANY, parent: hgns.ROOT}
+criteria:
+  - {id: CG158.HGNS.AGE, pathway: hgns, group: hgns.ROOT, fact: age, op: ">=", value: 18, unit: years, population: "Inspire device", page: 3, section: "Coverage Policy, HGNS", excerpt: "≥ 18 years ≤ 40", ambiguity: "Table is for the Inspire device. Genio has different limits (age 22+, BMI 32 or less, AHI 15 to 65); cases here use Inspire."}
+  - {id: CG158.HGNS.AHI_MIN, pathway: hgns, group: hgns.ROOT, fact: ahi_psg, op: ">=", value: 15, unit: events/hour, page: 3, section: "Coverage Policy, HGNS", excerpt: "≥ 15 and ≤100", ambiguity: "Must be measured on PSG."}
+  - {id: CG158.HGNS.AHI_MAX, pathway: hgns, group: hgns.ROOT, fact: ahi_psg, op: "<=", value: 100, unit: events/hour, page: 3, section: "Coverage Policy, HGNS", excerpt: "≥ 15 and ≤100"}
+  - {id: CG158.HGNS.BMI, pathway: hgns, group: hgns.ROOT, fact: bmi, op: "<=", value: 40, unit: kg/m2, page: 3, section: "Coverage Policy, HGNS", excerpt: "≥ 18 years ≤ 40"}
+  - {id: CG158.HGNS.CENTRAL, pathway: hgns, group: hgns.ROOT, fact: central_plus_mixed_pct_of_ahi, op: "<=", value: 25, unit: percent, page: 3, section: "Coverage Policy, HGNS", excerpt: "central + mixed apneas ≤ 25% of total AHI"}
+  - {id: CG158.HGNS.DISE, pathway: hgns, group: hgns.ROOT, fact: complete_concentric_collapse_soft_palate, op: "==", value: false, page: 3, section: "Coverage Policy, HGNS", excerpt: "absence of a complete concentric collapse at the soft palate level on drug induced"}
+  - {id: CG158.HGNS.PAP_FAIL, pathway: hgns, group: hgns.PAP, fact: pap_treatment_failure, op: present, value: true, page: 3, section: "Coverage Policy, HGNS", excerpt: "PAP treatment failure defined as an inability to eliminate OSA (AHI ≥ 15)", ambiguity: "Same policy uses AHI > 15 for DISE and surgery and AHI >= 15 for the device. Cases that hinge on 15 are scored separately."}
+  - {id: CG158.HGNS.PAP_INTOL, pathway: hgns, group: hgns.PAP, fact: pap_intolerance, op: present, value: true, page: 3, section: "Coverage Policy, HGNS", excerpt: "inability to use PAP > 4 hours of", ambiguity: "Text continues on page 4: use per night, 5 nights per week."}
+  - {id: CG158.HGNS.PAP_UNWILL, pathway: hgns, group: hgns.PAP, fact: pap_unwilling, op: present, value: true, page: 4, section: "Coverage Policy, HGNS", excerpt: "OR unwillingness to use PAP (e.g., a patient returns the"}
+not_required:
+  - {pathway: hgns, text: "No minimum BMI."}
+  - {pathway: hgns, text: "No smoking or nicotine rule."}
+  - {pathway: hgns, text: "No oral appliance (MRA) trial is required for the nerve stimulator; it is required for UPPP and multi-level surgery only."}
+  - {pathway: hgns, text: "No upper age limit."}

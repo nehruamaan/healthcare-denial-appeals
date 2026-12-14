@@ -1,0 +1,44 @@
+policy_key: emblem.mg_mm_su_55cc2
+drafted_by: claude (draft; needs human second pass)
+note: "Indications are criteria 1-10 (any). Only the indications used by the test cases are encoded. Revision history lists a date in 2027 (Mar. 10, 2027), which post-dates the review date of 2026-04-10; flagged."
+groups:
+  lumbar_fusion.ROOT: {logic: ALL}
+  lumbar_fusion.INDICATION: {logic: ANY, parent: lumbar_fusion.ROOT}
+  lumbar_fusion.SCOLIOSIS: {logic: ALL, parent: lumbar_fusion.INDICATION}
+  lumbar_fusion.STENOSIS: {logic: ALL, parent: lumbar_fusion.INDICATION}
+  lumbar_fusion.STEN_A: {logic: ANY, parent: lumbar_fusion.STENOSIS}
+  lumbar_fusion.STEN_B: {logic: ALL, parent: lumbar_fusion.STENOSIS}
+  lumbar_fusion.ISTHMIC: {logic: ALL, parent: lumbar_fusion.INDICATION}
+  lumbar_fusion.ISTH_DURATION: {logic: ANY, parent: lumbar_fusion.ISTHMIC}
+  lumbar_fusion.NOT_EXCLUDED: {logic: ALL, parent: lumbar_fusion.ROOT}
+  lumbar_fusion_repeat.ROOT: {logic: ALL}
+  lumbar_fusion_repeat.PSEUDO: {logic: ALL, parent: lumbar_fusion_repeat.ROOT}
+  lumbar_fusion_repeat.REPEAT_DOCS: {logic: ALL, parent: lumbar_fusion_repeat.ROOT}
+criteria:
+  - {id: EMB.LF.SCOL.COBB, pathway: lumbar_fusion, group: lumbar_fusion.SCOLIOSIS, fact: cobb_angle_idiopathic_scoliosis, op: ">", value: 40, unit: degrees, page: 3, section: "Criteria 2.A", excerpt: "Severe progressive idiopathic scoliosis; either:", ambiguity: "Cobb angle above 40 is the A branch (A. Cobb angle > 40). Branch B is cord compression with functional impairment."}
+  - {id: EMB.LF.STEN.A.LISTHESIS, pathway: lumbar_fusion, group: lumbar_fusion.STEN_A, fact: spondylolisthesis_on_imaging, op: present, value: true, page: 3, section: "Criteria 1.A.a", excerpt: "Spondylolisthesis (degenerative or isthmic) demonstrated on imaging"}
+  - {id: EMB.LF.STEN.A.INSTABILITY, pathway: lumbar_fusion, group: lumbar_fusion.STEN_A, fact: instability_on_imaging, op: present, value: true, page: 3, section: "Criteria 1.A.b", excerpt: "Spinal instability demonstrated on imaging"}
+  - {id: EMB.LF.STEN.B.SYMPTOMS, pathway: lumbar_fusion, group: lumbar_fusion.STEN_B, fact: neurogenic_claudication_or_radicular_pain_with_functional_impairment, op: present, value: true, page: 3, section: "Criteria 1.B.a", excerpt: "Neurogenic claudication or radicular pain resulting in significant functional"}
+  - {id: EMB.LF.STEN.B.CONSERVATIVE, pathway: lumbar_fusion, group: lumbar_fusion.STEN_B, fact: conservative_care_months, op: ">=", value: 3, unit: months, page: 3, section: "Criteria 1.B.a", excerpt: "failed ≥ 3 months of conservative care"}
+  - {id: EMB.LF.STEN.B.IMAGING, pathway: lumbar_fusion, group: lumbar_fusion.STEN_B, fact: stenosis_on_imaging, op: present, value: true, page: 3, section: "Criteria 1.B.a", excerpt: "documentation of central/lateral recess/or foraminal stenosis on imaging"}
+  - {id: EMB.LF.ISTH.PARS, pathway: lumbar_fusion, group: lumbar_fusion.ISTHMIC, fact: pars_defect_on_xray, op: present, value: true, page: 3, section: "Criteria 5.A", excerpt: "acquired pars defect (Wiltse II) documented on x-ray"}
+  - {id: EMB.LF.ISTH.PAIN_FUNCTION, pathway: lumbar_fusion, group: lumbar_fusion.ISTHMIC, fact: persistent_back_pain_with_functional_loss, op: present, value: true, page: 3, section: "Criteria 5.B", excerpt: "Persistent back pain (with or without neurogenic symptoms) with impairment or loss of"}
+  - {id: EMB.LF.ISTH.CONSERVATIVE_6M, pathway: lumbar_fusion, group: lumbar_fusion.ISTH_DURATION, fact: conservative_care_months, op: ">=", value: 6, unit: months, page: 3, section: "Criteria 5.C", excerpt: "unresponsive to ≥ 6 months of conservative nonsurgical care"}
+  - {id: EMB.LF.ISTH.SEVERE_NEURO, pathway: lumbar_fusion, group: lumbar_fusion.ISTH_DURATION, fact: severe_or_rapidly_progressive_neuro_symptoms, op: present, value: true, page: 3, section: "Criteria 5.C", excerpt: "severe or rapidly progressive symptoms of motor loss, neurogenic claudication, disabling radicular pain"}
+  - {id: EMB.LF.EXCL.DDD, pathway: lumbar_fusion, group: lumbar_fusion.NOT_EXCLUDED, fact: sole_condition_is_ddd_without_stenosis_or_listhesis, op: "==", value: false, page: 4, section: "Limitations/Exclusions 3.D", excerpt: "Degenerative disc disease without stenosis/spondylolisthesis"}
+  - {id: EMB.LF.EXCL.CNLBP, pathway: lumbar_fusion, group: lumbar_fusion.NOT_EXCLUDED, fact: sole_condition_is_chronic_nonspecific_low_back_pain, op: "==", value: false, page: 4, section: "Limitations/Exclusions 3.C", excerpt: "Chronic nonspecific low back pain without radiculopathy"}
+  - {id: EMB.LF.NONSMOKE, pathway: lumbar_fusion, group: lumbar_fusion.NOT_EXCLUDED, fact: documented_nonsmoking_months_before_surgery, op: ">=", value: 3, unit: months, page: 5, section: "Limitations/Exclusions 8", excerpt: "Documented compliance of non-smoking three months prior to surgical intervention", ambiguity: "Revision history carries an odd 2027 date. A never-smoker is read as satisfying this."}
+  - {id: EMB.LF.REP.PSEUDO.IMAGING, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.PSEUDO, fact: pseudarthrosis_on_imaging, op: present, value: true, page: 4, section: "Criteria 7", excerpt: "Pseudoarthrosis documented on imaging; all:"}
+  - {id: EMB.LF.REP.PSEUDO.6M, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.PSEUDO, fact: months_since_initial_fusion, op: ">=", value: 6, unit: months, page: 4, section: "Criteria 7.A", excerpt: "≥ 6 months post initial fusion"}
+  - {id: EMB.LF.REP.PSEUDO.REFRACTORY, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.PSEUDO, fact: refractory_to_medical_management_with_persistent_axial_pain, op: present, value: true, page: 4, section: "Criteria 7.B", excerpt: "Refractory to medical management with persistent axial back pain"}
+  - {id: EMB.LF.REP.PSEUDO.PRIOR_RELIEF, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.PSEUDO, fact: significant_relief_after_first_surgery, op: present, value: true, page: 4, section: "Criteria 7.C", excerpt: "Member achieved significant symptom-relief prior to current onset of impairment/"}
+  - {id: EMB.LF.REP.DOCS.RATIONALE, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.REPEAT_DOCS, fact: rationale_surgery_over_less_invasive_documented, op: present, value: true, page: 4, section: "Limitations/Exclusions 2.A", excerpt: "Rationale as to why surgery is preferred over other non-invasive or less invasive treatment", ambiguity: "Repeat fusions are reviewed case by case and these two documents must be available. The test key for LF-03/LF-04 does not mention them; second reviewer to decide whether the vignettes must include them."}
+  - {id: EMB.LF.REP.DOCS.SIGNED, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.REPEAT_DOCS, fact: signed_informed_decision_documented, op: present, value: true, page: 4, section: "Limitations/Exclusions 2.B", excerpt: "Signed documentation that the member has participated in the decision-making process"}
+  - {id: EMB.LF.REP.NONSMOKE, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.ROOT, fact: documented_nonsmoking_months_before_surgery, op: ">=", value: 3, unit: months, page: 5, section: "Limitations/Exclusions 8", excerpt: "Documented compliance of non-smoking three months prior to surgical intervention"}
+not_required:
+  - {pathway: lumbar_fusion, text: "No HbA1c or diabetes rule."}
+  - {pathway: lumbar_fusion, text: "No lab-confirmed nicotine test; the rule is documented non-smoking for 3 months."}
+  - {pathway: lumbar_fusion, text: "No minimum translation in millimetres or Meyerding grade for listhesis; it must only be demonstrated on imaging."}
+  - {pathway: lumbar_fusion, text: "No age limit and no BMI limit."}
+  - {pathway: lumbar_fusion_repeat, text: "No 12-month minimum since the first fusion; the minimum is 6 months."}
+  - {pathway: lumbar_fusion_repeat, text: "No hardware-failure requirement."}

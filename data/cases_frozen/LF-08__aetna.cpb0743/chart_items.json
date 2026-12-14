@@ -1,0 +1,249 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Tonette Runolfsdottir; MRN SYN-580c9794; date of birth 1976-05-09; age 50; sex F; chart date 2026-10-11.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1990-08-11",
+  "text": "Active problem: Chronic pain (finding), since 1990-08-11.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1994-07-03",
+  "text": "Active problem: Lack of access to transportation (finding), since 1994-07-03.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1994-07-03",
+  "text": "Active problem: Educated to high school level (finding), since 1994-07-03.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "1995-05-04",
+  "text": "Active problem: Chronic sinusitis (disorder), since 1995-05-04.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "1995-07-09",
+  "text": "Active problem: Transport problem (finding), since 1995-07-09.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "1995-08-21",
+  "text": "Active problem: Recurrent urinary tract infection (disorder), since 1995-08-21.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2014-02-07",
+  "text": "Active problem: Chronic intractable migraine without aura (disorder), since 2014-02-07.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2015-03-20",
+  "text": "Active problem: Dependent drug abuse (disorder), since 2015-03-20.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2018-05-20",
+  "text": "Active problem: Diabetes mellitus type 2 (disorder), since 2018-05-20.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2019-05-26",
+  "text": "Active problem: Hyperglycemia (disorder), since 2019-05-26.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2019-05-26",
+  "text": "Active problem: Hypertriglyceridemia (disorder), since 2019-05-26.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "problem",
+  "date": "2019-05-26",
+  "text": "Active problem: Metabolic syndrome X (disorder), since 2019-05-26.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "problem",
+  "date": "2023-06-18",
+  "text": "Active problem: Stress (finding), since 2023-06-18.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "problem",
+  "date": "2026-04-26",
+  "text": "Active problem: Medication review due (situation), since 2026-04-26.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "problem",
+  "date": "2026-07-05",
+  "text": "Active problem: Not in labor force (finding), since 2026-07-05.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "problem",
+  "date": "2026-07-05",
+  "text": "Active problem: Limited social contact (finding), since 2026-07-05.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "medication",
+  "date": "2026-07-06",
+  "text": "Active medication: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet, started 2026-07-06.",
+  "tags": []
+ },
+ {
+  "id": "C19",
+  "kind": "vital",
+  "date": "2026-07-06",
+  "text": "Systolic blood pressure: 129 mmHg on 2026-07-06.",
+  "tags": []
+ },
+ {
+  "id": "C20",
+  "kind": "vital",
+  "date": "2026-07-06",
+  "text": "Diastolic blood pressure: 83 mmHg on 2026-07-06.",
+  "tags": []
+ },
+ {
+  "id": "C21",
+  "kind": "vital",
+  "date": "2026-07-06",
+  "text": "Height: 164 cm on 2026-07-06.",
+  "tags": []
+ },
+ {
+  "id": "C22",
+  "kind": "social",
+  "date": "2026-07-06",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-07-06).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-21",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-21 Dr. S. Moretti",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-21",
+  "text": "Tonette Runolfsdottir, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-21",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-21",
+  "text": "Type 2 diabetes. HbA1c 8.9% drawn 2026-09-27, two weeks before this visit. No weakness or cauda equina signs, so no urgent surgical indication.",
+  "tags": [
+   "type2_diabetes",
+   "hba1c"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-21",
+  "text": "Neurogenic claudication with leg pain on walking and significant functional impairment. 4 months of conservative care: in-person physical therapy plus NSAIDs, within the past year. No weakness or cauda equina signs.",
+  "tags": [
+   "neurogenic_claudication_or_radicular_pain_with_functional_impairment",
+   "symptomatic_unremitting_pain_radiculopathy_or_claudication",
+   "conservative_care_months"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-03",
+  "text": "MRI lumbar spine and flexion-extension radiographs (imaging) 2026-09-03 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-03",
+  "text": "Degenerative spondylolisthesis, Meyerding grade II, L4 on L5, with 5 mm of translation on flexion-extension films. Moderate to severe central canal stenosis at L4-L5 on MRI.",
+  "tags": [
+   "meyerding_grade",
+   "translation_mm",
+   "stenosis_on_imaging"
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2026-09-16",
+  "text": "Physical therapy discharge summary (pt_summary) 2026-09-16 Physical therapist",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "pt_summary",
+  "date": "2026-09-16",
+  "text": "In-person physical therapy over 4 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.",
+  "tags": [
+   "conservative_care_months",
+   "conservative_care_weeks"
+  ]
+ }
+]

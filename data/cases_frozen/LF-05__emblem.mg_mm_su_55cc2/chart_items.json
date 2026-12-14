@@ -1,0 +1,229 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Chet Balistreri; MRN SYN-293b5046; date of birth 1970-09-16; age 56; sex M; chart date 2026-10-08.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1987-11-04",
+  "text": "Active problem: Risk activity involvement (finding), since 1987-11-04.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1988-11-09",
+  "text": "Active problem: Educated to high school level (finding), since 1988-11-09.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1988-11-09",
+  "text": "Active problem: Serving in military service (finding), since 1988-11-09.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "1989-10-31",
+  "text": "Active problem: Major depressive disorder (disorder), since 1989-10-31.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "1995-11-21",
+  "text": "Active problem: Prediabetes (finding), since 1995-11-21.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "1995-11-21",
+  "text": "Active problem: Anemia (disorder), since 1995-11-21.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2001-11-27",
+  "text": "Active problem: Smokes tobacco daily (finding), since 2001-11-27.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2001-11-27",
+  "text": "Active problem: Opioid abuse, since 2001-11-27.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2021-09-22",
+  "text": "Active problem: Full-time employment (finding), since 2021-09-22.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2021-10-13",
+  "text": "Active problem: Loss of teeth (disorder), since 2021-10-13.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2024-10-09",
+  "text": "Active problem: Medication review due (situation), since 2024-10-09.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "medication",
+  "date": "1998-11-25",
+  "text": "Active medication: 24 HR nicotine 0.292 MG/HR Transdermal System, started 1998-11-25.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "medication",
+  "date": "1989-11-01",
+  "text": "Active medication: FLUoxetine 20 MG Oral Capsule, started 1989-11-01.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "medication",
+  "date": "1995-11-29",
+  "text": "Active medication: ferrous sulfate 325 MG Oral Tablet, started 1995-11-29.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "vital",
+  "date": "2026-10-21",
+  "text": "Systolic blood pressure: 128 mmHg on 2026-10-21.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "vital",
+  "date": "2026-10-21",
+  "text": "Diastolic blood pressure: 82 mmHg on 2026-10-21.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "vital",
+  "date": "2026-10-21",
+  "text": "Height: 181 cm on 2026-10-21.",
+  "tags": []
+ },
+ {
+  "id": "C19",
+  "kind": "social",
+  "date": "2026-10-21",
+  "text": "Tobacco smoking status: Ex-smoker (finding) (recorded 2026-10-21).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-18",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-18 Dr. P. Banerjee",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-18",
+  "text": "Chet Balistreri, 50-year-old man, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-18",
+  "text": "Tobacco: smokes one pack per day, no cessation attempt, and no nicotine or cotinine test has been obtained.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-18",
+  "text": "Not diabetic.",
+  "tags": [
+   "type2_diabetes"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-18",
+  "text": "Previous instrumented lumbar fusion performed 14 months ago. Initially had significant relief of pain after the first surgery, and now has persistent axial low back pain refractory to medication and physical therapy.",
+  "tags": [
+   "months_since_initial_fusion",
+   "significant_relief_after_first_surgery",
+   "refractory_to_medical_management_with_persistent_axial_pain"
+  ]
+ },
+ {
+  "id": "D01.p5",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-18",
+  "text": "Rationale for repeat surgery over less invasive treatment: injections and bracing have been tried without durable benefit and imaging shows remediable pathology.",
+  "tags": [
+   "rationale_surgery_over_less_invasive_documented"
+  ]
+ },
+ {
+  "id": "D01.p6",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-18",
+  "text": "The patient signed documentation that they took part in the decision and understand the high rate of failure and complications of repeat fusion.",
+  "tags": [
+   "signed_informed_decision_documented"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-03",
+  "text": "CT lumbar spine with reconstructions (imaging) 2026-09-03 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-03",
+  "text": "Lack of bridging bone across the L4-L5 interbody space and lucency around the screws, consistent with pseudarthrosis, 14 months after fusion. No screw fracture, loosening or rod breakage; hardware intact.",
+  "tags": [
+   "pseudarthrosis_on_imaging",
+   "hardware_failure_on_imaging"
+  ]
+ }
+]

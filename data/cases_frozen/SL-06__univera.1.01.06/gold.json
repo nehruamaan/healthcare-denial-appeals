@@ -1,0 +1,65 @@
+{
+ "case_id": "SL-06",
+ "policy_key": "univera.1.01.06",
+ "pathway": "cpap_continuation",
+ "kind": "test",
+ "expected_overall": "not_met",
+ "expected_action": "appeal_not_supported",
+ "key_expected": "Does not meet criteria",
+ "key_deciding": "Continuation needs use on 70% of nights; 65% falls short.",
+ "criteria": {
+  "UNI.CPAP.CONT.IMPROVED_AHI": "met",
+  "UNI.CPAP.CONT.SYMPTOMS_RESOLVED": "met",
+  "UNI.CPAP.CONT.NIGHTS": "not_met",
+  "UNI.CPAP.CONT.HOURS": "met"
+ },
+ "scored_criteria": [
+  "UNI.CPAP.CONT.IMPROVED_AHI",
+  "UNI.CPAP.CONT.SYMPTOMS_RESOLVED",
+  "UNI.CPAP.CONT.NIGHTS",
+  "UNI.CPAP.CONT.HOURS"
+ ],
+ "groups": {
+  "cpap_continuation.ROOT": "not_met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "UNI.CPAP.CONT.IMPROVED_AHI": [
+   "D01.p3",
+   "D02.p1"
+  ],
+  "UNI.CPAP.CONT.SYMPTOMS_RESOLVED": [
+   "D02.p2"
+  ],
+  "UNI.CPAP.CONT.NIGHTS": [
+   "D01.p2"
+  ],
+  "UNI.CPAP.CONT.HOURS": [
+   "D01.p2"
+  ]
+ },
+ "scored_separately": true,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "cpap_initial",
+   "text": "No BMI limit or weight requirement."
+  },
+  {
+   "pathway": "cpap_initial",
+   "text": "No smoking or nicotine rule."
+  },
+  {
+   "pathway": "cpap_initial",
+   "text": "No minimum Epworth score; any documented OSA symptom suffices in the mild range."
+  },
+  {
+   "pathway": "cpap_initial",
+   "text": "Home sleep testing is accepted; in-lab PSG is not required."
+  },
+  {
+   "pathway": "cpap_continuation",
+   "text": "No requirement for a repeat sleep study."
+  }
+ ]
+}

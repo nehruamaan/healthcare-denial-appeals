@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-P1",
+ "policy_key": "aetna.cpb0157",
+ "payer": "Aetna",
+ "policy_id": "CPB 0157",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-15",
+ "patient_id": "26aa011e-0d75-d1a3-3c5a-560a9450cc9d",
+ "kind": "practice",
+ "denial_reason": "BMI is below the covered range.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial"
+}

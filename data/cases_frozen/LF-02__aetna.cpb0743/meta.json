@@ -1,0 +1,16 @@
+{
+ "case_id": "LF-02",
+ "policy_key": "aetna.cpb0743",
+ "payer": "Aetna",
+ "policy_id": "CPB 0743",
+ "pathway": "lumbar_fusion",
+ "request_date": "2026-10-05",
+ "patient_id": "9255b577-57ec-5114-269d-ae0e5e12f290",
+ "kind": "test",
+ "denial_reason": "The Cobb angle must exceed 50 degrees; the reported angle does not.",
+ "service": [
+  "22630",
+  "Lumbar interbody fusion"
+ ],
+ "lob": "Commercial"
+}

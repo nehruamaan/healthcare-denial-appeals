@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-06",
+ "policy_key": "aetna.cpb0157",
+ "payer": "Aetna",
+ "policy_id": "CPB 0157",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-20",
+ "patient_id": "2a89ee40-606f-4df2-9e77-80aeb1304f4f",
+ "kind": "test",
+ "denial_reason": "The behavioral health assessment is outdated and does not satisfy the policy.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial"
+}

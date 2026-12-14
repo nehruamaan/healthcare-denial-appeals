@@ -1,0 +1,198 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Laraine Bednar; MRN SYN-9255b577; date of birth 1982-05-06; age 44; sex F; chart date 2026-10-05.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1993-04-23",
+  "text": "Active problem: Adolescent idiopathic scoliosis (disorder), since 1993-04-23.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "2001-04-12",
+  "text": "Active problem: Transport problem (finding), since 2001-04-12.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2001-04-12",
+  "text": "Active problem: Received higher education (finding), since 2001-04-12.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2001-06-07",
+  "text": "Active problem: Lack of access to transportation (finding), since 2001-06-07.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2002-09-17",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2002-09-17.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2003-12-04",
+  "text": "Active problem: Recurrent urinary tract infection (disorder), since 2003-12-04.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2024-05-16",
+  "text": "Active problem: Medication review due (situation), since 2024-05-16.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2025-04-25",
+  "text": "Active problem: Sleep disorder (disorder), since 2025-04-25.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2025-05-27",
+  "text": "Active problem: Obstructive sleep apnea syndrome (disorder), since 2025-05-27.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2026-05-21",
+  "text": "Active problem: Full-time employment (finding), since 2026-05-21.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2026-05-21",
+  "text": "Active problem: Essential hypertension (disorder), since 2026-05-21.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "medication",
+  "date": "1986-02-09",
+  "text": "Active medication: Chlorpheniramine Maleate 2 MG/ML Oral Solution, started 1986-02-09.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "medication",
+  "date": "2026-05-21",
+  "text": "Active medication: amLODIPine 2.5 MG Oral Tablet, started 2026-05-21.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "vital",
+  "date": "2026-10-18",
+  "text": "Systolic blood pressure: 131 mmHg on 2026-10-18.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "vital",
+  "date": "2026-10-18",
+  "text": "Diastolic blood pressure: 89 mmHg on 2026-10-18.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "vital",
+  "date": "2026-05-21",
+  "text": "Height: 153 cm on 2026-05-21.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "social",
+  "date": "2026-05-21",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-05-21).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-15",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-15 Dr. J. Alvarez",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-15",
+  "text": "Laraine Bednar, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-15",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-15",
+  "text": "Not diabetic.",
+  "tags": [
+   "type2_diabetes"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-15",
+  "text": "Progressive adult idiopathic scoliosis with functional impairment (cannot stand more than 20 minutes or walk a block). 4 months of conservative care with in-person physical therapy and NSAIDs within the past year, without relief.",
+  "tags": [
+   "functional_impairment",
+   "conservative_care_months"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-08-26",
+  "text": "Standing full-length spine radiographs (imaging) 2026-08-26 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-08-26",
+  "text": "Lumbar curve Cobb angle measured at 45 degrees; skeletally mature. No spinal cord compression.",
+  "tags": [
+   "cobb_angle"
+  ]
+ }
+]

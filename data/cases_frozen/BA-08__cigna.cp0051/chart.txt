@@ -1,0 +1,40 @@
+SYNTHETIC PATIENT CHART, case BA-08 (all content is synthetic; no real patient data)
+[C01] Patient Nicky Hirthe; MRN SYN-c154e690; date of birth 1991-06-07; age 35; sex M; chart date 2026-10-22.
+[C02] Active problem: Risk activity involvement (finding), since 2008-07-25.
+[C03] Active problem: Only received primary school education (finding), since 2009-07-31.
+[C04] Active problem: Serving in military service (finding), since 2009-07-31.
+[C05] Active problem: Chronic neck pain (finding), since 2014-02-02.
+[C06] Active problem: Chronic low back pain (finding), since 2014-02-02.
+[C07] Active problem: Chronic pain (finding), since 2014-02-02.
+[C08] Active problem: Chronic sinusitis (disorder), since 2014-03-15.
+[C09] Active problem: Loss of teeth (disorder), since 2020-10-09.
+[C10] Active problem: Gout, since 2020-11-26.
+[C11] Active problem: Smokes tobacco daily (finding), since 2023-10-06.
+[C12] Active problem: Misuses drugs (finding), since 2023-10-06.
+[C13] Active problem: Medication review due (situation), since 2025-10-17.
+[C14] Active problem: Full-time employment (finding), since 2026-10-23.
+[C15] Active medication: 24 HR nicotine 0.292 MG/HR Transdermal System, started 2022-09-30.
+[C16] Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-10-23.
+[C17] Systolic blood pressure: 106 mmHg on 2026-10-23.
+[C18] Diastolic blood pressure: 71 mmHg on 2026-10-23.
+[C19] Height: 181 cm on 2026-10-23.
+[C20] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-10-23).
+
+[D01] DOCUMENT: Bariatric surgery consultation | date 2026-10-15 | author Dr. L. Chen
+[D01.p1] Nicky Hirthe, 46-year-old man, referred for bariatric surgery (sleeve gastrectomy or Roux-en-Y gastric bypass).
+[D01.p2] Measured at the start of the preoperative program: height 181 cm, weight 131.3 kg, BMI 40 kg/m2.
+[D01.p3] Comorbidities: none documented; no cardiac history; no prior bariatric surgery.
+[D01.p4] Tobacco: smokes about one pack per day, no quit date set, no cessation program started.
+[D01.p5] Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.
+[D01.p6] The surgeon and facility are credentialed for bariatric surgery by the plan.
+
+[D02] DOCUMENT: Medically supervised weight management program summary | date 2026-10-08 | author Weight management clinic
+[D02.p1] Physician- and dietitian-supervised weight management, 26 weekly sessions over 6 months, from 2026-04-09 to 2026-10-08 (ended 2 weeks before this request).
+[D02.p2] Each month's record documents vital signs including weight, the current dietary plan, the physical activity program and behavioral interventions. Weight loss was not sustained and the patient regained to baseline.
+
+[D03] DOCUMENT: Registered dietitian nutritional evaluation | date 2026-09-02 | author Clinical nutrition
+[D03.p1] Comprehensive nutritional assessment completed, including diet history, micronutrient screening and counseling on pre- and post-operative eating.
+
+[D04] DOCUMENT: Psychological evaluation for bariatric surgery | date 2026-09-07 | author Clinical psychologist
+[D04.p1] Psychological evaluation dated 2026-09-07. Assessed psychosocial functioning, substance use, and eating behaviors; no maladaptive eating disorder identified.
+[D04.p2] No behavioral health contraindication to the proposed surgery. The patient is cleared for bariatric surgery without reservation, understands the risks and benefits, and is willing and able to comply with pre- and post-operative plans.

@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-P1",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_initial",
+ "request_date": "2026-10-14",
+ "patient_id": "ceeea1a1-bb5c-04bb-b8e8-4bef689f27dc",
+ "kind": "practice",
+ "denial_reason": "No associated symptoms are documented.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, initial 90-day trial"
+ ],
+ "lob": "Commercial"
+}

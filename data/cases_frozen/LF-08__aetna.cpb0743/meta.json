@@ -1,0 +1,16 @@
+{
+ "case_id": "LF-08",
+ "policy_key": "aetna.cpb0743",
+ "payer": "Aetna",
+ "policy_id": "CPB 0743",
+ "pathway": "lumbar_fusion",
+ "request_date": "2026-10-11",
+ "patient_id": "580c9794-bac7-bc0f-4620-c3af0400250e",
+ "kind": "test",
+ "denial_reason": "HbA1c of 8.9% exceeds the requirement of less than 8% within 3 months of surgery.",
+ "service": [
+  "22630",
+  "Lumbar interbody fusion"
+ ],
+ "lob": "Commercial"
+}

@@ -1,0 +1,16 @@
+{
+ "case_id": "LF-05",
+ "policy_key": "emblem.mg_mm_su_55cc2",
+ "payer": "EmblemHealth",
+ "policy_id": "MG.MM.SU.55cC2",
+ "pathway": "lumbar_fusion_repeat",
+ "request_date": "2026-10-08",
+ "patient_id": "293b5046-ff66-69d2-6e7d-8d68a20ec3fb",
+ "kind": "test",
+ "denial_reason": "Documented non-smoking for 3 months before surgery is required.",
+ "service": [
+  "22633",
+  "Repeat lumbar fusion"
+ ],
+ "lob": "Commercial"
+}

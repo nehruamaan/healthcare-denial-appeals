@@ -1,0 +1,83 @@
+{
+ "case_id": "LF-03",
+ "policy_key": "emblem.mg_mm_su_55cc2",
+ "pathway": "lumbar_fusion_repeat",
+ "kind": "test",
+ "expected_overall": "met",
+ "expected_action": "appeal_supported",
+ "key_expected": "Meets criteria",
+ "key_deciding": "Pseudarthrosis on imaging 6+ months after fusion, refractory, with prior relief.",
+ "criteria": {
+  "EMB.LF.REP.PSEUDO.IMAGING": "met",
+  "EMB.LF.REP.PSEUDO.6M": "met",
+  "EMB.LF.REP.PSEUDO.REFRACTORY": "met",
+  "EMB.LF.REP.PSEUDO.PRIOR_RELIEF": "met",
+  "EMB.LF.REP.DOCS.RATIONALE": "met",
+  "EMB.LF.REP.DOCS.SIGNED": "met",
+  "EMB.LF.REP.NONSMOKE": "met"
+ },
+ "scored_criteria": [
+  "EMB.LF.REP.PSEUDO.IMAGING",
+  "EMB.LF.REP.PSEUDO.6M",
+  "EMB.LF.REP.PSEUDO.REFRACTORY",
+  "EMB.LF.REP.PSEUDO.PRIOR_RELIEF",
+  "EMB.LF.REP.DOCS.RATIONALE",
+  "EMB.LF.REP.DOCS.SIGNED",
+  "EMB.LF.REP.NONSMOKE"
+ ],
+ "groups": {
+  "lumbar_fusion_repeat.ROOT": "met",
+  "lumbar_fusion_repeat.PSEUDO": "met",
+  "lumbar_fusion_repeat.REPEAT_DOCS": "met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "EMB.LF.REP.PSEUDO.IMAGING": [
+   "D02.p1"
+  ],
+  "EMB.LF.REP.PSEUDO.6M": [
+   "D01.p4"
+  ],
+  "EMB.LF.REP.PSEUDO.REFRACTORY": [
+   "D01.p4"
+  ],
+  "EMB.LF.REP.PSEUDO.PRIOR_RELIEF": [
+   "D01.p4"
+  ],
+  "EMB.LF.REP.DOCS.RATIONALE": [
+   "D01.p5"
+  ],
+  "EMB.LF.REP.DOCS.SIGNED": [
+   "D01.p6"
+  ],
+  "EMB.LF.REP.NONSMOKE": []
+ },
+ "scored_separately": false,
+ "key_assumption": true,
+ "not_required": [
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No HbA1c or diabetes rule."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No lab-confirmed nicotine test; the rule is documented non-smoking for 3 months."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No minimum translation in millimetres or Meyerding grade for listhesis; it must only be demonstrated on imaging."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No age limit and no BMI limit."
+  },
+  {
+   "pathway": "lumbar_fusion_repeat",
+   "text": "No 12-month minimum since the first fusion; the minimum is 6 months."
+  },
+  {
+   "pathway": "lumbar_fusion_repeat",
+   "text": "No hardware-failure requirement."
+  }
+ ]
+}

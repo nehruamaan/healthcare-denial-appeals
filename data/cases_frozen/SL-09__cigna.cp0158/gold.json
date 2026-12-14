@@ -1,0 +1,78 @@
+{
+ "case_id": "SL-09",
+ "policy_key": "cigna.cp0158",
+ "pathway": "hgns",
+ "kind": "test",
+ "expected_overall": "not_met",
+ "expected_action": "appeal_not_supported",
+ "key_expected": "Does not meet criteria",
+ "key_deciding": "BMI 42 is above the Inspire limit of 40.",
+ "criteria": {
+  "CG158.HGNS.AGE": "met",
+  "CG158.HGNS.AHI_MIN": "met",
+  "CG158.HGNS.AHI_MAX": "met",
+  "CG158.HGNS.BMI": "not_met",
+  "CG158.HGNS.CENTRAL": "met",
+  "CG158.HGNS.DISE": "met",
+  "CG158.HGNS.PAP_FAIL": "not_enough_information",
+  "CG158.HGNS.PAP_INTOL": "met",
+  "CG158.HGNS.PAP_UNWILL": "not_enough_information"
+ },
+ "scored_criteria": [
+  "CG158.HGNS.AGE",
+  "CG158.HGNS.AHI_MIN",
+  "CG158.HGNS.AHI_MAX",
+  "CG158.HGNS.BMI",
+  "CG158.HGNS.CENTRAL",
+  "CG158.HGNS.DISE",
+  "CG158.HGNS.PAP_INTOL"
+ ],
+ "groups": {
+  "hgns.ROOT": "not_met",
+  "hgns.PAP": "met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "CG158.HGNS.AGE": [],
+  "CG158.HGNS.AHI_MIN": [
+   "D01.p2"
+  ],
+  "CG158.HGNS.AHI_MAX": [
+   "D01.p2"
+  ],
+  "CG158.HGNS.BMI": [
+   "D04.p1"
+  ],
+  "CG158.HGNS.CENTRAL": [
+   "D01.p3"
+  ],
+  "CG158.HGNS.DISE": [
+   "D02.p2"
+  ],
+  "CG158.HGNS.PAP_FAIL": [],
+  "CG158.HGNS.PAP_INTOL": [
+   "D03.p2"
+  ],
+  "CG158.HGNS.PAP_UNWILL": []
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "hgns",
+   "text": "No minimum BMI."
+  },
+  {
+   "pathway": "hgns",
+   "text": "No smoking or nicotine rule."
+  },
+  {
+   "pathway": "hgns",
+   "text": "No oral appliance (MRA) trial is required for the nerve stimulator; it is required for UPPP and multi-level surgery only."
+  },
+  {
+   "pathway": "hgns",
+   "text": "No upper age limit."
+  }
+ ]
+}

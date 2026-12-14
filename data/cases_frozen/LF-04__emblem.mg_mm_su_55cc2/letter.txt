@@ -1,0 +1,13 @@
+EmblemHealth Utilization Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-21
+Member: José Emilio366 Bustamante966, MRN SYN-ce8b8e69
+Plan type: Commercial
+Payer policy cited: EmblemHealth MG.MM.SU.55cC2
+Service requested: Repeat lumbar fusion (code 22633), request dated 2026-10-07
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: Medical necessity has not been established for repeat lumbar fusion.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

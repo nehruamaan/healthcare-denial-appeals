@@ -1,0 +1,43 @@
+policy_key: aetna.cpb0743
+drafted_by: claude (draft; needs human second pass)
+note: "Lumbar fusion criteria are section I.I (pages 10-12). General notes on nicotine and HbA1c are section II.A (page 17). Only indications used by the test cases are encoded. The policy's own instruction for scoliosis in people aged 25 or younger is to see CPB 0398."
+groups:
+  lumbar_fusion.ROOT: {logic: ALL}
+  lumbar_fusion.INDICATION: {logic: ANY, parent: lumbar_fusion.ROOT}
+  lumbar_fusion.SCOLIOSIS: {logic: ALL, parent: lumbar_fusion.INDICATION}
+  lumbar_fusion.LISTHESIS: {logic: ALL, parent: lumbar_fusion.INDICATION}
+  lumbar_fusion.LISTH_INSTAB: {logic: ANY, parent: lumbar_fusion.LISTHESIS}
+  lumbar_fusion.GENERAL: {logic: ALL, parent: lumbar_fusion.ROOT}
+  lumbar_fusion.DIABETES: {logic: ANY, parent: lumbar_fusion.GENERAL}
+  lumbar_fusion_repeat.ROOT: {logic: ALL}
+  lumbar_fusion_repeat.PSEUDO_TIME: {logic: ANY, parent: lumbar_fusion_repeat.ROOT}
+  lumbar_fusion_repeat.GENERAL: {logic: ALL, parent: lumbar_fusion_repeat.ROOT}
+  lumbar_fusion_repeat.NICOTINE: {logic: ANY, parent: lumbar_fusion_repeat.GENERAL}
+  lumbar_fusion_repeat.NICOTINE_RECENT: {logic: ALL, parent: lumbar_fusion_repeat.NICOTINE}
+criteria:
+  - {id: AET743.LF.SCOL.COBB, pathway: lumbar_fusion, group: lumbar_fusion.SCOLIOSIS, fact: cobb_angle, op: ">", value: 50, unit: degrees, population: "skeletally mature adults", page: 10, section: "I.I.1", excerpt: "Cobb angle greater than 50 degrees associated with functional"}
+  - {id: AET743.LF.SCOL.FUNCTION, pathway: lumbar_fusion, group: lumbar_fusion.SCOLIOSIS, fact: functional_impairment, op: present, value: true, page: 10, section: "I.I.1", excerpt: "impairment in skeletally mature adults, that has failed 3"}
+  - {id: AET743.LF.SCOL.CONSERVATIVE, pathway: lumbar_fusion, group: lumbar_fusion.SCOLIOSIS, fact: conservative_care_months, op: ">=", value: 3, unit: months, page: 10, section: "I.I.1", excerpt: "months of conservative management* (unless there is an", ambiguity: "Conservative care means in-person PT plus medications, within the past year (page 16 footnote)."}
+  - {id: AET743.LF.LISTH.IMAGING, pathway: lumbar_fusion, group: lumbar_fusion.LISTHESIS, fact: spondylolisthesis_with_instability_on_imaging, op: present, value: true, page: 11, section: "I.I.8", excerpt: "Spondylolisthesis with segmental instability confirmed by imaging studies"}
+  - {id: AET743.LF.LISTH.SYMPTOMS, pathway: lumbar_fusion, group: lumbar_fusion.LISTHESIS, fact: symptomatic_unremitting_pain_radiculopathy_or_claudication, op: present, value: true, page: 11, section: "I.I.8", excerpt: "with associated symptomatic unremitting low back pain, radiculopathy or neurogenic claudication"}
+  - {id: AET743.LF.LISTH.GRADE, pathway: lumbar_fusion, group: lumbar_fusion.LISTH_INSTAB, fact: meyerding_grade, op: ">=", value: 2, unit: grade, page: 12, section: "I.I.8.a", excerpt: "significant spondylolisthesis, grades II, III, IV, or V (see"}
+  - {id: AET743.LF.LISTH.DYNAMIC, pathway: lumbar_fusion, group: lumbar_fusion.LISTH_INSTAB, fact: dynamic_translation_mm_or_angular_motion_degrees, op: "any>=", value: {translation_mm: 4, angular_degrees: 10}, page: 12, section: "I.I.8.b", excerpt: "of at least 4 mm of translation or 10 degrees of angular", ambiguity: "Either 4 mm translation or 10 degrees angular motion on dynamic imaging."}
+  - {id: AET743.LF.LISTH.CONSERVATIVE_6W, pathway: lumbar_fusion, group: lumbar_fusion.LISTHESIS, fact: conservative_care_weeks, op: ">=", value: 6, unit: weeks, page: 12, section: "I.I.8.a-b", excerpt: "failed six weeks of conservative management", ambiguity: "Conservative care means in-person PT plus medications, within the past year (page 16 footnote)."}
+  - {id: AET743.LF.EXCL.DDD, pathway: lumbar_fusion, group: lumbar_fusion.GENERAL, fact: fusion_for_degenerative_disc_disease_only, op: "==", value: false, page: 19, section: "III", excerpt: "Lumbar spinal fusion for degenerative disc disease and all"}
+  - {id: AET743.LF.EXAM, pathway: lumbar_fusion, group: lumbar_fusion.GENERAL, fact: neurologic_exam_documented_by_surgeon, op: present, value: true, page: 17, section: "II.C", excerpt: "including a neurologic examination, has been performed by"}
+  - {id: AET743.LF.NICOTINE, pathway: lumbar_fusion, group: lumbar_fusion.GENERAL, fact: nicotine_free_weeks_before_surgery, op: ">=", value: 6, unit: weeks, page: 17, section: "II.A.1", excerpt: "Member should be nicotine-free (including smoking, use"}
+  - {id: AET743.LF.HBA1C, pathway: lumbar_fusion, group: lumbar_fusion.DIABETES, fact: hba1c_percent_within_3_months, op: "<", value: 8, unit: percent, timing: "within 3 months prior to surgery", page: 17, section: "II.A.2", excerpt: "should be less than 8 percent within 3 months prior to surgery", ambiguity: "Applies only if the member is diabetic. Waived for urgent indications."}
+  - {id: AET743.LF.NOT_DIABETIC, pathway: lumbar_fusion, group: lumbar_fusion.DIABETES, fact: diabetic, op: "==", value: false, page: 17, section: "II.A.2", excerpt: "If member is diabetic, their hemoglobin A1C (HbA1c)"}
+  - {id: AET743.LF.REP.PSEUDO.IMAGING, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.ROOT, fact: pseudarthrosis_on_imaging, op: present, value: true, page: 10, section: "I.I.2", excerpt: "Lumbar pseudarthrosis (defined as absence of bridging"}
+  - {id: AET743.LF.REP.PSEUDO.12M, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.PSEUDO_TIME, fact: months_since_fusion, op: ">=", value: 12, unit: months, page: 10, section: "I.I.2", excerpt: "after 12 months have elapsed since the time of fusion*"}
+  - {id: AET743.LF.REP.PSEUDO.HARDWARE, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.PSEUDO_TIME, fact: hardware_failure_on_imaging, op: present, value: true, page: 10, section: "I.I.2", excerpt: "pseudarthrosis with additional findings of hardware failure"}
+  - {id: AET743.LF.REP.NICOTINE.NONE, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.NICOTINE, fact: nicotine_use_within_past_year, op: "==", value: false, page: 17, section: "II.A.1", excerpt: "For persons with recent (within a year) nicotine use"}
+  - {id: AET743.LF.REP.NICOTINE.LAB, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.NICOTINE_RECENT, fact: nicotine_lab_ng_ml_within_6_weeks, op: "<=", value: 10, unit: ng/mL, page: 17, section: "II.A.1", excerpt: "level of less than or equal to 10 ng/ml (or urinary cotinine"}
+  - {id: AET743.LF.REP.NICOTINE.FREE6W, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.NICOTINE_RECENT, fact: nicotine_free_weeks_before_surgery, op: ">=", value: 6, unit: weeks, page: 17, section: "II.A.1", excerpt: "for at least 6 weeks prior to surgery."}
+  - {id: AET743.LF.REP.EXAM, pathway: lumbar_fusion_repeat, group: lumbar_fusion_repeat.GENERAL, fact: neurologic_exam_documented_by_surgeon, op: present, value: true, page: 17, section: "II.C", excerpt: "including a neurologic examination, has been performed by"}
+not_required:
+  - {pathway: lumbar_fusion, text: "No BMI limit."}
+  - {pathway: lumbar_fusion, text: "No minimum age beyond skeletally mature for the scoliosis route."}
+  - {pathway: lumbar_fusion, text: "Grade I spondylolisthesis alone does not qualify; it needs grade II or higher, or 4 mm translation or 10 degrees angular motion."}
+  - {pathway: lumbar_fusion_repeat, text: "No pseudarthrosis minimum of 6 months; for no hardware failure the minimum is 12 months."}
+  - {pathway: lumbar_fusion_repeat, text: "No rationale or signed informed-decision document is listed (that is an EmblemHealth rule)."}

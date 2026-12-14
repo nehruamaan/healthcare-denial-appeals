@@ -1,0 +1,29 @@
+policy_key: aetna.cpb0157
+drafted_by: claude (draft; needs human second pass)
+groups:
+  bariatric_initial.ROOT: {logic: ALL}
+  bariatric_initial.SEVERITY: {logic: ANY, parent: bariatric_initial.ROOT}
+  bariatric_initial.CLASS2: {logic: ALL, parent: bariatric_initial.SEVERITY}
+  bariatric_initial.SEVERE_CM: {logic: ANY, parent: bariatric_initial.CLASS2}
+  bariatric_initial.PROGRAM: {logic: ALL, parent: bariatric_initial.ROOT}
+criteria:
+  - {id: AET157.BAR.AGE, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: age, op: ">=", value: 18, unit: years, population: adults, page: 2, section: "I.A.1.a", excerpt: "For adults aged 18 years or older, presence of"}
+  - {id: AET157.BAR.BMI40, pathway: bariatric_initial, group: bariatric_initial.SEVERITY, fact: bmi_before_preop_program, op: ">=", value: 40, unit: kg/m2, page: 2, section: "I.A.1.a.i", excerpt: "or equal to 40 kg/m", ambiguity: "BMI measured prior to the preoperative preparatory program. Asian ancestry threshold is 37.5."}
+  - {id: AET157.BAR.BMI35, pathway: bariatric_initial, group: bariatric_initial.CLASS2, fact: bmi_before_preop_program, op: ">=", value: 35, unit: kg/m2, page: 2, section: "I.A.1.a.ii", excerpt: "BMI greater than or equal to 35 kg/m"}
+  - {id: AET157.BAR.CM.OSA, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: clinically_significant_osa, op: present, value: true, page: 2, section: "I.A.1.a.ii.a", excerpt: "Clinically significant obstructive sleep apnea", ambiguity: "Defined as meeting CPB 0004 treatment criteria (another policy, not in this corpus)."}
+  - {id: AET157.BAR.CM.CHD, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: coronary_heart_disease_objective, op: present, value: true, page: 3, section: "I.A.1.a.ii.b", excerpt: "Coronary heart disease, with objective"}
+  - {id: AET157.BAR.CM.HTN, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: refractory_hypertension_3_agents, op: present, value: true, page: 3, section: "I.A.1.a.ii.c", excerpt: "Medically refractory hypertension (blood", ambiguity: "Needs BP above 140/90 despite 3 antihypertensives of different classes."}
+  - {id: AET157.BAR.CM.T2DM, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: type2_diabetes, op: present, value: true, page: 3, section: "I.A.1.a.ii.d", excerpt: "Type 2 diabetes mellitus; or"}
+  - {id: AET157.BAR.CM.MASH, pathway: bariatric_initial, group: bariatric_initial.SEVERE_CM, fact: mash, op: present, value: true, page: 3, section: "I.A.1.a.ii.e", excerpt: "Metabolic dysfunction-associated"}
+  - {id: AET157.BAR.PRIOR_WL, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: prior_weight_loss_attempt_unsuccessful, op: present, value: true, page: 3, section: "I.A.2", excerpt: "Member has attempted weight loss in the past without"}
+  - {id: AET157.BAR.PROGRAM.SESSIONS, pathway: bariatric_initial, group: bariatric_initial.PROGRAM, fact: behavioral_program_sessions, op: ">=", value: 12, unit: sessions, population: "separate dates, any duration", page: 4, section: "I.A.2.a", excerpt: "Program must be intensive (12 or"}
+  - {id: AET157.BAR.PROGRAM.RECENT, pathway: bariatric_initial, group: bariatric_initial.PROGRAM, fact: behavioral_program_final_session_years_before_surgery, op: "<=", value: 2, unit: years, page: 4, section: "I.A.2.a", excerpt: "occur within 2 years prior to"}
+  - {id: AET157.BAR.PROGRAM.COMPONENTS, pathway: bariatric_initial, group: bariatric_initial.PROGRAM, fact: program_has_nutrition_activity_behavior, op: present, value: true, page: 4, section: "I.A.2.c", excerpt: "have components focusing on nutrition, physical activity, and behavioral modification"}
+  - {id: AET157.BAR.PROGRAM.DOCUMENTED, pathway: bariatric_initial, group: bariatric_initial.PROGRAM, fact: program_participation_documented, op: present, value: true, page: 4, section: "I.A.2.a", excerpt: "documented in the medical record. Records must"}
+  - {id: AET157.BAR.BH_ASSESS, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: behavioral_health_assessment, op: present, value: true, page: 4, section: "I.A.3", excerpt: "must be assessed by a qualified behavioral health clinician for psychosocial"}
+not_required:
+  - {pathway: bariatric_initial, text: "No tobacco or nicotine criterion. Page 25 background text mentions cessation counseling but it is not a selection criterion."}
+  - {pathway: bariatric_initial, text: "No timing rule for the behavioral health assessment."}
+  - {pathway: bariatric_initial, text: "Program need not be physician-supervised; coaches, dietitians or commercial programs count."}
+  - {pathway: bariatric_initial, text: "No minimum program duration in months; the test is 12 or more sessions."}
+  - {pathway: bariatric_initial, text: "Hyperlipidemia and controlled hypertension on fewer than 3 drugs are not qualifying comorbidities."}

@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-06",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_continuation",
+ "request_date": "2026-10-10",
+ "patient_id": "23c94034-f050-04d5-c5a3-2d42bf3ccc7f",
+ "kind": "test",
+ "denial_reason": "Device use on 65% of nights does not meet the 70% compliance standard for continuation.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, continuation after 90-day trial"
+ ],
+ "lob": "Commercial"
+}

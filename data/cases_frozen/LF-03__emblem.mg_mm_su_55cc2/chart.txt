@@ -1,0 +1,27 @@
+SYNTHETIC PATIENT CHART, case LF-03 (all content is synthetic; no real patient data)
+[C01] Patient Patrina Hilll; MRN SYN-90d97aa1; date of birth 1976-01-24; age 50; sex F; chart date 2026-10-06.
+[C02] Active problem: Lack of access to transportation (finding), since 1994-03-19.
+[C03] Active problem: Educated to high school level (finding), since 1994-03-19.
+[C04] Active problem: Transport problem (finding), since 1995-03-25.
+[C05] Active problem: Anemia (disorder), since 2004-01-17.
+[C06] Active problem: Prediabetes (finding), since 2004-01-17.
+[C07] Active problem: Has a criminal record (finding), since 2004-04-03.
+[C08] Active problem: History of tubal ligation (situation), since 2011-08-10.
+[C09] Active problem: Unhealthy alcohol drinking behavior (finding), since 2022-02-12.
+[C10] Active problem: Limited social contact (finding), since 2022-02-12.
+[C11] Active problem: Full-time employment (finding), since 2026-01-24.
+[C12] Systolic blood pressure: 124 mmHg on 2026-01-25.
+[C13] Diastolic blood pressure: 73 mmHg on 2026-01-25.
+[C14] Height: 162 cm on 2026-01-25.
+[C15] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-01-25).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-16 | author Dr. S. Moretti
+[D01.p1] Patrina Hilll, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Not diabetic.
+[D01.p4] Previous instrumented lumbar fusion performed 8 months ago. Initially had significant relief of pain after the first surgery, and now has persistent axial low back pain refractory to medication and physical therapy.
+[D01.p5] Rationale for repeat surgery over less invasive treatment: injections and bracing have been tried without durable benefit and imaging shows remediable pathology.
+[D01.p6] The patient signed documentation that they took part in the decision and understand the high rate of failure and complications of repeat fusion.
+
+[D02] DOCUMENT: CT lumbar spine with reconstructions | date 2026-09-01 | author Radiology
+[D02.p1] Lack of bridging bone across the L4-L5 interbody space and lucency around the screws, consistent with pseudarthrosis, 8 months after fusion. No screw fracture, loosening or rod breakage; hardware intact.

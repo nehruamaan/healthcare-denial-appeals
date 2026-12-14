@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-09",
+ "policy_key": "cigna.cp0158",
+ "payer": "Cigna",
+ "policy_id": "CP 0158",
+ "pathway": "hgns",
+ "request_date": "2026-10-13",
+ "patient_id": "82e8875f-75e1-adbc-ae8c-be3857ff62c0",
+ "kind": "test",
+ "denial_reason": "The member's BMI exceeds the limit for hypoglossal nerve stimulation.",
+ "service": [
+  "64582",
+  "Implantation of hypoglossal nerve stimulator"
+ ],
+ "lob": "Commercial"
+}

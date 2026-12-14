@@ -1,0 +1,34 @@
+SYNTHETIC PATIENT CHART, case LF-10 (all content is synthetic; no real patient data)
+[C01] Patient Ana Ryan; MRN SYN-61f0d3ca; date of birth 1974-12-04; age 51; sex F; chart date 2026-10-13.
+[C02] Active problem: Chronic sinusitis (disorder), since 1986-03-07.
+[C03] Active problem: Chronic intractable migraine without aura (disorder), since 1990-04-03.
+[C04] Active problem: Chronic pain (finding), since 1990-07-23.
+[C05] Active problem: Impacted molars (disorder), since 1990-08-29.
+[C06] Active problem: Dependent drug abuse (disorder), since 1992-11-26.
+[C07] Active problem: Lack of access to transportation (finding), since 1993-01-27.
+[C08] Active problem: Only received primary school education (finding), since 1993-01-27.
+[C09] Active problem: Transport problem (finding), since 1994-02-02.
+[C10] Active problem: Osteoarthritis of hip (disorder), since 2010-05-10.
+[C11] Active problem: Chronic neck pain (finding), since 2014-01-31.
+[C12] Active problem: Chronic low back pain (finding), since 2014-01-31.
+[C13] Active problem: Victim of intimate partner abuse (finding), since 2016-07-06.
+[C14] Active problem: Past pregnancy history of miscarriage (situation), since 2016-10-04.
+[C15] Active problem: Has a criminal record (finding), since 2017-03-01.
+[C16] Active problem: Medication review due (situation), since 2023-04-05.
+[C17] Active problem: Stress (finding), since 2025-04-16.
+[C18] Active problem: Full-time employment (finding), since 2026-04-22.
+[C19] Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-04-23.
+[C20] Active medication: Naproxen sodium 220 MG Oral Tablet, started 2010-05-11.
+[C21] Systolic blood pressure: 128 mmHg on 2026-04-23.
+[C22] Diastolic blood pressure: 82 mmHg on 2026-04-23.
+[C23] Height: 155 cm on 2026-04-23.
+[C24] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-04-23).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-23 | author Dr. J. Alvarez
+[D01.p1] Ana Ryan, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Not diabetic.
+[D01.p4] Three years of chronic low back pain without leg symptoms. Has completed 12 months of conservative care including in-person physical therapy and NSAIDs within the past year.
+
+[D02] DOCUMENT: MRI lumbar spine | date 2026-08-29 | author Radiology
+[D02.p1] L4-L5 disc desiccation and height loss consistent with degenerative disc disease. No spinal stenosis. No spondylolisthesis.

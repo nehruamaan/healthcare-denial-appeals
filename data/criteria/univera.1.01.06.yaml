@@ -1,0 +1,26 @@
+policy_key: univera.1.01.06
+drafted_by: claude (draft; needs human second pass)
+groups:
+  cpap_initial.ROOT: {logic: ALL}
+  cpap_initial.ADULT_PATH: {logic: ANY, parent: cpap_initial.ROOT}
+  cpap_initial.MILD: {logic: ALL, parent: cpap_initial.ADULT_PATH}
+  cpap_initial.MILD_SYM: {logic: ANY, parent: cpap_initial.MILD}
+  cpap_continuation.ROOT: {logic: ALL}
+criteria:
+  - {id: UNI.CPAP.INIT.ADULT, pathway: cpap_initial, group: cpap_initial.ROOT, fact: age, op: ">=", value: 18, unit: years, page: 1, section: "I.A", population: adults, excerpt: "Initial 90-day trial (Adult) must meet ONE of the following indications", ambiguity: "Policy says Adult; children are under 18 (I.B)."}
+  - {id: UNI.CPAP.INIT.TEST, pathway: cpap_initial, group: cpap_initial.ROOT, fact: sleep_test_type, op: in, value: [PSG, HST], page: 1, section: "I.A.1", excerpt: "Polysomnography (PSG) or home sleep testing (HST) results documenting"}
+  - {id: UNI.CPAP.INIT.MILD.AHI_GT5, pathway: cpap_initial, group: cpap_initial.MILD, fact: ahi_or_rdi, op: ">", value: 5, unit: events/hour, page: 1, section: "I.A.1", excerpt: "of >5 (five), and <15 respiratory events per hour", ambiguity: "Boundary: exactly 5 is outside the mild range."}
+  - {id: UNI.CPAP.INIT.MILD.AHI_LT15, pathway: cpap_initial, group: cpap_initial.MILD, fact: ahi_or_rdi, op: "<", value: 15, unit: events/hour, page: 1, section: "I.A.1", excerpt: "of >5 (five), and <15 respiratory events per hour"}
+  - {id: UNI.CPAP.INIT.MILD.SYMPTOM, pathway: cpap_initial, group: cpap_initial.MILD_SYM, fact: osa_symptoms, op: present, value: true, page: 1, section: "I.A.1.a", excerpt: "Symptoms of OSA (e.g., excessive daytime sleepiness, impaired cognition,"}
+  - {id: UNI.CPAP.INIT.MILD.CVD, pathway: cpap_initial, group: cpap_initial.MILD_SYM, fact: cardiovascular_disease, op: present, value: true, page: 1, section: "I.A.1.b", excerpt: "Documented cardiovascular diseases, including hypertension, ischemic heart disease,"}
+  - {id: UNI.CPAP.INIT.AHI_GE15, pathway: cpap_initial, group: cpap_initial.ADULT_PATH, fact: ahi_or_rdi, op: ">=", value: 15, unit: events/hour, page: 1, section: "I.A.2", excerpt: "an AHI or RDI of ≥15 respiratory events per hour", ambiguity: "Qualifies on its own; no symptom needed."}
+  - {id: UNI.CPAP.CONT.IMPROVED_AHI, pathway: cpap_continuation, group: cpap_continuation.ROOT, fact: ahi_improved_during_trial, op: present, value: true, page: 2, section: "III.A", excerpt: "Improved AHI and symptom resolution during trial; and", ambiguity: "Documentation is required (III)."}
+  - {id: UNI.CPAP.CONT.SYMPTOMS_RESOLVED, pathway: cpap_continuation, group: cpap_continuation.ROOT, fact: symptoms_resolved_during_trial, op: present, value: true, page: 2, section: "III.A", excerpt: "Improved AHI and symptom resolution during trial; and"}
+  - {id: UNI.CPAP.CONT.NIGHTS, pathway: cpap_continuation, group: cpap_continuation.ROOT, fact: pap_pct_nights_used, op: ">=", value: 70, unit: percent, timing: "consecutive 30-day period", page: 2, section: "III.B", excerpt: "using the device for 70% of the nights,", ambiguity: "Introduced with e.g. so the threshold is an example of demonstrated compliance, not an explicit minimum. Key treats it as a minimum. Score separately."}
+  - {id: UNI.CPAP.CONT.HOURS, pathway: cpap_continuation, group: cpap_continuation.ROOT, fact: pap_avg_hours_per_24h, op: ">=", value: 4, unit: hours, timing: "consecutive 30-day period", page: 2, section: "III.B", excerpt: "for an average of four (4) or more hours per 24-hour period", ambiguity: "Same e.g. wording as NIGHTS."}
+not_required:
+  - {pathway: cpap_initial, text: "No BMI limit or weight requirement."}
+  - {pathway: cpap_initial, text: "No smoking or nicotine rule."}
+  - {pathway: cpap_initial, text: "No minimum Epworth score; any documented OSA symptom suffices in the mild range."}
+  - {pathway: cpap_initial, text: "Home sleep testing is accepted; in-lab PSG is not required."}
+  - {pathway: cpap_continuation, text: "No requirement for a repeat sleep study."}
