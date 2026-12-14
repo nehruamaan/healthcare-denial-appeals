@@ -1,0 +1,29 @@
+SYNTHETIC PATIENT CHART, case SL-05 (all content is synthetic; no real patient data)
+[C01] Patient Óscar Araña; MRN SYN-f1d90bf7; date of birth 1963-10-24; age 63; sex M; chart date 2026-10-09.
+[C02] Active problem: Chronic sinusitis (disorder), since 1964-10-14.
+[C03] Active problem: Received higher education (finding), since 1981-12-17.
+[C04] Active problem: Has a criminal record (finding), since 1992-01-02.
+[C05] Active problem: Essential hypertension (disorder), since 2003-10-30.
+[C06] Active problem: Sleep disorder (disorder), since 2004-10-13.
+[C07] Active problem: Obstructive sleep apnea syndrome (disorder), since 2004-12-01.
+[C08] Active problem: Chronic pain (finding), since 2014-02-01.
+[C09] Active problem: Chronic neck pain (finding), since 2014-02-01.
+[C10] Active problem: Chronic low back pain (finding), since 2014-02-01.
+[C11] Active problem: Full-time employment (finding), since 2026-03-05.
+[C12] Active medication: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, started 2014-06-01.
+[C13] Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-03-05.
+[C14] Active medication: lisinopril 10 MG Oral Tablet, started 2026-03-05.
+[C15] Systolic blood pressure: 117 mmHg on 2026-03-05.
+[C16] Diastolic blood pressure: 80 mmHg on 2026-03-05.
+[C17] Height: 178 cm on 2026-03-05.
+[C18] Tobacco smoking status: Ex-smoker (finding) (recorded 2026-03-05).
+
+[D01] DOCUMENT: Sleep study report | date 2026-08-30 | author Sleep Disorders Center
+[D01.p1] Attended in-laboratory polysomnography, total sleep time 380 minutes. Patient: Óscar Araña, 61-year-old man.
+[D01.p2] Apnea-hypopnea index (AHI) 12 events per hour overall; no marked positional dependence. Nadir SpO2 86%.
+[D01.p3] Interpretation: obstructive sleep apnea, mild range.
+
+[D02] DOCUMENT: Sleep medicine clinic note | date 2026-09-14 | author Dr. A. Rahman
+[D02.p1] Denies daytime sleepiness (Epworth 3/24). Bed partner reports snoring. No cognitive complaints, no insomnia.
+[D02.p2] History of hypertension, on lisinopril 20 mg daily with home readings around 148/92 mmHg.
+[D02.p3] Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-08-30.

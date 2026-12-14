@@ -1,0 +1,26 @@
+SYNTHETIC PATIENT CHART, case LF-06 (all content is synthetic; no real patient data)
+[C01] Patient Tamie Herzog; MRN SYN-7512bbb4; date of birth 1977-03-11; age 49; sex F; chart date 2026-10-09.
+[C02] Active problem: Received higher education (finding), since 1995-05-05.
+[C03] Active problem: Housing unsatisfactory (finding), since 1995-05-05.
+[C04] Active problem: History of tubal ligation (situation), since 2012-12-16.
+[C05] Active problem: Medication review due (situation), since 2017-03-17.
+[C06] Active problem: Stress (finding), since 2021-03-26.
+[C07] Active problem: Unemployed (finding), since 2025-04-04.
+[C08] Active problem: Refugee (person), since 2025-04-04.
+[C09] Systolic blood pressure: 126 mmHg on 2025-04-04.
+[C10] Diastolic blood pressure: 80 mmHg on 2025-04-04.
+[C11] Height: 163 cm on 2025-04-04.
+[C12] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2025-04-04).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-19 | author Dr. M. Okafor
+[D01.p1] Tamie Herzog, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Not diabetic.
+[D01.p4] Persistent mechanical low back pain with functional loss (unable to do household chores or work shifts). 4 months of conservative care: in-person physical therapy plus NSAIDs, within the past year, without lasting relief.
+[D01.p5] No severe or progressive neurologic symptoms; strength full.
+
+[D02] DOCUMENT: Lumbar radiographs with flexion-extension views | date 2026-09-01 | author Radiology
+[D02.p1] Pars interarticularis defect at L5 (isthmic spondylolisthesis) seen on the lateral radiograph. Meyerding grade I anterolisthesis of L5 on S1; 2 mm of translation between flexion and extension.
+
+[D03] DOCUMENT: Physical therapy discharge summary | date 2026-09-14 | author Physical therapist
+[D03.p1] In-person physical therapy over 4 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.

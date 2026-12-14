@@ -1,0 +1,13 @@
+Aetna Precertification Unit
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-26
+Member: Earline566 Kuvalis369, MRN SYN-25494748
+Plan type: Commercial
+Payer policy cited: Aetna CPB 0743
+Service requested: Lumbar interbody fusion (code 22630), request dated 2026-10-12
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: The HbA1c requirement for diabetic members has not been met.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

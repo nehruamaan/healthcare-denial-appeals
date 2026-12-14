@@ -1,0 +1,40 @@
+SYNTHETIC PATIENT CHART, case BA-05 (all content is synthetic; no real patient data)
+[C01] Patient Camellia Wyman; MRN SYN-b0671e21; date of birth 1979-04-22; age 47; sex F; chart date 2026-10-19.
+[C02] Active problem: Risk activity involvement (finding), since 1994-05-29.
+[C03] Active problem: Only received primary school education (finding), since 1997-06-15.
+[C04] Active problem: Housing unsatisfactory (finding), since 1997-06-15.
+[C05] Active problem: Transport problem (finding), since 1997-06-15.
+[C06] Active problem: Victim of intimate partner abuse (finding), since 2001-06-24.
+[C07] Active problem: Lack of access to transportation (finding), since 2001-06-24.
+[C08] Active problem: Limited social contact (finding), since 2004-06-27.
+[C09] Active problem: Medication review due (situation), since 2016-07-17.
+[C10] Active problem: Prediabetes (finding), since 2016-07-17.
+[C11] Active problem: Anemia (disorder), since 2019-04-28.
+[C12] Active problem: Hyperlipidemia (disorder), since 2023-05-07.
+[C13] Active problem: Part-time employment (finding), since 2025-05-11.
+[C14] Active medication: Simvastatin 10 MG Oral Tablet, started 2026-05-27.
+[C15] Active medication: Vitamin B12 5 MG/ML Injectable Solution, started 2019-05-05.
+[C16] Systolic blood pressure: 131 mmHg on 2025-05-11.
+[C17] Diastolic blood pressure: 81 mmHg on 2025-05-11.
+[C18] Height: 162 cm on 2025-05-11.
+[C19] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2025-05-11).
+
+[D01] DOCUMENT: Bariatric surgery consultation | date 2026-10-12 | author Dr. M. Okafor
+[D01.p1] Camellia Wyman, 46-year-old woman, referred for bariatric surgery (sleeve gastrectomy or Roux-en-Y gastric bypass).
+[D01.p2] Measured at the start of the preoperative program: height 162 cm, weight 86.8 kg, BMI 33 kg/m2.
+[D01.p3] Comorbidities: hyperlipidemia.
+[D01.p4] Hyperlipidemia treated with atorvastatin 20 mg; LDL 96 mg/dL on the most recent panel.
+[D01.p5] Tobacco: never smoker. No history of substance use disorder.
+[D01.p6] Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.
+[D01.p7] The surgeon and facility are credentialed for bariatric surgery by the plan.
+
+[D02] DOCUMENT: Medically supervised weight management program summary | date 2026-10-05 | author Weight management clinic
+[D02.p1] Physician- and dietitian-supervised weight management, 26 weekly sessions over 6 months, from 2026-04-06 to 2026-10-05 (ended 2 weeks before this request).
+[D02.p2] Each month's record documents vital signs including weight, the current dietary plan, the physical activity program and behavioral interventions. Weight loss was not sustained and the patient regained to baseline.
+
+[D03] DOCUMENT: Registered dietitian nutritional evaluation | date 2026-08-30 | author Clinical nutrition
+[D03.p1] Comprehensive nutritional assessment completed, including diet history, micronutrient screening and counseling on pre- and post-operative eating.
+
+[D04] DOCUMENT: Psychological evaluation for bariatric surgery | date 2026-09-04 | author Clinical psychologist
+[D04.p1] Psychological evaluation dated 2026-09-04. Assessed psychosocial functioning, substance use, and eating behaviors; no maladaptive eating disorder identified.
+[D04.p2] No behavioral health contraindication to the proposed surgery. The patient is cleared for bariatric surgery without reservation, understands the risks and benefits, and is willing and able to comply with pre- and post-operative plans.

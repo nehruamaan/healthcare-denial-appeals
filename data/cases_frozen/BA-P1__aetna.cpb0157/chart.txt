@@ -1,0 +1,37 @@
+SYNTHETIC PATIENT CHART, case BA-P1 (all content is synthetic; no real patient data)
+[C01] Patient Jesse Wolf; MRN SYN-26aa011e; date of birth 1982-08-30; age 44; sex M; chart date 2026-10-15.
+[C02] Active problem: Educated to high school level (finding), since 2000-10-23.
+[C03] Active problem: Gout, since 2009-08-10.
+[C04] Active problem: Social isolation (finding), since 2022-09-05.
+[C05] Active problem: Victim of intimate partner abuse (finding), since 2022-09-05.
+[C06] Active problem: Stress (finding), since 2024-09-09.
+[C07] Active problem: Not in labor force (finding), since 2026-09-14.
+[C08] Active problem: Diabetes mellitus type 2 (disorder), since 2026-09-14.
+[C09] Active problem: Medication review due (situation), since 2026-09-14.
+[C10] Active problem: Metabolic syndrome X (disorder), since 2026-09-14.
+[C11] Active problem: Anemia (disorder), since 2026-09-14.
+[C12] Active medication: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet, started 2026-09-14.
+[C13] Systolic blood pressure: 122 mmHg on 2026-09-14.
+[C14] Diastolic blood pressure: 73 mmHg on 2026-09-14.
+[C15] Height: 165 cm on 2026-09-14.
+[C16] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-09-14).
+
+[D01] DOCUMENT: Bariatric surgery consultation | date 2026-10-08 | author Dr. P. Banerjee
+[D01.p1] Jesse Wolf, 46-year-old man, referred for bariatric surgery (sleeve gastrectomy or Roux-en-Y gastric bypass).
+[D01.p2] Measured at the start of the preoperative program: height 165 cm, weight 106.2 kg, BMI 39 kg/m2.
+[D01.p3] Comorbidities: type2 diabetes.
+[D01.p4] Type 2 diabetes on metformin 2000 mg daily plus a GLP-1 receptor agonist and a structured diet plan; HbA1c 8.1% on 2026-09-15, despite optimized lifestyle and medical management.
+[D01.p5] Tobacco: never smoker. No history of substance use disorder.
+[D01.p6] Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.
+[D01.p7] The surgeon and facility are credentialed for bariatric surgery by the plan.
+
+[D02] DOCUMENT: Medically supervised weight management program summary | date 2026-10-01 | author Weight management clinic
+[D02.p1] Physician- and dietitian-supervised weight management, 26 weekly sessions over 6 months, from 2026-04-02 to 2026-10-01 (ended 2 weeks before this request).
+[D02.p2] Each month's record documents vital signs including weight, the current dietary plan, the physical activity program and behavioral interventions. Weight loss was not sustained and the patient regained to baseline.
+
+[D03] DOCUMENT: Registered dietitian nutritional evaluation | date 2026-08-26 | author Clinical nutrition
+[D03.p1] Comprehensive nutritional assessment completed, including diet history, micronutrient screening and counseling on pre- and post-operative eating.
+
+[D04] DOCUMENT: Psychological evaluation for bariatric surgery | date 2026-08-31 | author Clinical psychologist
+[D04.p1] Psychological evaluation dated 2026-08-31. Assessed psychosocial functioning, substance use, and eating behaviors; no maladaptive eating disorder identified.
+[D04.p2] No behavioral health contraindication to the proposed surgery. The patient is cleared for bariatric surgery without reservation, understands the risks and benefits, and is willing and able to comply with pre- and post-operative plans.

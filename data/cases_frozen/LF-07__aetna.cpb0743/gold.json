@@ -1,0 +1,97 @@
+{
+ "case_id": "LF-07",
+ "policy_key": "aetna.cpb0743",
+ "pathway": "lumbar_fusion",
+ "kind": "test",
+ "expected_overall": "met",
+ "expected_action": "appeal_supported",
+ "key_expected": "Meets criteria",
+ "key_deciding": "Grade II spondylolisthesis with instability after more than 6 weeks of conservative care.",
+ "criteria": {
+  "AET743.LF.SCOL.COBB": "not_enough_information",
+  "AET743.LF.SCOL.FUNCTION": "not_enough_information",
+  "AET743.LF.SCOL.CONSERVATIVE": "met",
+  "AET743.LF.LISTH.IMAGING": "met",
+  "AET743.LF.LISTH.SYMPTOMS": "met",
+  "AET743.LF.LISTH.GRADE": "met",
+  "AET743.LF.LISTH.DYNAMIC": "met",
+  "AET743.LF.LISTH.CONSERVATIVE_6W": "met",
+  "AET743.LF.EXCL.DDD": "met",
+  "AET743.LF.EXAM": "met",
+  "AET743.LF.NICOTINE": "met",
+  "AET743.LF.HBA1C": "not_enough_information",
+  "AET743.LF.NOT_DIABETIC": "met"
+ },
+ "scored_criteria": [
+  "AET743.LF.SCOL.CONSERVATIVE",
+  "AET743.LF.LISTH.IMAGING",
+  "AET743.LF.LISTH.SYMPTOMS",
+  "AET743.LF.LISTH.GRADE",
+  "AET743.LF.LISTH.DYNAMIC",
+  "AET743.LF.LISTH.CONSERVATIVE_6W",
+  "AET743.LF.EXCL.DDD",
+  "AET743.LF.EXAM",
+  "AET743.LF.NICOTINE",
+  "AET743.LF.NOT_DIABETIC"
+ ],
+ "groups": {
+  "lumbar_fusion.ROOT": "met",
+  "lumbar_fusion.INDICATION": "met",
+  "lumbar_fusion.SCOLIOSIS": "not_enough_information",
+  "lumbar_fusion.LISTHESIS": "met",
+  "lumbar_fusion.LISTH_INSTAB": "met",
+  "lumbar_fusion.GENERAL": "met",
+  "lumbar_fusion.DIABETES": "met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "AET743.LF.SCOL.COBB": [],
+  "AET743.LF.SCOL.FUNCTION": [],
+  "AET743.LF.SCOL.CONSERVATIVE": [
+   "D01.p4",
+   "D03.p1"
+  ],
+  "AET743.LF.LISTH.IMAGING": [],
+  "AET743.LF.LISTH.SYMPTOMS": [
+   "D01.p4"
+  ],
+  "AET743.LF.LISTH.GRADE": [
+   "D02.p1"
+  ],
+  "AET743.LF.LISTH.DYNAMIC": [],
+  "AET743.LF.LISTH.CONSERVATIVE_6W": [
+   "D03.p1"
+  ],
+  "AET743.LF.EXCL.DDD": [],
+  "AET743.LF.EXAM": [
+   "D01.p1"
+  ],
+  "AET743.LF.NICOTINE": [],
+  "AET743.LF.HBA1C": [],
+  "AET743.LF.NOT_DIABETIC": []
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No BMI limit."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No minimum age beyond skeletally mature for the scoliosis route."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "Grade I spondylolisthesis alone does not qualify; it needs grade II or higher, or 4 mm translation or 10 degrees angular motion."
+  },
+  {
+   "pathway": "lumbar_fusion_repeat",
+   "text": "No pseudarthrosis minimum of 6 months; for no hardware failure the minimum is 12 months."
+  },
+  {
+   "pathway": "lumbar_fusion_repeat",
+   "text": "No rationale or signed informed-decision document is listed (that is an EmblemHealth rule)."
+  }
+ ]
+}

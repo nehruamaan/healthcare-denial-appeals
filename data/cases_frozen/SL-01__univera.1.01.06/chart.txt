@@ -1,0 +1,20 @@
+SYNTHETIC PATIENT CHART, case SL-01 (all content is synthetic; no real patient data)
+[C01] Patient Tashia Steuber; MRN SYN-fc4a1a62; date of birth 1974-06-04; age 52; sex F; chart date 2026-10-05.
+[C02] Active problem: Received higher education (finding), since 1992-07-28.
+[C03] Active problem: Past pregnancy history of miscarriage (situation), since 2013-02-15.
+[C04] Active problem: Limited social contact (finding), since 2022-07-05.
+[C05] Active problem: Full-time employment (finding), since 2024-06-04.
+[C06] Systolic blood pressure: 138 mmHg on 2026-09-08.
+[C07] Diastolic blood pressure: 95 mmHg on 2026-09-08.
+[C08] Height: 164 cm on 2026-09-08.
+[C09] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-09-08).
+
+[D01] DOCUMENT: Sleep study report | date 2026-08-26 | author Sleep Disorders Center
+[D01.p1] Attended in-laboratory polysomnography, total sleep time 404 minutes. Patient: Tashia Steuber, 52-year-old woman.
+[D01.p2] Apnea-hypopnea index (AHI) 22 events per hour overall; no marked positional dependence. Nadir SpO2 88%.
+[D01.p3] Interpretation: obstructive sleep apnea, moderate range.
+
+[D02] DOCUMENT: Sleep medicine clinic note | date 2026-09-10 | author Dr. L. Chen
+[D02.p1] Denies daytime sleepiness (Epworth 5/24). Bed partner reports snoring. No cognitive complaints, no insomnia.
+[D02.p2] No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.
+[D02.p3] Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-08-26.

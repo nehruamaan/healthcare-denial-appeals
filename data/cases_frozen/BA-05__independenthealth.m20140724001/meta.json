@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-05",
+ "policy_key": "independenthealth.m20140724001",
+ "payer": "Independent Health",
+ "policy_id": "M20140724001",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-19",
+ "patient_id": "b0671e21-770f-2b82-fc56-dba437627a17",
+ "kind": "test",
+ "denial_reason": "A BMI of 30 to 34.9 requires type 2 diabetes with inadequate glycemic control; this was not documented.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial (large group)"
+}

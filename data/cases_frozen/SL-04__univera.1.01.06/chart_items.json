@@ -1,0 +1,185 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Sharda Walsh; MRN SYN-96a88082; date of birth 1969-05-08; age 57; sex F; chart date 2026-10-08.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1987-07-03",
+  "text": "Active problem: Housing unsatisfactory (finding), since 1987-07-03.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1987-07-03",
+  "text": "Active problem: Educated to high school level (finding), since 1987-07-03.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1997-07-18",
+  "text": "Active problem: Has a criminal record (finding), since 1997-07-18.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2009-05-14",
+  "text": "Active problem: Prediabetes (finding), since 2009-05-14.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2017-02-22",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2017-02-22.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2022-05-26",
+  "text": "Active problem: Medication review due (situation), since 2022-05-26.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2025-06-13",
+  "text": "Active problem: Full-time employment (finding), since 2025-06-13.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2026-06-19",
+  "text": "Active problem: Stress (finding), since 2026-06-19.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "vital",
+  "date": "2026-06-19",
+  "text": "Systolic blood pressure: 133 mmHg on 2026-06-19.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "vital",
+  "date": "2026-06-19",
+  "text": "Diastolic blood pressure: 84 mmHg on 2026-06-19.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "vital",
+  "date": "2026-06-19",
+  "text": "Height: 163 cm on 2026-06-19.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "social",
+  "date": "2026-06-19",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-06-19).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-08-29",
+  "text": "Sleep study report (sleep_study) 2026-08-29 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-29",
+  "text": "Attended in-laboratory polysomnography, total sleep time 392 minutes. Patient: Sharda Walsh, 57-year-old woman.",
+  "tags": [
+   "sleep_test_type"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-29",
+  "text": "Apnea-hypopnea index (AHI) 9 events per hour overall; supine AHI higher. Nadir SpO2 87%.",
+  "tags": [
+   "ahi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-29",
+  "text": "Interpretation: obstructive sleep apnea, mild range.",
+  "tags": []
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-13",
+  "text": "Sleep medicine clinic note (clinic_note) 2026-09-13 Dr. M. Okafor",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-13",
+  "text": "Denies daytime sleepiness (Epworth 4/24). Bed partner reports snoring. No cognitive complaints, no insomnia.",
+  "tags": [
+   "osa_symptoms"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-13",
+  "text": "No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.",
+  "tags": [
+   "cardiovascular_disease"
+  ]
+ },
+ {
+  "id": "D02.p3",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-13",
+  "text": "Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-08-29.",
+  "tags": []
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2024-11-07",
+  "text": "Outside primary care note (older) (outside_record) 2024-11-07 Primary care",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "outside_record",
+  "date": "2024-11-07",
+  "text": "Snoring noted. Advised on weight and sleep position. No sleep study performed at that time.",
+  "tags": []
+ }
+]

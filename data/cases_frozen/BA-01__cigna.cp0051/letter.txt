@@ -1,0 +1,13 @@
+Cigna Healthcare Medical Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-29
+Member: Della552 Hickle134, MRN SYN-86fac348
+Plan type: Commercial
+Payer policy cited: Cigna CP 0051
+Service requested: Laparoscopic sleeve gastrectomy / gastric bypass, initial (code 43775), request dated 2026-10-15
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: Documentation does not show a multidisciplinary evaluation within the previous 12 months.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

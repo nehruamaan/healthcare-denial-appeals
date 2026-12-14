@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-01",
+ "policy_key": "cigna.cp0051",
+ "payer": "Cigna",
+ "policy_id": "CP 0051",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-15",
+ "patient_id": "86fac348-75d9-8525-a2bc-0c34fb0e2785",
+ "kind": "test",
+ "denial_reason": "Documentation does not show a multidisciplinary evaluation within the previous 12 months.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial"
+}

@@ -1,0 +1,233 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Carlyn Paucek; MRN SYN-060aa7a8; date of birth 1979-12-03; age 46; sex F; chart date 2026-10-24.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1995-01-09",
+  "text": "Active problem: Risk activity involvement (finding), since 1995-01-09.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1998-01-26",
+  "text": "Active problem: Received higher education (finding), since 1998-01-26.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2020-03-14",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2020-03-14.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2023-12-18",
+  "text": "Active problem: Anemia (disorder), since 2023-12-18.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2023-12-18",
+  "text": "Active problem: Prediabetes (finding), since 2023-12-18.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2025-12-22",
+  "text": "Active problem: Stress (finding), since 2025-12-22.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2025-12-22",
+  "text": "Active problem: Not in labor force (finding), since 2025-12-22.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "medication",
+  "date": "2023-12-26",
+  "text": "Active medication: Vitamin B12 5 MG/ML Injectable Solution, started 2023-12-26.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "vital",
+  "date": "2025-12-23",
+  "text": "Systolic blood pressure: 117 mmHg on 2025-12-23.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "vital",
+  "date": "2025-12-23",
+  "text": "Diastolic blood pressure: 87 mmHg on 2025-12-23.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "vital",
+  "date": "2025-12-23",
+  "text": "Height: 160 cm on 2025-12-23.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "social",
+  "date": "2025-12-23",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2025-12-23).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-10-17",
+  "text": "Bariatric surgery consultation (surgeon_consult) 2026-10-17 Dr. L. Chen",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-17",
+  "text": "Carlyn Paucek, 46-year-old woman, referred for bariatric surgery (sleeve gastrectomy or Roux-en-Y gastric bypass).",
+  "tags": [
+   "age"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-17",
+  "text": "Measured at the start of the preoperative program: height 160 cm, weight 104.4 kg, BMI 41 kg/m2.",
+  "tags": [
+   "bmi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-17",
+  "text": "Comorbidities: none documented; no cardiac history; no prior bariatric surgery.",
+  "tags": [
+   "comorbidities"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-17",
+  "text": "Tobacco: never smoker. No history of substance use disorder.",
+  "tags": [
+   "tobacco_status",
+   "substance_history"
+  ]
+ },
+ {
+  "id": "D01.p5",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-17",
+  "text": "Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.",
+  "tags": [
+   "medical_causes_of_obesity_considered",
+   "surgeon_risk_benefit_discussion_documented"
+  ]
+ },
+ {
+  "id": "D01.p6",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-17",
+  "text": "The surgeon and facility are credentialed for bariatric surgery by the plan.",
+  "tags": [
+   "credentialed_surgeon_and_facility"
+  ]
+ },
+ {
+  "id": "D01.p7",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-17",
+  "text": "Behavioral health evaluation: not obtained. No psychological or behavioral evaluation is on file.",
+  "tags": [
+   "psychological_clearance"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-10-10",
+  "text": "Medically supervised weight management program summary (weight_program) 2026-10-10 Weight management clinic",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "weight_program",
+  "date": "2026-10-10",
+  "text": "Physician- and dietitian-supervised weight management, 26 weekly sessions over 6 months, from 2026-04-11 to 2026-10-10 (ended 2 weeks before this request).",
+  "tags": [
+   "supervised_program_months_without_gaps",
+   "behavioral_program_sessions",
+   "behavioral_program_final_session_years_before_surgery"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "weight_program",
+  "date": "2026-10-10",
+  "text": "Each month's record documents vital signs including weight, the current dietary plan, the physical activity program and behavioral interventions. Weight loss was not sustained and the patient regained to baseline.",
+  "tags": [
+   "monthly_program_documentation",
+   "program_has_nutrition_activity_behavior",
+   "failed_medical_weight_management",
+   "prior_weight_loss_attempt_unsuccessful",
+   "program_participation_documented",
+   "supervised_conservative_care_refractory_months"
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2026-09-04",
+  "text": "Registered dietitian nutritional evaluation (nutrition_eval) 2026-09-04 Clinical nutrition",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "nutrition_eval",
+  "date": "2026-09-04",
+  "text": "Comprehensive nutritional assessment completed, including diet history, micronutrient screening and counseling on pre- and post-operative eating.",
+  "tags": [
+   "nutritional_evaluation"
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-08",
+ "policy_key": "cigna.cp0158",
+ "payer": "Cigna",
+ "policy_id": "CP 0158",
+ "pathway": "hgns",
+ "request_date": "2026-10-12",
+ "patient_id": "8b8f1e13-b68f-5d5f-4230-0ac867267002",
+ "kind": "test",
+ "denial_reason": "Documentation does not establish that the criteria for a hypoglossal nerve stimulator are met.",
+ "service": [
+  "64582",
+  "Implantation of hypoglossal nerve stimulator"
+ ],
+ "lob": "Commercial"
+}

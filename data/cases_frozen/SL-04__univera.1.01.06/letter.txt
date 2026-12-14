@@ -1,0 +1,13 @@
+Univera Healthcare Utilization Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-22
+Member: Sharda101 Walsh511, MRN SYN-96a88082
+Plan type: Commercial
+Payer policy cited: Univera 1.01.06
+Service requested: CPAP/APAP device, initial 90-day trial (code E0601), request dated 2026-10-08
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: AHI is in the mild range and no associated symptom or cardiovascular disease is documented.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

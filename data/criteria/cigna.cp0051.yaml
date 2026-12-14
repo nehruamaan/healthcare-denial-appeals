@@ -1,0 +1,22 @@
+policy_key: cigna.cp0051
+drafted_by: claude (draft; needs human second pass)
+groups:
+  bariatric_initial.ROOT: {logic: ALL}
+  bariatric_initial.SEVERITY: {logic: ANY, parent: bariatric_initial.ROOT}
+  bariatric_initial.CLASS1: {logic: ALL, parent: bariatric_initial.SEVERITY}
+  bariatric_initial.EVAL: {logic: ALL, parent: bariatric_initial.ROOT}
+criteria:
+  - {id: CG51.BAR.AGE, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: age, op: ">=", value: 18, unit: years, population: adults, page: 2, section: "Adults", excerpt: "an adult (age ≥ 18 years) using a"}
+  - {id: CG51.BAR.BMI35, pathway: bariatric_initial, group: bariatric_initial.SEVERITY, fact: bmi, op: ">=", value: 35, unit: kg/m2, page: 3, section: "Adults", excerpt: "BMI (Body Mass Index) ≥35 kg/m2 (class 2 obesity)", ambiguity: "Asian threshold 27.5 applies only when ethnicity is confirmed by provider attestation."}
+  - {id: CG51.BAR.BMI30_34, pathway: bariatric_initial, group: bariatric_initial.CLASS1, fact: bmi, op: between, value: [30, 34.9], unit: kg/m2, page: 3, section: "Adults", excerpt: "BMI (Body Mass Index) 30–34.9 kg/m2 (class 1 obesity)"}
+  - {id: CG51.BAR.COMORBID, pathway: bariatric_initial, group: bariatric_initial.CLASS1, fact: obesity_related_comorbidity, op: present, value: true, page: 3, section: "Adults", excerpt: "with at least one clinically significant obesity-related comorbidity, including but not limited to", ambiguity: "List is open-ended (including but not limited to). Listed: arthropathy, diabetes, poorly controlled hypertension, hyperlipidemia, CAD, venous obstruction, OSA, pulmonary hypertension, fatty liver, refractory GERD."}
+  - {id: CG51.BAR.EVAL.WINDOW, pathway: bariatric_initial, group: bariatric_initial.EVAL, fact: multidisciplinary_evaluation_months_ago, op: "<=", value: 12, unit: months, page: 3, section: "Adults", excerpt: "A thorough multidisciplinary evaluation within the previous 12 months"}
+  - {id: CG51.BAR.EVAL.PROCEDURE, pathway: bariatric_initial, group: bariatric_initial.EVAL, fact: proposed_procedure_described, op: present, value: true, page: 3, section: "Adults", excerpt: "a description of the proposed procedure(s)"}
+  - {id: CG51.BAR.EVAL.FAILED_MEDICAL, pathway: bariatric_initial, group: bariatric_initial.EVAL, fact: failed_medical_weight_management, op: present, value: true, page: 3, section: "Adults", excerpt: "documentation of failure of weight loss by medical management"}
+  - {id: CG51.BAR.EVAL.MENTAL_HEALTH, pathway: bariatric_initial, group: bariatric_initial.EVAL, fact: mental_health_clearance, op: present, value: true, page: 3, section: "Adults", excerpt: "unequivocal clearance for bariatric surgery by a mental health provider"}
+  - {id: CG51.BAR.EVAL.NUTRITION, pathway: bariatric_initial, group: bariatric_initial.EVAL, fact: nutritional_evaluation, op: present, value: true, page: 3, section: "Adults", excerpt: "a nutritional evaluation by a physician, physician assistant, nurse practitioner or"}
+not_required:
+  - {pathway: bariatric_initial, text: "No tobacco or nicotine rule."}
+  - {pathway: bariatric_initial, text: "No minimum length, session count or supervision for the medical weight-management program."}
+  - {pathway: bariatric_initial, text: "No maximum BMI or age cap."}
+  - {pathway: bariatric_initial, text: "No timing rule for mental health clearance beyond the 12-month evaluation window."}

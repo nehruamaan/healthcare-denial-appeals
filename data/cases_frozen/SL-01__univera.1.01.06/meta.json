@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-01",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_initial",
+ "request_date": "2026-10-05",
+ "patient_id": "fc4a1a62-ba27-51ed-7efc-0082d3337df8",
+ "kind": "test",
+ "denial_reason": "The sleep study does not show an AHI/RDI in the covered range and no associated symptoms are documented.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, initial 90-day trial"
+ ],
+ "lob": "Commercial"
+}

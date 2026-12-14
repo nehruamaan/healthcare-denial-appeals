@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-04",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_initial",
+ "request_date": "2026-10-08",
+ "patient_id": "96a88082-137f-80a2-5283-862ed9b56be9",
+ "kind": "test",
+ "denial_reason": "AHI is in the mild range and no associated symptom or cardiovascular disease is documented.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, initial 90-day trial"
+ ],
+ "lob": "Commercial"
+}

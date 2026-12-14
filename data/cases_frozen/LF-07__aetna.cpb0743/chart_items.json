@@ -1,0 +1,248 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Anja Reinger; MRN SYN-fa14931f; date of birth 1975-04-11; age 51; sex F; chart date 2026-10-10.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1988-11-07",
+  "text": "Active problem: Chronic sinusitis (disorder), since 1988-11-07.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1993-06-04",
+  "text": "Active problem: Received higher education (finding), since 1993-06-04.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2003-06-20",
+  "text": "Active problem: Essential hypertension (disorder), since 2003-06-20.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2004-06-25",
+  "text": "Active problem: Prediabetes (finding), since 2004-06-25.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2004-06-25",
+  "text": "Active problem: Anemia (disorder), since 2004-06-25.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2011-08-05",
+  "text": "Active problem: Full-time employment (finding), since 2011-08-05.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2011-12-03",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2011-12-03.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2014-02-02",
+  "text": "Active problem: Chronic neck pain (finding), since 2014-02-02.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2014-02-02",
+  "text": "Active problem: Chronic pain (finding), since 2014-02-02.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2018-10-23",
+  "text": "Active problem: Localized  primary osteoarthritis of the hand (disorder), since 2018-10-23.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2022-10-28",
+  "text": "Active problem: Loss of teeth (disorder), since 2022-10-28.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "problem",
+  "date": "2026-10-30",
+  "text": "Active problem: Medication review due (situation), since 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "medication",
+  "date": "2026-10-30",
+  "text": "Active medication: Acetaminophen 325 MG Oral Tablet [Tylenol], started 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "medication",
+  "date": "2026-10-30",
+  "text": "Active medication: Hydrochlorothiazide 25 MG Oral Tablet, started 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "medication",
+  "date": "2018-10-23",
+  "text": "Active medication: Naproxen sodium 220 MG Oral Tablet, started 2018-10-23.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "medication",
+  "date": "2026-10-30",
+  "text": "Active medication: amLODIPine 2.5 MG Oral Tablet, started 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "medication",
+  "date": "2026-10-30",
+  "text": "Active medication: lisinopril 10 MG Oral Tablet, started 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C19",
+  "kind": "vital",
+  "date": "2026-10-30",
+  "text": "Systolic blood pressure: 125 mmHg on 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C20",
+  "kind": "vital",
+  "date": "2026-10-30",
+  "text": "Diastolic blood pressure: 79 mmHg on 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C21",
+  "kind": "vital",
+  "date": "2026-10-30",
+  "text": "Height: 156 cm on 2026-10-30.",
+  "tags": []
+ },
+ {
+  "id": "C22",
+  "kind": "social",
+  "date": "2026-10-30",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-10-30).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-20",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-20 Dr. M. Okafor",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-20",
+  "text": "Anja Reinger, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-20",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-20",
+  "text": "Not diabetic.",
+  "tags": [
+   "type2_diabetes"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-20",
+  "text": "Persistent mechanical low back pain with functional loss (unable to do household chores or work shifts). 7 months of conservative care: in-person physical therapy plus NSAIDs, within the past year, without lasting relief.",
+  "tags": [
+   "persistent_back_pain_with_functional_loss",
+   "conservative_care_months",
+   "symptomatic_unremitting_pain_radiculopathy_or_claudication"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-02",
+  "text": "Lumbar radiographs with flexion-extension views (imaging) 2026-09-02 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-02",
+  "text": "Pars interarticularis defect at L5 (isthmic spondylolisthesis) seen on the lateral radiograph. Meyerding grade II anterolisthesis of L5 on S1; 5 mm of translation between flexion and extension.",
+  "tags": [
+   "pars_defect_on_xray",
+   "meyerding_grade",
+   "translation_mm"
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2026-09-15",
+  "text": "Physical therapy discharge summary (pt_summary) 2026-09-15 Physical therapist",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "pt_summary",
+  "date": "2026-09-15",
+  "text": "In-person physical therapy over 7 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.",
+  "tags": [
+   "conservative_care_months",
+   "conservative_care_weeks"
+  ]
+ }
+]

@@ -1,0 +1,33 @@
+SYNTHETIC PATIENT CHART, case LF-P1 (all content is synthetic; no real patient data)
+[C01] Patient Armando Soto; MRN SYN-acef2454; date of birth 1975-10-01; age 51; sex M; chart date 2026-10-16.
+[C02] Active problem: Chronic intractable migraine without aura (disorder), since 1990-03-04.
+[C03] Active problem: Chronic pain (finding), since 1991-05-08.
+[C04] Active problem: Impacted molars (disorder), since 1993-08-19.
+[C05] Active problem: Only received primary school education (finding), since 1993-11-24.
+[C06] Active problem: Transport problem (finding), since 1993-11-24.
+[C07] Active problem: Dependent drug abuse (disorder), since 1994-10-26.
+[C08] Active problem: Lack of access to transportation (finding), since 2003-12-10.
+[C09] Active problem: Chronic neck pain (finding), since 2014-01-31.
+[C10] Active problem: Prediabetes (finding), since 2014-02-12.
+[C11] Active problem: Anemia (disorder), since 2014-02-12.
+[C12] Active problem: History of appendectomy (situation), since 2016-05-02.
+[C13] Active problem: Loss of teeth (disorder), since 2020-04-08.
+[C14] Active problem: Stress (finding), since 2026-04-22.
+[C15] Active problem: Victim of intimate partner abuse (finding), since 2026-04-22.
+[C16] Active problem: Part-time employment (finding), since 2026-04-22.
+[C17] Active medication: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, started 2014-05-20.
+[C18] Active medication: Acetaminophen 325 MG Oral Tablet [Tylenol], started 2026-04-22.
+[C19] Active medication: tramadol hydrochloride 50 MG Oral Tablet, started 2026-04-22.
+[C20] Systolic blood pressure: 102 mmHg on 2026-04-22.
+[C21] Diastolic blood pressure: 75 mmHg on 2026-04-22.
+[C22] Height: 170 cm on 2026-04-22.
+[C23] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-04-22).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-26 | author Dr. A. Rahman
+[D01.p1] Armando Soto, 50-year-old man, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Not diabetic.
+[D01.p4] Progressive adult idiopathic scoliosis with functional impairment (cannot stand more than 20 minutes or walk a block). 5 months of conservative care with in-person physical therapy and NSAIDs within the past year, without relief.
+
+[D02] DOCUMENT: Standing full-length spine radiographs | date 2026-09-06 | author Radiology
+[D02.p1] Lumbar curve Cobb angle measured at 52 degrees; skeletally mature. No spinal cord compression.

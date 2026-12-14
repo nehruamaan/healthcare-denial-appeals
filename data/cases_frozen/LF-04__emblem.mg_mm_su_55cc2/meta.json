@@ -1,0 +1,16 @@
+{
+ "case_id": "LF-04",
+ "policy_key": "emblem.mg_mm_su_55cc2",
+ "payer": "EmblemHealth",
+ "policy_id": "MG.MM.SU.55cC2",
+ "pathway": "lumbar_fusion_repeat",
+ "request_date": "2026-10-07",
+ "patient_id": "ce8b8e69-fc07-5531-7c6c-680d6ebd16da",
+ "kind": "test",
+ "denial_reason": "Medical necessity has not been established for repeat lumbar fusion.",
+ "service": [
+  "22633",
+  "Repeat lumbar fusion"
+ ],
+ "lob": "Commercial"
+}

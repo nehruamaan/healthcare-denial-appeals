@@ -1,0 +1,108 @@
+{
+ "case_id": "BA-02",
+ "policy_key": "aetna.cpb0157",
+ "pathway": "bariatric_initial",
+ "kind": "test",
+ "expected_overall": "not_met",
+ "expected_action": "appeal_not_supported",
+ "key_expected": "Does not meet criteria",
+ "key_deciding": "BMI 35 to 39.9 needs sleep apnea, coronary heart disease, refractory hypertension, type 2 diabetes or MASH; none present.",
+ "criteria": {
+  "AET157.BAR.AGE": "met",
+  "AET157.BAR.BMI40": "not_met",
+  "AET157.BAR.BMI35": "met",
+  "AET157.BAR.CM.OSA": "not_met",
+  "AET157.BAR.CM.CHD": "not_met",
+  "AET157.BAR.CM.HTN": "not_met",
+  "AET157.BAR.CM.T2DM": "not_met",
+  "AET157.BAR.CM.MASH": "not_met",
+  "AET157.BAR.PRIOR_WL": "met",
+  "AET157.BAR.PROGRAM.SESSIONS": "met",
+  "AET157.BAR.PROGRAM.RECENT": "met",
+  "AET157.BAR.PROGRAM.COMPONENTS": "met",
+  "AET157.BAR.PROGRAM.DOCUMENTED": "met",
+  "AET157.BAR.BH_ASSESS": "met"
+ },
+ "scored_criteria": [
+  "AET157.BAR.AGE",
+  "AET157.BAR.BMI40",
+  "AET157.BAR.BMI35",
+  "AET157.BAR.CM.OSA",
+  "AET157.BAR.CM.CHD",
+  "AET157.BAR.CM.HTN",
+  "AET157.BAR.CM.T2DM",
+  "AET157.BAR.CM.MASH",
+  "AET157.BAR.PRIOR_WL",
+  "AET157.BAR.PROGRAM.SESSIONS",
+  "AET157.BAR.PROGRAM.RECENT",
+  "AET157.BAR.PROGRAM.COMPONENTS",
+  "AET157.BAR.PROGRAM.DOCUMENTED",
+  "AET157.BAR.BH_ASSESS"
+ ],
+ "groups": {
+  "bariatric_initial.ROOT": "not_met",
+  "bariatric_initial.SEVERITY": "not_met",
+  "bariatric_initial.CLASS2": "not_met",
+  "bariatric_initial.SEVERE_CM": "not_met",
+  "bariatric_initial.PROGRAM": "met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "AET157.BAR.AGE": [
+   "D01.p1"
+  ],
+  "AET157.BAR.BMI40": [
+   "D01.p2"
+  ],
+  "AET157.BAR.BMI35": [
+   "D01.p2"
+  ],
+  "AET157.BAR.CM.OSA": [],
+  "AET157.BAR.CM.CHD": [],
+  "AET157.BAR.CM.HTN": [],
+  "AET157.BAR.CM.T2DM": [],
+  "AET157.BAR.CM.MASH": [],
+  "AET157.BAR.PRIOR_WL": [
+   "D02.p2"
+  ],
+  "AET157.BAR.PROGRAM.SESSIONS": [
+   "D02.p1"
+  ],
+  "AET157.BAR.PROGRAM.RECENT": [
+   "D02.p1"
+  ],
+  "AET157.BAR.PROGRAM.COMPONENTS": [
+   "D02.p2"
+  ],
+  "AET157.BAR.PROGRAM.DOCUMENTED": [
+   "D02.p2"
+  ],
+  "AET157.BAR.BH_ASSESS": [
+   "D04.p1"
+  ]
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "bariatric_initial",
+   "text": "No tobacco or nicotine criterion. Page 25 background text mentions cessation counseling but it is not a selection criterion."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "No timing rule for the behavioral health assessment."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "Program need not be physician-supervised; coaches, dietitians or commercial programs count."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "No minimum program duration in months; the test is 12 or more sessions."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "Hyperlipidemia and controlled hypertension on fewer than 3 drugs are not qualifying comorbidities."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Independent Health Utilization Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-11-02
+Member: Camellia58 Wyman904, MRN SYN-b0671e21
+Plan type: Commercial (large group)
+Payer policy cited: Independent Health M20140724001
+Service requested: Laparoscopic sleeve gastrectomy / gastric bypass, initial (code 43775), request dated 2026-10-19
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: A BMI of 30 to 34.9 requires type 2 diabetes with inadequate glycemic control; this was not documented.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

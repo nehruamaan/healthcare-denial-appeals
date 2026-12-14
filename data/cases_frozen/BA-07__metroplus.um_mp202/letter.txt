@@ -1,0 +1,13 @@
+MetroPlusHealth Utilization Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-11-04
+Member: Teri144 Gulgowski816, MRN SYN-6275db11
+Plan type: Medicaid managed care
+Payer policy cited: MetroPlus UM-MP202
+Service requested: Laparoscopic sleeve gastrectomy / gastric bypass, initial (code 43775), request dated 2026-10-21
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: The supervised weight-management program was shorter than the required six months.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

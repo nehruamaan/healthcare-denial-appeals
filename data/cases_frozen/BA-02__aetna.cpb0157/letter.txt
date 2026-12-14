@@ -1,0 +1,13 @@
+Aetna Precertification Unit
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-30
+Member: Edda876 Renner328, MRN SYN-33a6f1a7
+Plan type: Commercial
+Payer policy cited: Aetna CPB 0157
+Service requested: Laparoscopic sleeve gastrectomy / gastric bypass, initial (code 43775), request dated 2026-10-16
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: BMI of 35 to 39.9 requires a qualifying severe comorbidity; none is documented.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

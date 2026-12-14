@@ -1,0 +1,13 @@
+EmblemHealth Utilization Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-11-08
+Member: Zachery872 Stehr398, MRN SYN-4f3413dc
+Plan type: Commercial
+Payer policy cited: EmblemHealth MG.MM.SU.55cC2
+Service requested: Lumbar interbody fusion (code 22630), request dated 2026-10-25
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: The Cobb angle does not meet the criteria for fusion for scoliosis.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

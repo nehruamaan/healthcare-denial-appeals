@@ -1,0 +1,106 @@
+{
+ "case_id": "BA-10",
+ "policy_key": "independenthealth.m20140724001",
+ "pathway": "bariatric_initial",
+ "kind": "test",
+ "expected_overall": "not_enough_information",
+ "expected_action": "documentation_missing",
+ "key_expected": "Does not meet criteria",
+ "key_deciding": "Needs a behavioral health evaluation within 3 months.",
+ "criteria": {
+  "IH.BAR.AGE": "met",
+  "IH.BAR.BMI40": "met",
+  "IH.BAR.BMI35": "met",
+  "IH.BAR.COMORBID.DM": "not_met",
+  "IH.BAR.COMORBID.CARDIOPULM": "not_met",
+  "IH.BAR.COMORBID.OSA": "not_met",
+  "IH.BAR.BMI30_34": "not_met",
+  "IH.BAR.T2D_POORCONTROL": "not_met",
+  "IH.BAR.CONSERVATIVE_6M": "met",
+  "IH.BAR.CREDENTIALED": "met",
+  "IH.BAR.MEDICAL_CAUSES": "met",
+  "IH.BAR.BH_EVAL": "not_enough_information",
+  "IH.BAR.TOBACCO": "met",
+  "IH.BAR.SUBSTANCE.NONE": "met",
+  "IH.BAR.SUBSTANCE.CONTROLLED": "not_enough_information",
+  "IH.BAR.SURGEON_DISCUSSION": "met"
+ },
+ "scored_criteria": [
+  "IH.BAR.AGE",
+  "IH.BAR.BMI40",
+  "IH.BAR.BMI35",
+  "IH.BAR.COMORBID.DM",
+  "IH.BAR.COMORBID.CARDIOPULM",
+  "IH.BAR.COMORBID.OSA",
+  "IH.BAR.BMI30_34",
+  "IH.BAR.T2D_POORCONTROL",
+  "IH.BAR.CONSERVATIVE_6M",
+  "IH.BAR.CREDENTIALED",
+  "IH.BAR.MEDICAL_CAUSES",
+  "IH.BAR.BH_EVAL",
+  "IH.BAR.TOBACCO",
+  "IH.BAR.SUBSTANCE.NONE",
+  "IH.BAR.SURGEON_DISCUSSION"
+ ],
+ "groups": {
+  "bariatric_initial.ROOT": "not_enough_information",
+  "bariatric_initial.SEVERITY": "met",
+  "bariatric_initial.CLASS2": "not_met",
+  "bariatric_initial.LIFE_THREAT": "not_met",
+  "bariatric_initial.CLASS1_T2D": "not_met",
+  "bariatric_initial.SUBSTANCE": "met"
+ },
+ "documents_missing": [
+  "psychological or behavioral health evaluation"
+ ],
+ "gold_evidence": {
+  "IH.BAR.AGE": [
+   "D01.p1"
+  ],
+  "IH.BAR.BMI40": [
+   "D01.p2"
+  ],
+  "IH.BAR.BMI35": [
+   "D01.p2"
+  ],
+  "IH.BAR.COMORBID.DM": [],
+  "IH.BAR.COMORBID.CARDIOPULM": [],
+  "IH.BAR.COMORBID.OSA": [],
+  "IH.BAR.BMI30_34": [
+   "D01.p2"
+  ],
+  "IH.BAR.T2D_POORCONTROL": [],
+  "IH.BAR.CONSERVATIVE_6M": [
+   "D02.p2"
+  ],
+  "IH.BAR.CREDENTIALED": [
+   "D01.p6"
+  ],
+  "IH.BAR.MEDICAL_CAUSES": [
+   "D01.p5"
+  ],
+  "IH.BAR.BH_EVAL": [],
+  "IH.BAR.TOBACCO": [],
+  "IH.BAR.SUBSTANCE.NONE": [],
+  "IH.BAR.SUBSTANCE.CONTROLLED": [],
+  "IH.BAR.SURGEON_DISCUSSION": [
+   "D01.p5"
+  ]
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "bariatric_initial",
+   "text": "No minimum number of program sessions."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "Hyperlipidemia and controlled hypertension are not listed life-threatening or disabling comorbidities."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "The state-product branch (page 4) has no tobacco rule and a lower BMI route; do not apply it to commercial members."
+  }
+ ]
+}

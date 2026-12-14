@@ -1,0 +1,201 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Patrina Hilll; MRN SYN-90d97aa1; date of birth 1976-01-24; age 50; sex F; chart date 2026-10-06.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1994-03-19",
+  "text": "Active problem: Lack of access to transportation (finding), since 1994-03-19.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1994-03-19",
+  "text": "Active problem: Educated to high school level (finding), since 1994-03-19.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1995-03-25",
+  "text": "Active problem: Transport problem (finding), since 1995-03-25.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2004-01-17",
+  "text": "Active problem: Anemia (disorder), since 2004-01-17.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2004-01-17",
+  "text": "Active problem: Prediabetes (finding), since 2004-01-17.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2004-04-03",
+  "text": "Active problem: Has a criminal record (finding), since 2004-04-03.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2011-08-10",
+  "text": "Active problem: History of tubal ligation (situation), since 2011-08-10.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2022-02-12",
+  "text": "Active problem: Unhealthy alcohol drinking behavior (finding), since 2022-02-12.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2022-02-12",
+  "text": "Active problem: Limited social contact (finding), since 2022-02-12.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2026-01-24",
+  "text": "Active problem: Full-time employment (finding), since 2026-01-24.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "vital",
+  "date": "2026-01-25",
+  "text": "Systolic blood pressure: 124 mmHg on 2026-01-25.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "vital",
+  "date": "2026-01-25",
+  "text": "Diastolic blood pressure: 73 mmHg on 2026-01-25.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "vital",
+  "date": "2026-01-25",
+  "text": "Height: 162 cm on 2026-01-25.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "social",
+  "date": "2026-01-25",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-01-25).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-16",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-16 Dr. S. Moretti",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-16",
+  "text": "Patrina Hilll, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-16",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-16",
+  "text": "Not diabetic.",
+  "tags": [
+   "type2_diabetes"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-16",
+  "text": "Previous instrumented lumbar fusion performed 8 months ago. Initially had significant relief of pain after the first surgery, and now has persistent axial low back pain refractory to medication and physical therapy.",
+  "tags": [
+   "months_since_initial_fusion",
+   "significant_relief_after_first_surgery",
+   "refractory_to_medical_management_with_persistent_axial_pain"
+  ]
+ },
+ {
+  "id": "D01.p5",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-16",
+  "text": "Rationale for repeat surgery over less invasive treatment: injections and bracing have been tried without durable benefit and imaging shows remediable pathology.",
+  "tags": [
+   "rationale_surgery_over_less_invasive_documented"
+  ]
+ },
+ {
+  "id": "D01.p6",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-16",
+  "text": "The patient signed documentation that they took part in the decision and understand the high rate of failure and complications of repeat fusion.",
+  "tags": [
+   "signed_informed_decision_documented"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-01",
+  "text": "CT lumbar spine with reconstructions (imaging) 2026-09-01 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-01",
+  "text": "Lack of bridging bone across the L4-L5 interbody space and lucency around the screws, consistent with pseudarthrosis, 8 months after fusion. No screw fracture, loosening or rod breakage; hardware intact.",
+  "tags": [
+   "pseudarthrosis_on_imaging",
+   "hardware_failure_on_imaging"
+  ]
+ }
+]

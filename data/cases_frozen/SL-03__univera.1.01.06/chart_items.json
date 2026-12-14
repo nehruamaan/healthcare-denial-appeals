@@ -1,0 +1,197 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Yvone Dare; MRN SYN-10fd7415; date of birth 1982-04-15; age 44; sex F; chart date 2026-10-07.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1997-05-22",
+  "text": "Active problem: Risk activity involvement (finding), since 1997-05-22.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "2000-06-08",
+  "text": "Active problem: Housing unsatisfactory (finding), since 2000-06-08.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2000-06-08",
+  "text": "Active problem: Lack of access to transportation (finding), since 2000-06-08.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2000-06-08",
+  "text": "Active problem: Received higher education (finding), since 2000-06-08.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2001-06-14",
+  "text": "Active problem: Transport problem (finding), since 2001-06-14.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2005-01-19",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2005-01-19.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2008-02-26",
+  "text": "Active problem: History of tubal ligation (situation), since 2008-02-26.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2013-06-27",
+  "text": "Active problem: Limited social contact (finding), since 2013-06-27.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2018-02-26",
+  "text": "Active problem: Recurrent urinary tract infection (disorder), since 2018-02-26.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2019-07-04",
+  "text": "Active problem: Anemia (disorder), since 2019-07-04.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2019-07-04",
+  "text": "Active problem: Prediabetes (finding), since 2019-07-04.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "problem",
+  "date": "2026-04-30",
+  "text": "Active problem: Full-time employment (finding), since 2026-04-30.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "vital",
+  "date": "2026-04-30",
+  "text": "Systolic blood pressure: 117 mmHg on 2026-04-30.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "vital",
+  "date": "2026-04-30",
+  "text": "Diastolic blood pressure: 90 mmHg on 2026-04-30.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "vital",
+  "date": "2026-04-30",
+  "text": "Height: 167 cm on 2026-04-30.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "social",
+  "date": "2026-04-30",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-04-30).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-08-28",
+  "text": "Sleep study report (sleep_study) 2026-08-28 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-28",
+  "text": "Attended in-laboratory polysomnography, total sleep time 392 minutes. Patient: Yvone Dare, 44-year-old woman.",
+  "tags": [
+   "sleep_test_type"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-28",
+  "text": "Apnea-hypopnea index (AHI) 9 events per hour overall; supine AHI higher. Nadir SpO2 87%.",
+  "tags": [
+   "ahi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-08-28",
+  "text": "Interpretation: obstructive sleep apnea, mild range.",
+  "tags": []
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-12",
+  "text": "Sleep medicine clinic note (clinic_note) 2026-09-12 Dr. M. Okafor",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-12",
+  "text": "Reports excessive daytime sleepiness, Epworth Sleepiness Scale 13/24, unrefreshing sleep and poor concentration at work.",
+  "tags": [
+   "osa_symptoms"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-12",
+  "text": "No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.",
+  "tags": [
+   "cardiovascular_disease"
+  ]
+ },
+ {
+  "id": "D02.p3",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-12",
+  "text": "Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-08-28.",
+  "tags": []
+ }
+]

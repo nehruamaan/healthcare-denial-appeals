@@ -1,0 +1,41 @@
+SYNTHETIC PATIENT CHART, case SL-10 (all content is synthetic; no real patient data)
+[C01] Patient Mackenzie Larson; MRN SYN-93a4ee80; date of birth 1966-09-28; age 60; sex F; chart date 2026-10-14.
+[C02] Active problem: Educated to high school level (finding), since 1984-11-21.
+[C03] Active problem: Lack of access to transportation (finding), since 1984-11-21.
+[C04] Active problem: Transport problem (finding), since 1985-11-27.
+[C05] Active problem: Asthma (disorder), since 1986-12-03.
+[C06] Active problem: Chronic sinusitis (disorder), since 2004-08-07.
+[C07] Active problem: Has a criminal record (finding), since 2005-03-16.
+[C08] Active problem: Chronic pain (finding), since 2014-01-31.
+[C09] Active problem: Chronic low back pain (finding), since 2014-01-31.
+[C10] Active problem: Past pregnancy history of miscarriage (situation), since 2014-02-13.
+[C11] Active problem: Victim of intimate partner abuse (finding), since 2020-06-10.
+[C12] Active problem: Medication review due (situation), since 2023-06-28.
+[C13] Active problem: Full-time employment (finding), since 2025-07-09.
+[C14] Active medication: 120 ACTUAT fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler [Flovent], started 2026-07-15.
+[C15] Active medication: Ibuprofen 400 MG Oral Tablet [Ibu], started 2026-07-15.
+[C16] Active medication: Vitamin B12 5 MG/ML Injectable Solution, started 1998-04-15.
+[C17] Active medication: albuterol 0.83 MG/ML Inhalation Solution, started 2026-07-15.
+[C18] Active medication: diphenhydrAMINE Hydrochloride 25 MG Oral Tablet, started 1971-07-06.
+[C19] Active medication: doxycycline hyclate 100 MG, started 1995-11-29.
+[C20] Systolic blood pressure: 132 mmHg on 2026-07-15.
+[C21] Diastolic blood pressure: 67 mmHg on 2026-07-15.
+[C22] Height: 157 cm on 2026-07-15.
+[C23] Tobacco smoking status: Ex-smoker (finding) (recorded 2026-07-15).
+
+[D01] DOCUMENT: Polysomnography report | date 2026-06-16 | author Sleep Disorders Center
+[D01.p1] Attended in-laboratory polysomnography. Patient: Mackenzie Larson, 60-year-old woman.
+[D01.p2] Apnea-hypopnea index 40 events per hour. Lowest SpO2 81%.
+[D01.p3] Event breakdown: central and mixed apneas together account for 35% of the total AHI; the remainder are obstructive.
+
+[D02] DOCUMENT: Drug-induced sleep endoscopy report | date 2026-08-15 | author Dr. P. Banerjee
+[D02.p1] Drug-induced sleep endoscopy under propofol sedation with dynamic evaluation of velum, oropharynx, tongue base and epiglottis.
+[D02.p2] Velum: anterior-posterior collapse only; no complete concentric collapse at the soft palate level. Tongue base: partial collapse.
+
+[D03] DOCUMENT: Positive airway pressure history | date 2026-08-30 | author Sleep medicine
+[D03.p1] Adherent to auto-CPAP for 4 months with download-confirmed use above 6 hours per night. Titration with pressures up to 14 cm H2O and mask refits.
+[D03.p2] Residual AHI on therapy remained 21 events per hour, so PAP has not eliminated the sleep apnea.
+
+[D04] DOCUMENT: Surgical consultation, upper airway stimulation | date 2026-09-14 | author Dr. P. Banerjee
+[D04.p1] Height 157 cm, weight 73.9 kg, body mass index 30 kg/m2.
+[D04.p2] Request: implantation of a hypoglossal nerve stimulator (Inspire upper airway stimulation system) for moderate to severe obstructive sleep apnea.

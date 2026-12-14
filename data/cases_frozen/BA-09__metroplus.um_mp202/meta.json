@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-09",
+ "policy_key": "metroplus.um_mp202",
+ "payer": "MetroPlus",
+ "policy_id": "UM-MP202",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-23",
+ "patient_id": "e78d61ea-e608-9f53-f746-45244e1b25b0",
+ "kind": "test",
+ "denial_reason": "The member's obesity-related comorbidity does not meet the severity threshold.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Medicaid managed care"
+}

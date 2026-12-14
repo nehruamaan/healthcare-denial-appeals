@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-03",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_initial",
+ "request_date": "2026-10-07",
+ "patient_id": "10fd7415-d729-ef2e-83c1-55af80c62ec8",
+ "kind": "test",
+ "denial_reason": "No symptoms associated with obstructive sleep apnea are documented.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, initial 90-day trial"
+ ],
+ "lob": "Commercial"
+}

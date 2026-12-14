@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-02",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_initial",
+ "request_date": "2026-10-06",
+ "patient_id": "6275deb4-e6fe-ed17-ced2-7d7f9117215a",
+ "kind": "test",
+ "denial_reason": "The AHI of 5.0 does not exceed the policy threshold of greater than 5 events per hour.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, initial 90-day trial"
+ ],
+ "lob": "Commercial"
+}

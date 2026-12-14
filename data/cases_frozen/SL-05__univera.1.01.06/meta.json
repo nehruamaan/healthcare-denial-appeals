@@ -1,0 +1,16 @@
+{
+ "case_id": "SL-05",
+ "policy_key": "univera.1.01.06",
+ "payer": "Univera",
+ "policy_id": "1.01.06",
+ "pathway": "cpap_initial",
+ "request_date": "2026-10-09",
+ "patient_id": "f1d90bf7-8364-8c43-dd25-f86c894b9154",
+ "kind": "test",
+ "denial_reason": "No associated symptoms are documented for an AHI between 5 and 15.",
+ "service": [
+  "E0601",
+  "CPAP/APAP device, initial 90-day trial"
+ ],
+ "lob": "Commercial"
+}

@@ -1,0 +1,36 @@
+SYNTHETIC PATIENT CHART, case BA-07 (all content is synthetic; no real patient data)
+[C01] Patient Teri Gulgowski; MRN SYN-6275db11; date of birth 1980-10-21; age 46; sex F; chart date 2026-10-21.
+[C02] Active problem: History of appendectomy (situation), since 1986-06-27.
+[C03] Active problem: Recurrent urinary tract infection (disorder), since 1996-10-19.
+[C04] Active problem: Transport problem (finding), since 1998-12-15.
+[C05] Active problem: Received higher education (finding), since 1998-12-15.
+[C06] Active problem: Housing unsatisfactory (finding), since 1998-12-15.
+[C07] Active problem: Lack of access to transportation (finding), since 1999-12-21.
+[C08] Active problem: Prediabetes (finding), since 2002-12-24.
+[C09] Active problem: Social isolation (finding), since 2020-10-27.
+[C10] Active problem: Full-time employment (finding), since 2020-10-27.
+[C11] Active problem: Chronic sinusitis (disorder), since 2022-06-07.
+[C12] Active problem: Medication review due (situation), since 2026-11-10.
+[C13] Systolic blood pressure: 125 mmHg on 2026-11-10.
+[C14] Diastolic blood pressure: 74 mmHg on 2026-11-10.
+[C15] Height: 164 cm on 2026-11-10.
+[C16] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-11-10).
+
+[D01] DOCUMENT: Bariatric surgery consultation | date 2026-10-14 | author Dr. M. Okafor
+[D01.p1] Teri Gulgowski, 46-year-old woman, referred for bariatric surgery (sleeve gastrectomy or Roux-en-Y gastric bypass).
+[D01.p2] Measured at the start of the preoperative program: height 164 cm, weight 110.7 kg, BMI 41 kg/m2.
+[D01.p3] Comorbidities: none documented; no cardiac history; no prior bariatric surgery.
+[D01.p4] Tobacco: never smoker. No history of substance use disorder.
+[D01.p5] Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.
+[D01.p6] The surgeon and facility are credentialed for bariatric surgery by the plan.
+
+[D02] DOCUMENT: Medically supervised weight management program summary | date 2026-09-21 | author Weight management clinic
+[D02.p1] Physician-supervised program, 16 sessions over 4 months, from 2026-05-23 to 2026-09-21. This was a stand-alone clinic program, not part of a multidisciplinary bariatric surgery program.
+[D02.p2] Each month's record documents vital signs including weight, the current dietary plan, the physical activity program and behavioral interventions. Weight loss was not sustained and the patient regained to baseline.
+
+[D03] DOCUMENT: Registered dietitian nutritional evaluation | date 2026-09-01 | author Clinical nutrition
+[D03.p1] Comprehensive nutritional assessment completed, including diet history, micronutrient screening and counseling on pre- and post-operative eating.
+
+[D04] DOCUMENT: Psychological evaluation for bariatric surgery | date 2026-09-06 | author Clinical psychologist
+[D04.p1] Psychological evaluation dated 2026-09-06. Assessed psychosocial functioning, substance use, and eating behaviors; no maladaptive eating disorder identified.
+[D04.p2] No behavioral health contraindication to the proposed surgery. The patient is cleared for bariatric surgery without reservation, understands the risks and benefits, and is willing and able to comply with pre- and post-operative plans.

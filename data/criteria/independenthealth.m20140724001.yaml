@@ -1,0 +1,31 @@
+policy_key: independenthealth.m20140724001
+drafted_by: claude (draft; needs human second pass)
+note: "Commercial and self-funded branch only. State products (MediSource, Child Health Plus, Essential Plan) use a different branch on page 4 with no tobacco rule; test cases must state a commercial member."
+groups:
+  bariatric_initial.ROOT: {logic: ALL}
+  bariatric_initial.SEVERITY: {logic: ANY, parent: bariatric_initial.ROOT}
+  bariatric_initial.CLASS2: {logic: ALL, parent: bariatric_initial.SEVERITY}
+  bariatric_initial.LIFE_THREAT: {logic: ANY, parent: bariatric_initial.CLASS2}
+  bariatric_initial.CLASS1_T2D: {logic: ALL, parent: bariatric_initial.SEVERITY}
+  bariatric_initial.SUBSTANCE: {logic: ANY, parent: bariatric_initial.ROOT}
+criteria:
+  - {id: IH.BAR.AGE, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: age, op: ">=", value: 18, unit: years, population: "commercial / self-funded", page: 2, section: "Clinical Indications", excerpt: "Member is 18 years or older with a BMI of ≥ 40"}
+  - {id: IH.BAR.BMI40, pathway: bariatric_initial, group: bariatric_initial.SEVERITY, fact: bmi, op: ">=", value: 40, unit: kg/m2, page: 2, section: "Clinical Indications", excerpt: "Member is 18 years or older with a BMI of ≥ 40"}
+  - {id: IH.BAR.BMI35, pathway: bariatric_initial, group: bariatric_initial.CLASS2, fact: bmi, op: ">=", value: 35, unit: kg/m2, page: 2, section: "Clinical Indications", excerpt: "Member is 18 years or older with a BMI of ≥ 35 with a life"}
+  - {id: IH.BAR.COMORBID.DM, pathway: bariatric_initial, group: bariatric_initial.LIFE_THREAT, fact: diabetes_mellitus, op: present, value: true, page: 2, section: "Clinical Indications", excerpt: "threatening or disabling comorbid condition such as diabetes"}
+  - {id: IH.BAR.COMORBID.CARDIOPULM, pathway: bariatric_initial, group: bariatric_initial.LIFE_THREAT, fact: serious_cardiopulmonary_condition, op: present, value: true, page: 2, section: "Clinical Indications", excerpt: "mellitus, other serious cardiopulmonary condition, or severe sleep"}
+  - {id: IH.BAR.COMORBID.OSA, pathway: bariatric_initial, group: bariatric_initial.LIFE_THREAT, fact: severe_sleep_apnea, op: present, value: true, page: 2, section: "Clinical Indications", excerpt: "mellitus, other serious cardiopulmonary condition, or severe sleep", ambiguity: "Severe is not defined numerically. Compare MetroPlus AHI 30 or more."}
+  - {id: IH.BAR.BMI30_34, pathway: bariatric_initial, group: bariatric_initial.CLASS1_T2D, fact: bmi, op: between, value: [30, 34.9], unit: kg/m2, page: 2, section: "Clinical Indications", excerpt: "Member is 18 years or older with a BMI between 30 to 34.9 and"}
+  - {id: IH.BAR.T2D_POORCONTROL, pathway: bariatric_initial, group: bariatric_initial.CLASS1_T2D, fact: type2_diabetes_inadequate_control_despite_optimized_care, op: present, value: true, page: 2, section: "Clinical Indications", excerpt: "type 2 diabetes (T2D) with documentation of inadequate glycemic"}
+  - {id: IH.BAR.CONSERVATIVE_6M, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: supervised_conservative_care_refractory_months, op: ">=", value: 6, unit: months, timing: "consecutively within the last six months prior to the request", page: 3, section: "Clinical Indications", excerpt: "Conservative measures need to be documented as refractory for", ambiguity: "Page 2 says within the last six months before the request; page 3 says refractory for at least six months. Read together: six months of supervised care, recent. Score separately."}
+  - {id: IH.BAR.CREDENTIALED, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: credentialed_surgeon_and_facility, op: present, value: true, page: 3, section: "Clinical Indications", excerpt: "Documentation that a participating facility and surgeon credentialed by"}
+  - {id: IH.BAR.MEDICAL_CAUSES, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: medical_causes_of_obesity_considered, op: present, value: true, page: 3, section: "Clinical Indications", excerpt: "Documentation that all medical causes of obesity have been considered"}
+  - {id: IH.BAR.BH_EVAL, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: behavioral_health_evaluation_months_before_request, op: "<=", value: 3, unit: months, page: 3, section: "Clinical Indications", excerpt: "completed an evaluation by a participating behavioral health practitioner within the 3 months"}
+  - {id: IH.BAR.TOBACCO, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: tobacco_abstinent_weeks_before_procedure, op: ">=", value: 8, unit: weeks, page: 3, section: "Clinical Indications", excerpt: "abstinent from tobacco use for at least 8 weeks prior to procedure"}
+  - {id: IH.BAR.SUBSTANCE.NONE, pathway: bariatric_initial, group: bariatric_initial.SUBSTANCE, fact: history_of_substance_abuse, op: "==", value: false, page: 3, section: "Clinical Indications", excerpt: "The patient has no history of substance abuse"}
+  - {id: IH.BAR.SUBSTANCE.CONTROLLED, pathway: bariatric_initial, group: bariatric_initial.SUBSTANCE, fact: substance_free_over_one_year_or_stabilized_in_treatment, op: present, value: true, page: 3, section: "Clinical Indications", excerpt: "substance-free for more than one year or is in a controlled", ambiguity: "Or in a controlled treatment program and stabilized."}
+  - {id: IH.BAR.SURGEON_DISCUSSION, pathway: bariatric_initial, group: bariatric_initial.ROOT, fact: surgeon_risk_benefit_discussion_documented, op: present, value: true, page: 3, section: "Clinical Indications", excerpt: "Documentation that the surgeon has discussed ALL of the following"}
+not_required:
+  - {pathway: bariatric_initial, text: "No minimum number of program sessions."}
+  - {pathway: bariatric_initial, text: "Hyperlipidemia and controlled hypertension are not listed life-threatening or disabling comorbidities."}
+  - {pathway: bariatric_initial, text: "The state-product branch (page 4) has no tobacco rule and a lower BMI route; do not apply it to commercial members."}

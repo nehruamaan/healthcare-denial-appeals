@@ -1,0 +1,33 @@
+SYNTHETIC PATIENT CHART, case SL-08 (all content is synthetic; no real patient data)
+[C01] Patient Abram Gerlach; MRN SYN-8b8f1e13; date of birth 1981-06-11; age 45; sex M; chart date 2026-10-12.
+[C02] Active problem: Received higher education (finding), since 1999-08-05.
+[C03] Active problem: Asthma (disorder), since 2001-01-04.
+[C04] Active problem: Victim of intimate partner abuse (finding), since 2001-08-16.
+[C05] Active problem: Social isolation (finding), since 2005-05-12.
+[C06] Active problem: Has a criminal record (finding), since 2007-09-20.
+[C07] Active problem: Full-time employment (finding), since 2026-01-01.
+[C08] Active problem: Sinusitis (disorder), since 2026-10-14.
+[C09] Active problem: Chronic sinusitis (disorder), since 2026-11-30.
+[C10] Active medication: 120 ACTUAT fluticasone propionate 0.11 MG/ACTUAT Metered Dose Inhaler [Flovent], started 2026-12-10.
+[C11] Active medication: albuterol 0.83 MG/ML Inhalation Solution, started 2026-12-10.
+[C12] Systolic blood pressure: 115 mmHg on 2026-12-10.
+[C13] Diastolic blood pressure: 86 mmHg on 2026-12-10.
+[C14] Height: 182 cm on 2026-12-10.
+[C15] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-12-10).
+
+[D01] DOCUMENT: Polysomnography report | date 2026-06-14 | author Sleep Disorders Center
+[D01.p1] Attended in-laboratory polysomnography. Patient: Abram Gerlach, 45-year-old man.
+[D01.p2] Apnea-hypopnea index 32 events per hour. Lowest SpO2 82%.
+[D01.p3] Event breakdown: central and mixed apneas together account for 10% of the total AHI; the remainder are obstructive.
+
+[D02] DOCUMENT: Drug-induced sleep endoscopy report | date 2026-08-13 | author Dr. J. Alvarez
+[D02.p1] Drug-induced sleep endoscopy under propofol sedation with dynamic evaluation of velum, oropharynx, tongue base and epiglottis.
+[D02.p2] Velum: anterior-posterior collapse only; no complete concentric collapse at the soft palate level. Tongue base: partial collapse.
+
+[D03] DOCUMENT: Positive airway pressure history | date 2026-08-28 | author Sleep medicine
+[D03.p1] Auto-CPAP trial of 3 months with two mask refits and humidification changes.
+[D03.p2] Device downloads show use of 4 hours or less per night on most nights; the patient cannot tolerate pressure and cannot use PAP more than 4 hours a night on 5 nights a week.
+
+[D04] DOCUMENT: Surgical consultation, upper airway stimulation | date 2026-09-12 | author Dr. J. Alvarez
+[D04.p1] Height 182 cm, weight 102.8 kg, body mass index 31 kg/m2.
+[D04.p2] Request: implantation of a hypoglossal nerve stimulator (Inspire upper airway stimulation system) for moderate to severe obstructive sleep apnea.

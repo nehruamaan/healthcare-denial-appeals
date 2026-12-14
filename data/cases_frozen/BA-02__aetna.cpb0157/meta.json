@@ -1,0 +1,16 @@
+{
+ "case_id": "BA-02",
+ "policy_key": "aetna.cpb0157",
+ "payer": "Aetna",
+ "policy_id": "CPB 0157",
+ "pathway": "bariatric_initial",
+ "request_date": "2026-10-16",
+ "patient_id": "33a6f1a7-d1b3-1369-ac63-9e2ece58eb33",
+ "kind": "test",
+ "denial_reason": "BMI of 35 to 39.9 requires a qualifying severe comorbidity; none is documented.",
+ "service": [
+  "43775",
+  "Laparoscopic sleeve gastrectomy / gastric bypass, initial"
+ ],
+ "lob": "Commercial"
+}

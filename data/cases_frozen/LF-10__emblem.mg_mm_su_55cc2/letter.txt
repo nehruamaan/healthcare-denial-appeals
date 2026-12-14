@@ -1,0 +1,13 @@
+EmblemHealth Utilization Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-27
+Member: Ana972 Ryan260, MRN SYN-61f0d3ca
+Plan type: Commercial
+Payer policy cited: EmblemHealth MG.MM.SU.55cC2
+Service requested: Lumbar interbody fusion (code 22630), request dated 2026-10-13
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: Degenerative disc disease without stenosis or spondylolisthesis is excluded.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

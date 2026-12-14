@@ -1,0 +1,13 @@
+Aetna Precertification Unit
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-24
+Member: Anja508 Reinger292, MRN SYN-fa14931f
+Plan type: Commercial
+Payer policy cited: Aetna CPB 0743
+Service requested: Lumbar interbody fusion (code 22630), request dated 2026-10-10
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: Spondylolisthesis with segmental instability has not been demonstrated.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

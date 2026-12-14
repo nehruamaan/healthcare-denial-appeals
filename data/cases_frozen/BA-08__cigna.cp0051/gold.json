@@ -1,0 +1,82 @@
+{
+ "case_id": "BA-08",
+ "policy_key": "cigna.cp0051",
+ "pathway": "bariatric_initial",
+ "kind": "test",
+ "expected_overall": "met",
+ "expected_action": "appeal_supported",
+ "key_expected": "Meets criteria",
+ "key_deciding": "No smoking rule in the criteria.",
+ "criteria": {
+  "CG51.BAR.AGE": "met",
+  "CG51.BAR.BMI35": "met",
+  "CG51.BAR.BMI30_34": "not_met",
+  "CG51.BAR.COMORBID": "not_met",
+  "CG51.BAR.EVAL.WINDOW": "met",
+  "CG51.BAR.EVAL.PROCEDURE": "met",
+  "CG51.BAR.EVAL.FAILED_MEDICAL": "met",
+  "CG51.BAR.EVAL.MENTAL_HEALTH": "met",
+  "CG51.BAR.EVAL.NUTRITION": "met"
+ },
+ "scored_criteria": [
+  "CG51.BAR.AGE",
+  "CG51.BAR.BMI35",
+  "CG51.BAR.BMI30_34",
+  "CG51.BAR.COMORBID",
+  "CG51.BAR.EVAL.WINDOW",
+  "CG51.BAR.EVAL.PROCEDURE",
+  "CG51.BAR.EVAL.FAILED_MEDICAL",
+  "CG51.BAR.EVAL.MENTAL_HEALTH",
+  "CG51.BAR.EVAL.NUTRITION"
+ ],
+ "groups": {
+  "bariatric_initial.ROOT": "met",
+  "bariatric_initial.SEVERITY": "met",
+  "bariatric_initial.CLASS1": "not_met",
+  "bariatric_initial.EVAL": "met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "CG51.BAR.AGE": [
+   "D01.p1"
+  ],
+  "CG51.BAR.BMI35": [
+   "D01.p2"
+  ],
+  "CG51.BAR.BMI30_34": [
+   "D01.p2"
+  ],
+  "CG51.BAR.COMORBID": [],
+  "CG51.BAR.EVAL.WINDOW": [],
+  "CG51.BAR.EVAL.PROCEDURE": [],
+  "CG51.BAR.EVAL.FAILED_MEDICAL": [
+   "D02.p2"
+  ],
+  "CG51.BAR.EVAL.MENTAL_HEALTH": [
+   "D04.p2"
+  ],
+  "CG51.BAR.EVAL.NUTRITION": [
+   "D03.p1"
+  ]
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "bariatric_initial",
+   "text": "No tobacco or nicotine rule."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "No minimum length, session count or supervision for the medical weight-management program."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "No maximum BMI or age cap."
+  },
+  {
+   "pathway": "bariatric_initial",
+   "text": "No timing rule for mental health clearance beyond the 12-month evaluation window."
+  }
+ ]
+}

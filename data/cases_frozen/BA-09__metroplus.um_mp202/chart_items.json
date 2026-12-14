@@ -1,0 +1,279 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Lewis Witting; MRN SYN-e78d61ea; date of birth 1982-09-24; age 44; sex M; chart date 2026-10-23.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1997-01-25",
+  "text": "Active problem: Chronic pain (finding), since 1997-01-25.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1997-05-30",
+  "text": "Active problem: Impacted molars (disorder), since 1997-05-30.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1999-03-07",
+  "text": "Active problem: Dependent drug abuse (disorder), since 1999-03-07.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2000-11-17",
+  "text": "Active problem: Only received primary school education (finding), since 2000-11-17.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2001-11-23",
+  "text": "Active problem: Anemia (disorder), since 2001-11-23.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2001-11-23",
+  "text": "Active problem: Prediabetes (finding), since 2001-11-23.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2004-11-26",
+  "text": "Active problem: Limited social contact (finding), since 2004-11-26.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2024-10-04",
+  "text": "Active problem: Part-time employment (finding), since 2024-10-04.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "medication",
+  "date": "2001-11-30",
+  "text": "Active medication: ferrous sulfate 325 MG Oral Tablet, started 2001-11-30.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "vital",
+  "date": "2026-10-09",
+  "text": "Systolic blood pressure: 142 mmHg on 2026-10-09.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "vital",
+  "date": "2026-10-09",
+  "text": "Diastolic blood pressure: 86 mmHg on 2026-10-09.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "vital",
+  "date": "2026-10-09",
+  "text": "Height: 173 cm on 2026-10-09.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "social",
+  "date": "2026-10-09",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-10-09).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-10-16",
+  "text": "Bariatric surgery consultation (surgeon_consult) 2026-10-16 Dr. J. Alvarez",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-16",
+  "text": "Lewis Witting, 46-year-old man, referred for bariatric surgery (sleeve gastrectomy or Roux-en-Y gastric bypass).",
+  "tags": [
+   "age"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-16",
+  "text": "Measured at the start of the preoperative program: height 173 cm, weight 114.1 kg, BMI 38 kg/m2.",
+  "tags": [
+   "bmi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-16",
+  "text": "Comorbidities: osa.",
+  "tags": [
+   "comorbidities"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-16",
+  "text": "Tobacco: never smoker. No history of substance use disorder.",
+  "tags": [
+   "tobacco_status",
+   "substance_history"
+  ]
+ },
+ {
+  "id": "D01.p5",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-16",
+  "text": "Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.",
+  "tags": [
+   "medical_causes_of_obesity_considered",
+   "surgeon_risk_benefit_discussion_documented"
+  ]
+ },
+ {
+  "id": "D01.p6",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-16",
+  "text": "The surgeon and facility are credentialed for bariatric surgery by the plan.",
+  "tags": [
+   "credentialed_surgeon_and_facility"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-10-09",
+  "text": "Medically supervised weight management program summary (weight_program) 2026-10-09 Weight management clinic",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "weight_program",
+  "date": "2026-10-09",
+  "text": "Physician- and dietitian-supervised weight management, 26 weekly sessions over 6 months, from 2026-04-10 to 2026-10-09 (ended 2 weeks before this request).",
+  "tags": [
+   "supervised_program_months_without_gaps",
+   "behavioral_program_sessions",
+   "behavioral_program_final_session_years_before_surgery"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "weight_program",
+  "date": "2026-10-09",
+  "text": "Each month's record documents vital signs including weight, the current dietary plan, the physical activity program and behavioral interventions. Weight loss was not sustained and the patient regained to baseline.",
+  "tags": [
+   "monthly_program_documentation",
+   "program_has_nutrition_activity_behavior",
+   "failed_medical_weight_management",
+   "prior_weight_loss_attempt_unsuccessful",
+   "program_participation_documented",
+   "supervised_conservative_care_refractory_months"
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2026-09-03",
+  "text": "Registered dietitian nutritional evaluation (nutrition_eval) 2026-09-03 Clinical nutrition",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "nutrition_eval",
+  "date": "2026-09-03",
+  "text": "Comprehensive nutritional assessment completed, including diet history, micronutrient screening and counseling on pre- and post-operative eating.",
+  "tags": [
+   "nutritional_evaluation"
+  ]
+ },
+ {
+  "id": "D04",
+  "kind": "document_header",
+  "date": "2026-09-08",
+  "text": "Psychological evaluation for bariatric surgery (psych_eval) 2026-09-08 Clinical psychologist",
+  "tags": []
+ },
+ {
+  "id": "D04.p1",
+  "kind": "doc_paragraph",
+  "doc": "D04",
+  "doc_type": "psych_eval",
+  "date": "2026-09-08",
+  "text": "Psychological evaluation dated 2026-09-08. Assessed psychosocial functioning, substance use, and eating behaviors; no maladaptive eating disorder identified.",
+  "tags": [
+   "behavioral_health_assessment"
+  ]
+ },
+ {
+  "id": "D04.p2",
+  "kind": "doc_paragraph",
+  "doc": "D04",
+  "doc_type": "psych_eval",
+  "date": "2026-09-08",
+  "text": "No behavioral health contraindication to the proposed surgery. The patient is cleared for bariatric surgery without reservation, understands the risks and benefits, and is willing and able to comply with pre- and post-operative plans.",
+  "tags": [
+   "psychological_clearance",
+   "mental_health_clearance",
+   "behavioral_health_evaluation_months_before_request"
+  ]
+ },
+ {
+  "id": "D05",
+  "kind": "document_header",
+  "date": "2026-04-06",
+  "text": "Polysomnography report (sleep_study) 2026-04-06 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D05.p1",
+  "kind": "doc_paragraph",
+  "doc": "D05",
+  "doc_type": "sleep_study",
+  "date": "2026-04-06",
+  "text": "Attended polysomnography: apnea-hypopnea index 42 events per hour, severe obstructive sleep apnea. Patient is on CPAP.",
+  "tags": [
+   "ahi",
+   "osa"
+  ]
+ }
+]

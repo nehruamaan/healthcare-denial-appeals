@@ -1,0 +1,13 @@
+Cigna Healthcare Medical Management
+NOTICE OF ADVERSE DETERMINATION (synthetic)
+
+Date of notice: 2026-10-28
+Member: Mackenzie361 Larson43, MRN SYN-93a4ee80
+Plan type: Commercial
+Payer policy cited: Cigna CP 0158
+Service requested: Implantation of hypoglossal nerve stimulator (code 64582), request dated 2026-10-14
+
+Determination: DENIED. Reason code CARC 50 (not deemed a medical necessity by the payer).
+Reason: Central and mixed apneas exceed the allowed share of the total AHI.
+
+You may appeal this decision within 180 days. A physician reviewer will evaluate your appeal.

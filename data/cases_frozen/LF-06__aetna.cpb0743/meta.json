@@ -1,0 +1,16 @@
+{
+ "case_id": "LF-06",
+ "policy_key": "aetna.cpb0743",
+ "payer": "Aetna",
+ "policy_id": "CPB 0743",
+ "pathway": "lumbar_fusion",
+ "request_date": "2026-10-09",
+ "patient_id": "7512bbb4-b22b-0979-6edc-389e16607ac7",
+ "kind": "test",
+ "denial_reason": "Grade I spondylolisthesis with 2 mm of translation does not meet the instability criteria.",
+ "service": [
+  "22630",
+  "Lumbar interbody fusion"
+ ],
+ "lob": "Commercial"
+}

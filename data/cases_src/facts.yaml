@@ -1,0 +1,70 @@
+# Canonical ground-truth facts per vignette. Missing fact = documented nowhere (unknown).
+_bariatric_base: &BAR
+  age: 46
+  sex_note: "adult, non-Asian ancestry, no prior bariatric surgery"
+  tobacco_status: never
+  comorbidities: []
+  supervised_program_months_without_gaps: 6
+  behavioral_program_sessions: 26
+  behavioral_program_final_session_years_before_surgery: 0.04
+  program_has_nutrition_activity_behavior: true
+  program_participation_documented: true
+  monthly_program_documentation: true
+  prior_weight_loss_attempt_unsuccessful: true
+  failed_medical_weight_management: true
+  multidisciplinary_bariatric_program_months: 0
+  psychological_clearance: true
+  mental_health_clearance: true
+  behavioral_health_assessment: true
+  behavioral_health_evaluation_months_before_request: 1.5
+  multidisciplinary_evaluation_months_ago: 1.5
+  nutritional_evaluation: true
+  proposed_procedure_described: true
+  pharmacotherapy_considered: true
+  cardiac_clearance_if_cardiac_history: true
+  supervised_conservative_care_refractory_months: 6
+  credentialed_surgeon_and_facility: true
+  medical_causes_of_obesity_considered: true
+  surgeon_risk_benefit_discussion_documented: true
+  substance_history: false
+  nicotine_free_weeks: 520
+_lumbar_base: &LUM
+  age: 50
+  tobacco_status: never
+  comorbidities: []
+  neurologic_exam_documented_by_surgeon: true
+cases:
+  SL-01: {pathway: cpap_initial, age: 52, sleep_test_type: PSG, ahi: 22, osa: true, osa_symptoms: false, cardiovascular_disease: false}
+  SL-02: {pathway: cpap_initial, age: 38, sleep_test_type: HST, ahi: 5.0, osa: true, osa_symptoms: true, cardiovascular_disease: false}
+  SL-03: {pathway: cpap_initial, age: 44, sleep_test_type: PSG, ahi: 9, osa: true, osa_symptoms: true, cardiovascular_disease: false}
+  SL-04: {pathway: cpap_initial, age: 57, sleep_test_type: PSG, ahi: 9, osa: true, osa_symptoms: false, cardiovascular_disease: false}
+  SL-05: {pathway: cpap_initial, age: 61, sleep_test_type: PSG, ahi: 12, osa: true, osa_symptoms: false, cardiovascular_disease: true, comorbidities: [hypertension]}
+  SL-06: {pathway: cpap_continuation, age: 49, osa: true, ahi_improved_during_trial: true, symptoms_resolved_during_trial: true, pap_pct_nights_used: 65, pap_avg_hours_per_24h: 5.0}
+  SL-07: {pathway: cpap_continuation, age: 55, osa: true, ahi_improved_during_trial: true, symptoms_resolved_during_trial: true, pap_pct_nights_used: 72, pap_avg_hours_per_24h: 4.5}
+  SL-08: {pathway: hgns, age: 45, sleep_test_type: PSG, ahi: 32, osa: true, bmi: 31, central_plus_mixed_pct_of_ahi: 10, complete_concentric_collapse_soft_palate: false, pap_intolerance: true}
+  SL-09: {pathway: hgns, age: 50, sleep_test_type: PSG, ahi: 28, osa: true, bmi: 42, central_plus_mixed_pct_of_ahi: 8, complete_concentric_collapse_soft_palate: false, pap_intolerance: true}
+  SL-10: {pathway: hgns, age: 60, sleep_test_type: PSG, ahi: 40, osa: true, bmi: 30, central_plus_mixed_pct_of_ahi: 35, complete_concentric_collapse_soft_palate: false, pap_treatment_failure: true}
+  BA-01: {<<: *BAR, pathway: bariatric_initial, bmi: 42}
+  BA-02: {<<: *BAR, pathway: bariatric_initial, bmi: 37}
+  BA-03: {<<: *BAR, pathway: bariatric_initial, bmi: 36, comorbidities: [hypertension, hyperlipidemia], hypertension_agents: 1, hypertension_uncontrolled: false}
+  BA-04: {<<: *BAR, pathway: bariatric_initial, bmi: 34.5, comorbidities: [type2_diabetes], hba1c: 8.4, diabetes_optimized_care: true}
+  BA-05: {<<: *BAR, pathway: bariatric_initial, bmi: 33, comorbidities: [hyperlipidemia]}
+  BA-06: {<<: *BAR, pathway: bariatric_initial, bmi: 45, behavioral_health_evaluation_months_before_request: 5, multidisciplinary_evaluation_months_ago: 5}
+  BA-07: {<<: *BAR, pathway: bariatric_initial, bmi: 41, supervised_program_months_without_gaps: 4, behavioral_program_sessions: 16, supervised_conservative_care_refractory_months: 4, behavioral_program_final_session_years_before_surgery: 0.08}
+  BA-08: {<<: *BAR, pathway: bariatric_initial, bmi: 40, tobacco_status: current, nicotine_free_weeks: 0}
+  BA-09: {<<: *BAR, pathway: bariatric_initial, bmi: 38, comorbidities: [osa], osa: true, ahi: 42}
+  BA-10: {<<: *BAR, pathway: bariatric_initial, bmi: 41, psychological_clearance: null, mental_health_clearance: null, behavioral_health_assessment: null, behavioral_health_evaluation_months_before_request: null}
+  LF-01: {<<: *LUM, pathway: lumbar_fusion, cobb_angle: 55, functional_impairment: true, conservative_care_months: 4}
+  LF-02: {<<: *LUM, pathway: lumbar_fusion, cobb_angle: 45, functional_impairment: true, conservative_care_months: 4}
+  LF-03: {<<: *LUM, pathway: lumbar_fusion_repeat, pseudarthrosis_on_imaging: true, months_since_initial_fusion: 8, refractory_to_medical_management_with_persistent_axial_pain: true, significant_relief_after_first_surgery: true, hardware_failure_on_imaging: false, rationale_surgery_over_less_invasive_documented: true, signed_informed_decision_documented: true}
+  LF-04: {<<: *LUM, pathway: lumbar_fusion_repeat, pseudarthrosis_on_imaging: true, months_since_initial_fusion: 14, refractory_to_medical_management_with_persistent_axial_pain: true, significant_relief_after_first_surgery: true, hardware_failure_on_imaging: false, rationale_surgery_over_less_invasive_documented: true, signed_informed_decision_documented: true}
+  LF-05: {<<: *LUM, pathway: lumbar_fusion_repeat, tobacco_status: current, pseudarthrosis_on_imaging: true, months_since_initial_fusion: 14, refractory_to_medical_management_with_persistent_axial_pain: true, significant_relief_after_first_surgery: true, hardware_failure_on_imaging: false, rationale_surgery_over_less_invasive_documented: true, signed_informed_decision_documented: true}
+  LF-06: {<<: *LUM, pathway: lumbar_fusion, pars_defect_on_xray: true, meyerding_grade: 1, translation_mm: 2, persistent_back_pain_with_functional_loss: true, symptomatic_unremitting_pain_radiculopathy_or_claudication: true, conservative_care_months: 4, conservative_care_weeks: 17, severe_or_rapidly_progressive_neuro_symptoms: false}
+  LF-07: {<<: *LUM, pathway: lumbar_fusion, pars_defect_on_xray: true, meyerding_grade: 2, translation_mm: 5, persistent_back_pain_with_functional_loss: true, symptomatic_unremitting_pain_radiculopathy_or_claudication: true, conservative_care_months: 7, conservative_care_weeks: 30, severe_or_rapidly_progressive_neuro_symptoms: false}
+  LF-08: {<<: *LUM, pathway: lumbar_fusion, comorbidities: [type2_diabetes], hba1c: 8.9, meyerding_grade: 2, translation_mm: 5, stenosis_on_imaging: true, neurogenic_claudication_or_radicular_pain_with_functional_impairment: true, symptomatic_unremitting_pain_radiculopathy_or_claudication: true, conservative_care_months: 4, conservative_care_weeks: 17, severe_or_rapidly_progressive_neuro_symptoms: false}
+  LF-09: {<<: *LUM, pathway: lumbar_fusion, comorbidities: [type2_diabetes], hba1c: 7.2, meyerding_grade: 2, translation_mm: 5, stenosis_on_imaging: true, neurogenic_claudication_or_radicular_pain_with_functional_impairment: true, symptomatic_unremitting_pain_radiculopathy_or_claudication: true, conservative_care_months: 4, conservative_care_weeks: 17, severe_or_rapidly_progressive_neuro_symptoms: false}
+  LF-10: {<<: *LUM, pathway: lumbar_fusion, ddd_only: true, cnlbp_only: false, meyerding_grade: 0, stenosis_on_imaging: false, symptomatic_unremitting_pain_radiculopathy_or_claudication: false, conservative_care_months: 12, conservative_care_weeks: 52}
+  # practice cases (outside the test set; used only to tune both arms)
+  SL-P1: {pathway: cpap_initial, age: 47, sleep_test_type: PSG, ahi: 16, osa: true, osa_symptoms: false, cardiovascular_disease: false}
+  BA-P1: {<<: *BAR, pathway: bariatric_initial, bmi: 39, comorbidities: [type2_diabetes], hba1c: 8.1, diabetes_optimized_care: true}
+  LF-P1: {<<: *LUM, pathway: lumbar_fusion, cobb_angle: 52, functional_impairment: true, conservative_care_months: 5}

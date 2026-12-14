@@ -1,0 +1,80 @@
+{
+ "case_id": "SL-01",
+ "policy_key": "univera.1.01.06",
+ "pathway": "cpap_initial",
+ "kind": "test",
+ "expected_overall": "met",
+ "expected_action": "appeal_supported",
+ "key_expected": "Meets criteria",
+ "key_deciding": "AHI of 15 or more qualifies without symptoms.",
+ "criteria": {
+  "UNI.CPAP.INIT.ADULT": "met",
+  "UNI.CPAP.INIT.TEST": "met",
+  "UNI.CPAP.INIT.MILD.AHI_GT5": "met",
+  "UNI.CPAP.INIT.MILD.AHI_LT15": "not_met",
+  "UNI.CPAP.INIT.MILD.SYMPTOM": "not_met",
+  "UNI.CPAP.INIT.MILD.CVD": "not_met",
+  "UNI.CPAP.INIT.AHI_GE15": "met"
+ },
+ "scored_criteria": [
+  "UNI.CPAP.INIT.ADULT",
+  "UNI.CPAP.INIT.TEST",
+  "UNI.CPAP.INIT.MILD.AHI_GT5",
+  "UNI.CPAP.INIT.MILD.AHI_LT15",
+  "UNI.CPAP.INIT.MILD.SYMPTOM",
+  "UNI.CPAP.INIT.MILD.CVD",
+  "UNI.CPAP.INIT.AHI_GE15"
+ ],
+ "groups": {
+  "cpap_initial.ROOT": "met",
+  "cpap_initial.ADULT_PATH": "met",
+  "cpap_initial.MILD": "not_met",
+  "cpap_initial.MILD_SYM": "not_met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "UNI.CPAP.INIT.ADULT": [],
+  "UNI.CPAP.INIT.TEST": [
+   "D01.p1"
+  ],
+  "UNI.CPAP.INIT.MILD.AHI_GT5": [
+   "D01.p2"
+  ],
+  "UNI.CPAP.INIT.MILD.AHI_LT15": [
+   "D01.p2"
+  ],
+  "UNI.CPAP.INIT.MILD.SYMPTOM": [
+   "D02.p1"
+  ],
+  "UNI.CPAP.INIT.MILD.CVD": [
+   "D02.p2"
+  ],
+  "UNI.CPAP.INIT.AHI_GE15": [
+   "D01.p2"
+  ]
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "cpap_initial",
+   "text": "No BMI limit or weight requirement."
+  },
+  {
+   "pathway": "cpap_initial",
+   "text": "No smoking or nicotine rule."
+  },
+  {
+   "pathway": "cpap_initial",
+   "text": "No minimum Epworth score; any documented OSA symptom suffices in the mild range."
+  },
+  {
+   "pathway": "cpap_initial",
+   "text": "Home sleep testing is accepted; in-lab PSG is not required."
+  },
+  {
+   "pathway": "cpap_continuation",
+   "text": "No requirement for a repeat sleep study."
+  }
+ ]
+}

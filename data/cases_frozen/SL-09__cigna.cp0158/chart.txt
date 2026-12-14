@@ -1,0 +1,32 @@
+SYNTHETIC PATIENT CHART, case SL-09 (all content is synthetic; no real patient data)
+[C01] Patient Scarlet Zemlak; MRN SYN-82e8875f; date of birth 1975-01-31; age 51; sex F; chart date 2026-10-13.
+[C02] Active problem: Received higher education (finding), since 1993-03-26.
+[C03] Active problem: Housing unsatisfactory (finding), since 1993-03-26.
+[C04] Active problem: Past pregnancy history of miscarriage (situation), since 2009-11-26.
+[C05] Active problem: Prediabetes (finding), since 2017-02-10.
+[C06] Active problem: Victim of intimate partner abuse (finding), since 2017-02-10.
+[C07] Active problem: Medication review due (situation), since 2023-02-24.
+[C08] Active problem: Stress (finding), since 2025-01-31.
+[C09] Active problem: Reports of violence in the environment (finding), since 2026-02-06.
+[C10] Active problem: Not in labor force (finding), since 2026-02-06.
+[C11] Systolic blood pressure: 109 mmHg on 2026-02-06.
+[C12] Diastolic blood pressure: 81 mmHg on 2026-02-06.
+[C13] Height: 158 cm on 2026-02-06.
+[C14] Tobacco smoking status: Ex-smoker (finding) (recorded 2026-02-06).
+
+[D01] DOCUMENT: Polysomnography report | date 2026-06-15 | author Sleep Disorders Center
+[D01.p1] Attended in-laboratory polysomnography. Patient: Scarlet Zemlak, 50-year-old woman.
+[D01.p2] Apnea-hypopnea index 28 events per hour. Lowest SpO2 81%.
+[D01.p3] Event breakdown: central and mixed apneas together account for 8% of the total AHI; the remainder are obstructive.
+
+[D02] DOCUMENT: Drug-induced sleep endoscopy report | date 2026-08-14 | author Dr. P. Banerjee
+[D02.p1] Drug-induced sleep endoscopy under propofol sedation with dynamic evaluation of velum, oropharynx, tongue base and epiglottis.
+[D02.p2] Velum: anterior-posterior collapse only; no complete concentric collapse at the soft palate level. Tongue base: partial collapse.
+
+[D03] DOCUMENT: Positive airway pressure history | date 2026-08-29 | author Sleep medicine
+[D03.p1] Auto-CPAP trial of 3 months with two mask refits and humidification changes.
+[D03.p2] Device downloads show use of 4 hours or less per night on most nights; the patient cannot tolerate pressure and cannot use PAP more than 4 hours a night on 5 nights a week.
+
+[D04] DOCUMENT: Surgical consultation, upper airway stimulation | date 2026-09-13 | author Dr. P. Banerjee
+[D04.p1] Height 158 cm, weight 105.5 kg, body mass index 42 kg/m2.
+[D04.p2] Request: implantation of a hypoglossal nerve stimulator (Inspire upper airway stimulation system) for moderate to severe obstructive sleep apnea.

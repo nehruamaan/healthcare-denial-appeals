@@ -1,0 +1,148 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Renda Boyle; MRN SYN-ceeea1a1; date of birth 1979-01-27; age 47; sex F; chart date 2026-10-14.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1996-03-16",
+  "text": "Active problem: Risk activity involvement (finding), since 1996-03-16.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1997-03-22",
+  "text": "Active problem: Received higher education (finding), since 1997-03-22.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2008-09-13",
+  "text": "Active problem: Recurrent urinary tract infection (disorder), since 2008-09-13.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2023-02-11",
+  "text": "Active problem: Full-time employment (finding), since 2023-02-11.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2025-02-15",
+  "text": "Active problem: Medication review due (situation), since 2025-02-15.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "vital",
+  "date": "2025-02-15",
+  "text": "Systolic blood pressure: 114 mmHg on 2025-02-15.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "vital",
+  "date": "2025-02-15",
+  "text": "Diastolic blood pressure: 80 mmHg on 2025-02-15.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "vital",
+  "date": "2025-02-15",
+  "text": "Height: 171 cm on 2025-02-15.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "social",
+  "date": "2025-02-15",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2025-02-15).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-04",
+  "text": "Sleep study report (sleep_study) 2026-09-04 Sleep Disorders Center",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-09-04",
+  "text": "Attended in-laboratory polysomnography, total sleep time 392 minutes. Patient: Renda Boyle, 47-year-old woman.",
+  "tags": [
+   "sleep_test_type"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-09-04",
+  "text": "Apnea-hypopnea index (AHI) 16 events per hour overall; supine AHI higher. Nadir SpO2 87%.",
+  "tags": [
+   "ahi"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "sleep_study",
+  "date": "2026-09-04",
+  "text": "Interpretation: obstructive sleep apnea, moderate range.",
+  "tags": []
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-19",
+  "text": "Sleep medicine clinic note (clinic_note) 2026-09-19 Dr. P. Banerjee",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-19",
+  "text": "Denies daytime sleepiness (Epworth 4/24). Bed partner reports snoring. No cognitive complaints, no insomnia.",
+  "tags": [
+   "osa_symptoms"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-19",
+  "text": "No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.",
+  "tags": [
+   "cardiovascular_disease"
+  ]
+ },
+ {
+  "id": "D02.p3",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-09-19",
+  "text": "Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-09-04.",
+  "tags": []
+ }
+]

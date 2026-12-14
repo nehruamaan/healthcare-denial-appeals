@@ -1,0 +1,35 @@
+SYNTHETIC PATIENT CHART, case LF-08 (all content is synthetic; no real patient data)
+[C01] Patient Tonette Runolfsdottir; MRN SYN-580c9794; date of birth 1976-05-09; age 50; sex F; chart date 2026-10-11.
+[C02] Active problem: Chronic pain (finding), since 1990-08-11.
+[C03] Active problem: Lack of access to transportation (finding), since 1994-07-03.
+[C04] Active problem: Educated to high school level (finding), since 1994-07-03.
+[C05] Active problem: Chronic sinusitis (disorder), since 1995-05-04.
+[C06] Active problem: Transport problem (finding), since 1995-07-09.
+[C07] Active problem: Recurrent urinary tract infection (disorder), since 1995-08-21.
+[C08] Active problem: Chronic intractable migraine without aura (disorder), since 2014-02-07.
+[C09] Active problem: Dependent drug abuse (disorder), since 2015-03-20.
+[C10] Active problem: Diabetes mellitus type 2 (disorder), since 2018-05-20.
+[C11] Active problem: Hyperglycemia (disorder), since 2019-05-26.
+[C12] Active problem: Hypertriglyceridemia (disorder), since 2019-05-26.
+[C13] Active problem: Metabolic syndrome X (disorder), since 2019-05-26.
+[C14] Active problem: Stress (finding), since 2023-06-18.
+[C15] Active problem: Medication review due (situation), since 2026-04-26.
+[C16] Active problem: Not in labor force (finding), since 2026-07-05.
+[C17] Active problem: Limited social contact (finding), since 2026-07-05.
+[C18] Active medication: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet, started 2026-07-06.
+[C19] Systolic blood pressure: 129 mmHg on 2026-07-06.
+[C20] Diastolic blood pressure: 83 mmHg on 2026-07-06.
+[C21] Height: 164 cm on 2026-07-06.
+[C22] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-07-06).
+
+[D01] DOCUMENT: Spine surgery consultation | date 2026-09-21 | author Dr. S. Moretti
+[D01.p1] Tonette Runolfsdottir, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.
+[D01.p2] Tobacco: never smoker.
+[D01.p3] Type 2 diabetes. HbA1c 8.9% drawn 2026-09-27, two weeks before this visit. No weakness or cauda equina signs, so no urgent surgical indication.
+[D01.p4] Neurogenic claudication with leg pain on walking and significant functional impairment. 4 months of conservative care: in-person physical therapy plus NSAIDs, within the past year. No weakness or cauda equina signs.
+
+[D02] DOCUMENT: MRI lumbar spine and flexion-extension radiographs | date 2026-09-03 | author Radiology
+[D02.p1] Degenerative spondylolisthesis, Meyerding grade II, L4 on L5, with 5 mm of translation on flexion-extension films. Moderate to severe central canal stenosis at L4-L5 on MRI.
+
+[D03] DOCUMENT: Physical therapy discharge summary | date 2026-09-16 | author Physical therapist
+[D03.p1] In-person physical therapy over 4 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.

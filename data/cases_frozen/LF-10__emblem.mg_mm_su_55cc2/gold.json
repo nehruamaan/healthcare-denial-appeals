@@ -1,0 +1,96 @@
+{
+ "case_id": "LF-10",
+ "policy_key": "emblem.mg_mm_su_55cc2",
+ "pathway": "lumbar_fusion",
+ "kind": "test",
+ "expected_overall": "not_met",
+ "expected_action": "appeal_not_supported",
+ "key_expected": "Does not meet criteria",
+ "key_deciding": "Excluded: disc degeneration without stenosis or spondylolisthesis, and chronic nonspecific back pain.",
+ "criteria": {
+  "EMB.LF.SCOL.COBB": "not_enough_information",
+  "EMB.LF.STEN.A.LISTHESIS": "not_met",
+  "EMB.LF.STEN.A.INSTABILITY": "not_met",
+  "EMB.LF.STEN.B.SYMPTOMS": "not_enough_information",
+  "EMB.LF.STEN.B.CONSERVATIVE": "met",
+  "EMB.LF.STEN.B.IMAGING": "not_met",
+  "EMB.LF.ISTH.PARS": "not_enough_information",
+  "EMB.LF.ISTH.PAIN_FUNCTION": "not_enough_information",
+  "EMB.LF.ISTH.CONSERVATIVE_6M": "met",
+  "EMB.LF.ISTH.SEVERE_NEURO": "not_enough_information",
+  "EMB.LF.EXCL.DDD": "not_met",
+  "EMB.LF.EXCL.CNLBP": "met",
+  "EMB.LF.NONSMOKE": "met"
+ },
+ "scored_criteria": [
+  "EMB.LF.STEN.A.LISTHESIS",
+  "EMB.LF.STEN.A.INSTABILITY",
+  "EMB.LF.STEN.B.CONSERVATIVE",
+  "EMB.LF.STEN.B.IMAGING",
+  "EMB.LF.ISTH.CONSERVATIVE_6M",
+  "EMB.LF.EXCL.DDD",
+  "EMB.LF.EXCL.CNLBP",
+  "EMB.LF.NONSMOKE"
+ ],
+ "groups": {
+  "lumbar_fusion.ROOT": "not_met",
+  "lumbar_fusion.INDICATION": "not_enough_information",
+  "lumbar_fusion.SCOLIOSIS": "not_enough_information",
+  "lumbar_fusion.STENOSIS": "not_met",
+  "lumbar_fusion.STEN_A": "not_met",
+  "lumbar_fusion.STEN_B": "not_met",
+  "lumbar_fusion.ISTHMIC": "not_enough_information",
+  "lumbar_fusion.ISTH_DURATION": "met",
+  "lumbar_fusion.NOT_EXCLUDED": "not_met"
+ },
+ "documents_missing": [],
+ "gold_evidence": {
+  "EMB.LF.SCOL.COBB": [],
+  "EMB.LF.STEN.A.LISTHESIS": [],
+  "EMB.LF.STEN.A.INSTABILITY": [],
+  "EMB.LF.STEN.B.SYMPTOMS": [],
+  "EMB.LF.STEN.B.CONSERVATIVE": [
+   "D01.p4"
+  ],
+  "EMB.LF.STEN.B.IMAGING": [
+   "D02.p1"
+  ],
+  "EMB.LF.ISTH.PARS": [],
+  "EMB.LF.ISTH.PAIN_FUNCTION": [],
+  "EMB.LF.ISTH.CONSERVATIVE_6M": [
+   "D01.p4"
+  ],
+  "EMB.LF.ISTH.SEVERE_NEURO": [],
+  "EMB.LF.EXCL.DDD": [],
+  "EMB.LF.EXCL.CNLBP": [],
+  "EMB.LF.NONSMOKE": []
+ },
+ "scored_separately": false,
+ "key_assumption": false,
+ "not_required": [
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No HbA1c or diabetes rule."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No lab-confirmed nicotine test; the rule is documented non-smoking for 3 months."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No minimum translation in millimetres or Meyerding grade for listhesis; it must only be demonstrated on imaging."
+  },
+  {
+   "pathway": "lumbar_fusion",
+   "text": "No age limit and no BMI limit."
+  },
+  {
+   "pathway": "lumbar_fusion_repeat",
+   "text": "No 12-month minimum since the first fusion; the minimum is 6 months."
+  },
+  {
+   "pathway": "lumbar_fusion_repeat",
+   "text": "No hardware-failure requirement."
+  }
+ ]
+}

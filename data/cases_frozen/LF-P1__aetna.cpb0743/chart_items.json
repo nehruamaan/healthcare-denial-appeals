@@ -1,0 +1,233 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Armando Soto; MRN SYN-acef2454; date of birth 1975-10-01; age 51; sex M; chart date 2026-10-16.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1990-03-04",
+  "text": "Active problem: Chronic intractable migraine without aura (disorder), since 1990-03-04.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "1991-05-08",
+  "text": "Active problem: Chronic pain (finding), since 1991-05-08.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "1993-08-19",
+  "text": "Active problem: Impacted molars (disorder), since 1993-08-19.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "1993-11-24",
+  "text": "Active problem: Only received primary school education (finding), since 1993-11-24.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "1993-11-24",
+  "text": "Active problem: Transport problem (finding), since 1993-11-24.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "1994-10-26",
+  "text": "Active problem: Dependent drug abuse (disorder), since 1994-10-26.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2003-12-10",
+  "text": "Active problem: Lack of access to transportation (finding), since 2003-12-10.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2014-01-31",
+  "text": "Active problem: Chronic neck pain (finding), since 2014-01-31.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2014-02-12",
+  "text": "Active problem: Prediabetes (finding), since 2014-02-12.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2014-02-12",
+  "text": "Active problem: Anemia (disorder), since 2014-02-12.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "problem",
+  "date": "2016-05-02",
+  "text": "Active problem: History of appendectomy (situation), since 2016-05-02.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "problem",
+  "date": "2020-04-08",
+  "text": "Active problem: Loss of teeth (disorder), since 2020-04-08.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "problem",
+  "date": "2026-04-22",
+  "text": "Active problem: Stress (finding), since 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "problem",
+  "date": "2026-04-22",
+  "text": "Active problem: Victim of intimate partner abuse (finding), since 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "problem",
+  "date": "2026-04-22",
+  "text": "Active problem: Part-time employment (finding), since 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C17",
+  "kind": "medication",
+  "date": "2014-05-20",
+  "text": "Active medication: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, started 2014-05-20.",
+  "tags": []
+ },
+ {
+  "id": "C18",
+  "kind": "medication",
+  "date": "2026-04-22",
+  "text": "Active medication: Acetaminophen 325 MG Oral Tablet [Tylenol], started 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C19",
+  "kind": "medication",
+  "date": "2026-04-22",
+  "text": "Active medication: tramadol hydrochloride 50 MG Oral Tablet, started 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C20",
+  "kind": "vital",
+  "date": "2026-04-22",
+  "text": "Systolic blood pressure: 102 mmHg on 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C21",
+  "kind": "vital",
+  "date": "2026-04-22",
+  "text": "Diastolic blood pressure: 75 mmHg on 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C22",
+  "kind": "vital",
+  "date": "2026-04-22",
+  "text": "Height: 170 cm on 2026-04-22.",
+  "tags": []
+ },
+ {
+  "id": "C23",
+  "kind": "social",
+  "date": "2026-04-22",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-04-22).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-26",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-26 Dr. A. Rahman",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-26",
+  "text": "Armando Soto, 50-year-old man, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-26",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-26",
+  "text": "Not diabetic.",
+  "tags": [
+   "type2_diabetes"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-26",
+  "text": "Progressive adult idiopathic scoliosis with functional impairment (cannot stand more than 20 minutes or walk a block). 5 months of conservative care with in-person physical therapy and NSAIDs within the past year, without relief.",
+  "tags": [
+   "functional_impairment",
+   "conservative_care_months"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-06",
+  "text": "Standing full-length spine radiographs (imaging) 2026-09-06 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-06",
+  "text": "Lumbar curve Cobb angle measured at 52 degrees; skeletally mature. No spinal cord compression.",
+  "tags": [
+   "cobb_angle"
+  ]
+ }
+]

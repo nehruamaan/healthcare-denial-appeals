@@ -1,0 +1,28 @@
+SYNTHETIC PATIENT CHART, case SL-03 (all content is synthetic; no real patient data)
+[C01] Patient Yvone Dare; MRN SYN-10fd7415; date of birth 1982-04-15; age 44; sex F; chart date 2026-10-07.
+[C02] Active problem: Risk activity involvement (finding), since 1997-05-22.
+[C03] Active problem: Housing unsatisfactory (finding), since 2000-06-08.
+[C04] Active problem: Lack of access to transportation (finding), since 2000-06-08.
+[C05] Active problem: Received higher education (finding), since 2000-06-08.
+[C06] Active problem: Transport problem (finding), since 2001-06-14.
+[C07] Active problem: Past pregnancy history of miscarriage (situation), since 2005-01-19.
+[C08] Active problem: History of tubal ligation (situation), since 2008-02-26.
+[C09] Active problem: Limited social contact (finding), since 2013-06-27.
+[C10] Active problem: Recurrent urinary tract infection (disorder), since 2018-02-26.
+[C11] Active problem: Anemia (disorder), since 2019-07-04.
+[C12] Active problem: Prediabetes (finding), since 2019-07-04.
+[C13] Active problem: Full-time employment (finding), since 2026-04-30.
+[C14] Systolic blood pressure: 117 mmHg on 2026-04-30.
+[C15] Diastolic blood pressure: 90 mmHg on 2026-04-30.
+[C16] Height: 167 cm on 2026-04-30.
+[C17] Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-04-30).
+
+[D01] DOCUMENT: Sleep study report | date 2026-08-28 | author Sleep Disorders Center
+[D01.p1] Attended in-laboratory polysomnography, total sleep time 392 minutes. Patient: Yvone Dare, 44-year-old woman.
+[D01.p2] Apnea-hypopnea index (AHI) 9 events per hour overall; supine AHI higher. Nadir SpO2 87%.
+[D01.p3] Interpretation: obstructive sleep apnea, mild range.
+
+[D02] DOCUMENT: Sleep medicine clinic note | date 2026-09-12 | author Dr. M. Okafor
+[D02.p1] Reports excessive daytime sleepiness, Epworth Sleepiness Scale 13/24, unrefreshing sleep and poor concentration at work.
+[D02.p2] No history of hypertension, ischemic heart disease, arrhythmia or stroke. Blood pressure 118/74 mmHg today.
+[D02.p3] Plan: request authorization for an auto-titrating CPAP (HCPCS E0601) for an initial 90-day trial, referenced to the polysomnography dated 2026-08-28.

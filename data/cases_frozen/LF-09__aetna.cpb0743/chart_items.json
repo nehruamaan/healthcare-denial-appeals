@@ -1,0 +1,207 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Earline Kuvalis; MRN SYN-25494748; date of birth 1979-07-28; age 47; sex F; chart date 2026-10-12.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1997-09-20",
+  "text": "Active problem: Educated to high school level (finding), since 1997-09-20.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "2021-08-07",
+  "text": "Active problem: Diabetes mellitus type 2 (disorder), since 2021-08-07.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2022-08-13",
+  "text": "Active problem: Hypertriglyceridemia (disorder), since 2022-08-13.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2022-08-13",
+  "text": "Active problem: Hyperglycemia (disorder), since 2022-08-13.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2022-08-13",
+  "text": "Active problem: Metabolic syndrome X (disorder), since 2022-08-13.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2025-04-19",
+  "text": "Active problem: Full-time employment (finding), since 2025-04-19.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "problem",
+  "date": "2025-04-19",
+  "text": "Active problem: Neuropathy due to type 2 diabetes mellitus (disorder), since 2025-04-19.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "problem",
+  "date": "2026-02-14",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2026-02-14.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "problem",
+  "date": "2026-09-05",
+  "text": "Active problem: Limited social contact (finding), since 2026-09-05.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "problem",
+  "date": "2026-09-05",
+  "text": "Active problem: Stress (finding), since 2026-09-05.",
+  "tags": []
+ },
+ {
+  "id": "C12",
+  "kind": "medication",
+  "date": "2026-09-05",
+  "text": "Active medication: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet, started 2026-09-05.",
+  "tags": []
+ },
+ {
+  "id": "C13",
+  "kind": "vital",
+  "date": "2026-09-05",
+  "text": "Systolic blood pressure: 113 mmHg on 2026-09-05.",
+  "tags": []
+ },
+ {
+  "id": "C14",
+  "kind": "vital",
+  "date": "2026-09-05",
+  "text": "Diastolic blood pressure: 72 mmHg on 2026-09-05.",
+  "tags": []
+ },
+ {
+  "id": "C15",
+  "kind": "vital",
+  "date": "2026-09-05",
+  "text": "Height: 163 cm on 2026-09-05.",
+  "tags": []
+ },
+ {
+  "id": "C16",
+  "kind": "social",
+  "date": "2026-09-05",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-09-05).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-09-22",
+  "text": "Spine surgery consultation (surgeon_consult) 2026-09-22 Dr. A. Rahman",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-22",
+  "text": "Earline Kuvalis, 50-year-old woman, single-level surgical evaluation. Neurologic examination performed and documented by the surgeon today: no focal weakness, no cauda equina signs.",
+  "tags": [
+   "neurologic_exam_documented_by_surgeon"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-22",
+  "text": "Tobacco: never smoker.",
+  "tags": [
+   "tobacco_status"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-22",
+  "text": "Type 2 diabetes. HbA1c 7.2% drawn 2026-09-28, two weeks before this visit. No weakness or cauda equina signs, so no urgent surgical indication.",
+  "tags": [
+   "type2_diabetes",
+   "hba1c"
+  ]
+ },
+ {
+  "id": "D01.p4",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-09-22",
+  "text": "Neurogenic claudication with leg pain on walking and significant functional impairment. 4 months of conservative care: in-person physical therapy plus NSAIDs, within the past year. No weakness or cauda equina signs.",
+  "tags": [
+   "neurogenic_claudication_or_radicular_pain_with_functional_impairment",
+   "symptomatic_unremitting_pain_radiculopathy_or_claudication",
+   "conservative_care_months"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-09-04",
+  "text": "MRI lumbar spine and flexion-extension radiographs (imaging) 2026-09-04 Radiology",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-04",
+  "text": "Degenerative spondylolisthesis, Meyerding grade II, L4 on L5, with 5 mm of translation on flexion-extension films. Moderate to severe central canal stenosis at L4-L5 on MRI.",
+  "tags": [
+   "meyerding_grade",
+   "translation_mm",
+   "stenosis_on_imaging"
+  ]
+ },
+ {
+  "id": "D03",
+  "kind": "document_header",
+  "date": "2026-09-17",
+  "text": "Physical therapy discharge summary (pt_summary) 2026-09-17 Physical therapist",
+  "tags": []
+ },
+ {
+  "id": "D03.p1",
+  "kind": "doc_paragraph",
+  "doc": "D03",
+  "doc_type": "pt_summary",
+  "date": "2026-09-17",
+  "text": "In-person physical therapy over 4 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.",
+  "tags": [
+   "conservative_care_months",
+   "conservative_care_weeks"
+  ]
+ }
+]

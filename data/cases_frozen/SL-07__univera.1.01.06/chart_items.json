@@ -1,0 +1,158 @@
+[
+ {
+  "id": "C01",
+  "kind": "demographics",
+  "date": "",
+  "text": "Patient Florencia Pagan; MRN SYN-7c913488; date of birth 1971-10-02; age 55; sex F; chart date 2026-10-11.",
+  "tags": []
+ },
+ {
+  "id": "C02",
+  "kind": "problem",
+  "date": "1989-11-25",
+  "text": "Active problem: Received higher education (finding), since 1989-11-25.",
+  "tags": []
+ },
+ {
+  "id": "C03",
+  "kind": "problem",
+  "date": "2002-09-04",
+  "text": "Active problem: Past pregnancy history of miscarriage (situation), since 2002-09-04.",
+  "tags": []
+ },
+ {
+  "id": "C04",
+  "kind": "problem",
+  "date": "2017-10-21",
+  "text": "Active problem: Prediabetes (finding), since 2017-10-21.",
+  "tags": []
+ },
+ {
+  "id": "C05",
+  "kind": "problem",
+  "date": "2017-10-21",
+  "text": "Active problem: Anemia (disorder), since 2017-10-21.",
+  "tags": []
+ },
+ {
+  "id": "C06",
+  "kind": "problem",
+  "date": "2021-10-02",
+  "text": "Active problem: Refugee (person), since 2021-10-02.",
+  "tags": []
+ },
+ {
+  "id": "C07",
+  "kind": "problem",
+  "date": "2023-10-14",
+  "text": "Active problem: Full-time employment (finding), since 2023-10-14.",
+  "tags": []
+ },
+ {
+  "id": "C08",
+  "kind": "vital",
+  "date": "2026-10-31",
+  "text": "Systolic blood pressure: 100 mmHg on 2026-10-31.",
+  "tags": []
+ },
+ {
+  "id": "C09",
+  "kind": "vital",
+  "date": "2026-10-31",
+  "text": "Diastolic blood pressure: 80 mmHg on 2026-10-31.",
+  "tags": []
+ },
+ {
+  "id": "C10",
+  "kind": "vital",
+  "date": "2026-10-31",
+  "text": "Height: 166 cm on 2026-10-31.",
+  "tags": []
+ },
+ {
+  "id": "C11",
+  "kind": "social",
+  "date": "2026-10-31",
+  "text": "Tobacco smoking status: Never smoked tobacco (finding) (recorded 2026-10-31).",
+  "tags": []
+ },
+ {
+  "id": "D01",
+  "kind": "document_header",
+  "date": "2026-10-04",
+  "text": "CPAP compliance download, 30-day period (pap_download) 2026-10-04 DME supplier",
+  "tags": []
+ },
+ {
+  "id": "D01.p1",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "pap_download",
+  "date": "2026-10-04",
+  "text": "Report period: 2026-09-04 to 2026-10-04 (30 consecutive days), device auto-CPAP, serial redacted.",
+  "tags": [
+   "pap_window"
+  ]
+ },
+ {
+  "id": "D01.p2",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "pap_download",
+  "date": "2026-10-04",
+  "text": "Percent of nights with device use: 72%. Average usage 4.5 hours per night of use.",
+  "tags": [
+   "pap_pct_nights_used",
+   "pap_avg_hours_per_24h"
+  ]
+ },
+ {
+  "id": "D01.p3",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "pap_download",
+  "date": "2026-10-04",
+  "text": "Residual AHI on therapy 2.5 events per hour; leak within acceptable range.",
+  "tags": [
+   "ahi_improved_during_trial"
+  ]
+ },
+ {
+  "id": "D02",
+  "kind": "document_header",
+  "date": "2026-10-06",
+  "text": "Sleep medicine 90-day follow-up (clinic_note) 2026-10-06 Dr. P. Banerjee",
+  "tags": []
+ },
+ {
+  "id": "D02.p1",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-10-06",
+  "text": "Initial 90-day CPAP trial completed. Baseline AHI was 18 events per hour; residual AHI on device is now low, an improvement.",
+  "tags": [
+   "ahi_improved_during_trial"
+  ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-10-06",
+  "text": "Daytime sleepiness and morning headaches have resolved; patient reports feeling rested.",
+  "tags": [
+   "symptoms_resolved_during_trial"
+  ]
+ },
+ {
+  "id": "D02.p3",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "clinic_note",
+  "date": "2026-10-06",
+  "text": "Plan: request continuation of CPAP coverage after the 90-day trial.",
+  "tags": []
+ }
+]
