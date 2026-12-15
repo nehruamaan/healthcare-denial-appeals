@@ -13,6 +13,9 @@ from .retrieval import store
 
 STATE = RESULTS / "run_state.jsonl"
 PILOT = ["SL-01", "SL-04", "SL-08", "BA-01", "BA-02", "BA-04", "BA-10", "LF-02", "LF-03", "LF-07"]  # all 8 policies
+# Baseline calls on these policies cost 100K-160K prompt tokens each and drain the free daily quota.
+# They are deferred (not deleted): run them last with --include-heavy. Agent calls (~5K tokens) are unaffected.
+HEAVY = {"aetna.cpb0157", "aetna.cpb0743", "cigna.cp0051"}
 VARIAB = ["SL-02", "SL-07", "SL-09", "BA-03", "BA-06", "BA-09", "LF-01", "LF-05", "LF-08", "LF-10"]
 
 
@@ -45,9 +48,16 @@ def done_ids() -> set[str]:
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--set", required=True); ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--dry", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--include-heavy", action="store_true", help="also run the deferred heavy-policy baseline calls"); a = ap.parse_args()
     RESULTS.mkdir(parents=True, exist_ok=True)
     todo = [j for j in jobs(a.set) if j["job"] not in done_ids()]
+    heavy = [j for j in todo if j["arm"] == "baseline" and j["policy"] in HEAVY]
+    if not a.include_heavy:
+        todo = [j for j in todo if j not in heavy]
+        if heavy: print(f"deferred {len(heavy)} heavy baseline calls (rerun with --include-heavy at the end)")
+    else:
+        todo = [j for j in todo if j not in heavy] + heavy   # heavy last
     if a.limit: todo = todo[:a.limit]
     print(f"{len(todo)} calls to run (RPM-bound ETA ~{len(todo) * 13 / 60:.0f} min)")
     if a.dry: return
