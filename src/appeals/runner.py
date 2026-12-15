@@ -43,7 +43,8 @@ def jobs(which: str) -> list[dict]:
 
 def done_ids() -> set[str]:
     if not STATE.exists(): return set()
-    return {json.loads(l)["job"] for l in STATE.read_text().splitlines() if l.strip()}
+    rows = [json.loads(l) for l in STATE.read_text().splitlines() if l.strip()]
+    return {r["job"] for r in rows if r["status"] != "PARSE_FAIL"}   # parse failures are retried
 
 
 def main():
