@@ -15,7 +15,8 @@ SCORED_SEPARATELY = {"SL-06"}
 
 def load(set_name=None):
     rows = [json.loads(l) for l in (RESULTS / "run_state.jsonl").read_text().splitlines() if l.strip()]
-    return [r for r in rows if set_name in (None, r["set"])]
+    last = {r["job"]: r for r in rows}      # later records (retries) replace earlier ones
+    return [r for r in last.values() if set_name in (None, r["set"])]
 
 
 def map_baseline(gold_crit: dict, out_items: list[dict], excerpts: dict[str, str]):

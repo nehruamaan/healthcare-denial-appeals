@@ -55,7 +55,7 @@ class GeminiClient:
             raise QuotaTooSmall(f"{est} tokens > per-minute cap {self.tpm}")
         cfg = types.GenerateContentConfig(
             system_instruction=system, temperature=0.0, seed=7,
-            response_mime_type="application/json", response_schema=schema, max_output_tokens=16000)
+            response_mime_type="application/json", response_schema=schema, max_output_tokens=48000)
         delay = 20
         for attempt in range(1, max_retries + 1):
             self._wait(est)
