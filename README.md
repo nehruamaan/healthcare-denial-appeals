@@ -62,6 +62,8 @@ PYTHONPATH=src uv run python eval/score.py pilot
 
 Python 3.13 is required here. On this machine 3.11 failed the TLS handshake to the Gemini API.
 
+Heavy baseline calls are deferred by default: the baseline arm on Aetna CPB 0157 (about 160K tokens), Aetna CPB 0743 (about 120K) and Cigna CP 0051 (about 100K) uses most of the free daily quota. They are skipped unless you pass `--include-heavy`, which runs them last. Agent calls on those policies (about 5K tokens) still run. Until the deferred calls are done, baseline results on those 3 policies are missing and any comparison must say so.
+
 The runner is sequential and resumable. Each call is appended to `eval/results/run_state.jsonl`. On a daily-quota error it stops cleanly; rerun the same command to continue.
 
 ## Metrics
