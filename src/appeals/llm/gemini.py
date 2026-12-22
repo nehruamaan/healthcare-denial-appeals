@@ -3,6 +3,7 @@
 Latency reported is API time only (throttle waits excluded)."""
 from __future__ import annotations
 import os, time, json, collections
+import httpx
 from dataclasses import dataclass
 from google import genai
 from google.genai import types, errors
@@ -62,6 +63,8 @@ class GeminiClient:
             t0 = time.time()
             try:
                 r = self.client.models.generate_content(model=self.model, contents=user, config=cfg)
+            except (httpx.HTTPError, OSError):      # network reset/timeout: back off and retry
+                time.sleep(delay); delay = min(delay * 2, 300); continue
             except errors.APIError as e:
                 msg = str(e)
                 if e.code == 429 and ("PerDay" in msg or "per day" in msg.lower()):
