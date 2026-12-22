@@ -72,6 +72,8 @@ def main():
             rec.update(status="ok" if r["output"] else "PARSE_FAIL", result=r)
         except QuotaTooSmall as e:
             rec.update(status="QUOTA_TOO_SMALL", error=str(e))
+        except RuntimeError as e:   # retries exhausted (API unavailable): stop cleanly, job stays undone
+            print("Stopping:", e, "- rerun to resume."); break
         except DailyQuotaExhausted as e:
             print("Daily quota exhausted; rerun later to resume.", e); break
         with STATE.open("a") as f: f.write(json.dumps(rec, default=str) + "\n")
