@@ -28,7 +28,8 @@ class GeminiClient:
         self.model = model or os.environ["GEMINI_MODEL"]
         self.rpm = rpm or int(os.environ.get("RPM", 5))
         self.tpm = tpm or int(os.environ.get("TPM", 250000))
-        self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+        self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"],
+                                   http_options=types.HttpOptions(timeout=240_000))   # ms; a stalled connection becomes a retry
         self._calls: collections.deque = collections.deque()    # (t, tokens)
 
     def verify_model(self) -> None:
@@ -63,13 +64,15 @@ class GeminiClient:
             t0 = time.time()
             try:
                 r = self.client.models.generate_content(model=self.model, contents=user, config=cfg)
-            except (httpx2.HTTPError, OSError):      # network reset/timeout: back off and retry
+            except (httpx2.HTTPError, OSError) as e:      # network reset/timeout: back off and retry
+                print(f"  retry {attempt}/{max_retries}: {type(e).__name__}, waiting {delay}s", flush=True)
                 time.sleep(delay); delay = min(delay * 2, 300); continue
             except errors.APIError as e:
                 msg = str(e)
                 if e.code == 429 and ("PerDay" in msg or "per day" in msg.lower()):
                     raise DailyQuotaExhausted(msg[:300])
                 if e.code in (429, 500, 503, 504):
+                    print(f"  retry {attempt}/{max_retries}: HTTP {e.code}, waiting {delay}s", flush=True)
                     self._calls.append((time.time(), est))
                     time.sleep(delay); delay = min(delay * 2, 300); continue
                 raise
