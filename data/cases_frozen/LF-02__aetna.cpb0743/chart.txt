@@ -26,3 +26,4 @@ SYNTHETIC PATIENT CHART, case LF-02 (all content is synthetic; no real patient d
 
 [D02] DOCUMENT: Standing full-length spine radiographs | date 2026-08-26 | author Radiology
 [D02.p1] Lumbar curve Cobb angle measured at 45 degrees; skeletally mature. No spinal cord compression.
+[D02.p2] No spondylolisthesis. Flexion-extension views show no abnormal translation or angular instability.

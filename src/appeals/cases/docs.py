@@ -150,6 +150,8 @@ def _bariatric(cid, F, R, name, age, sex, surg, h):
     c.p("The surgeon and facility are credentialed for bariatric surgery by the plan.", ("credentialed_surgeon_and_facility",))
     if cid == "BA-10":
         c.p("Behavioral health evaluation: not obtained. No psychological or behavioral evaluation is on file.", ("psychological_clearance",))
+    if cid in ("BA-04", "BA-07", "BA-09"):   # v2
+        c.p("FDA-approved weight-loss pharmacotherapy was considered and discussed during the supervised program; it was judged unlikely to achieve sufficient durable weight loss on its own.", ("pharmacotherapy_considered",))
     docs.append(c)
     months = F["supervised_program_months_without_gaps"]
     sessions = F["behavioral_program_sessions"]
@@ -207,6 +209,8 @@ def _lumbar(cid, F, pw, R, name, age, sex, surg):
         c.p(f"Progressive adult idiopathic scoliosis with functional impairment (cannot stand more than 20 minutes or walk a block). {F['conservative_care_months']} months of conservative care with in-person physical therapy and NSAIDs within the past year, without relief.", ("functional_impairment", "conservative_care_months"))
         im = Doc(cid, n(), "imaging", "Standing full-length spine radiographs", _ago(R, 40), "Radiology")
         im.p(f"Lumbar curve Cobb angle measured at {F['cobb_angle']} degrees; skeletally mature. No spinal cord compression.", ("cobb_angle",))
+        if cid in ("LF-01", "LF-02"):   # v2
+            im.p("No spondylolisthesis. Flexion-extension views show no abnormal translation or angular instability.", ("meyerding_grade", "translation_mm"))
         docs += [c, im]
     elif cid == "LF-10":
         c.p("Three years of chronic low back pain without leg symptoms. Has completed 12 months of conservative care including in-person physical therapy and NSAIDs within the past year.", ("conservative_care_months", "cnlbp_only"))
@@ -223,6 +227,8 @@ def _lumbar(cid, F, pw, R, name, age, sex, surg):
             im = Doc(cid, n(), "imaging", "Lumbar radiographs with flexion-extension views", _ago(R, 38), "Radiology")
             gr = {1: "I", 2: "II"}[F["meyerding_grade"]]
             im.p(f"Pars interarticularis defect at L5 (isthmic spondylolisthesis) seen on the lateral radiograph. Meyerding grade {gr} anterolisthesis of L5 on S1; {F['translation_mm']} mm of translation between flexion and extension.", ("pars_defect_on_xray", "meyerding_grade", "translation_mm"))
+            if cid == "LF-06":   # v2
+                im.p("No scoliosis on standing views.", ("cobb_angle",))
         else:  # degenerative spondylolisthesis with stenosis (LF-08/09)
             c.p(f"Neurogenic claudication with leg pain on walking and significant functional impairment. {mon} months of conservative care: in-person physical therapy plus NSAIDs, within the past year. No weakness or cauda equina signs.", ("neurogenic_claudication_or_radicular_pain_with_functional_impairment", "symptomatic_unremitting_pain_radiculopathy_or_claudication", "conservative_care_months"))
             im = Doc(cid, n(), "imaging", "MRI lumbar spine and flexion-extension radiographs", _ago(R, 38), "Radiology")

@@ -16,6 +16,7 @@ PILOT = ["SL-01", "SL-04", "SL-08", "BA-01", "BA-02", "BA-04", "BA-10", "LF-02",
 # Baseline calls on these policies cost 100K-160K prompt tokens each and drain the free daily quota.
 # They are deferred (not deleted): run them last with --include-heavy. Agent calls (~5K tokens) are unaffected.
 HEAVY = {"aetna.cpb0157", "aetna.cpb0743", "cigna.cp0051"}
+V2_CASES = ["BA-04", "BA-07", "BA-09", "LF-01", "LF-02", "LF-06"]
 VARIAB = ["SL-02", "SL-07", "SL-09", "BA-03", "BA-06", "BA-09", "LF-01", "LF-05", "LF-08", "LF-10"]
 
 
@@ -30,6 +31,8 @@ def jobs(which: str) -> list[dict]:
         for c, p in PRACTICE.items(): pair(c, p, "practice")
     elif which == "pilot":
         for c in PILOT: pair(c, PAIRS[c], "pilot")
+    elif which == "v2":      # dataset v2: only the cases whose charts changed
+        for c in V2_CASES: pair(c, PAIRS[c], "v2")
     elif which == "main":
         for c, p in PAIRS.items(): pair(c, p, "main")
     elif which == "variability":

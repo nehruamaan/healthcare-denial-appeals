@@ -21,6 +21,7 @@ SYNTHETIC PATIENT CHART, case LF-06 (all content is synthetic; no real patient d
 
 [D02] DOCUMENT: Lumbar radiographs with flexion-extension views | date 2026-09-01 | author Radiology
 [D02.p1] Pars interarticularis defect at L5 (isthmic spondylolisthesis) seen on the lateral radiograph. Meyerding grade I anterolisthesis of L5 on S1; 2 mm of translation between flexion and extension.
+[D02.p2] No scoliosis on standing views.
 
 [D03] DOCUMENT: Physical therapy discharge summary | date 2026-09-14 | author Physical therapist
 [D03.p1] In-person physical therapy over 4 months, attended all scheduled visits. Discharged without sustained improvement; recommends surgical opinion.

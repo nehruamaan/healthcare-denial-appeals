@@ -168,6 +168,17 @@
   ]
  },
  {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-09-01",
+  "text": "No scoliosis on standing views.",
+  "tags": [
+   "cobb_angle"
+  ]
+ },
+ {
   "id": "D03",
   "kind": "document_header",
   "date": "2026-09-14",

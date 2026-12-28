@@ -187,6 +187,17 @@
   ]
  },
  {
+  "id": "D01.p7",
+  "kind": "doc_paragraph",
+  "doc": "D01",
+  "doc_type": "surgeon_consult",
+  "date": "2026-10-14",
+  "text": "FDA-approved weight-loss pharmacotherapy was considered and discussed during the supervised program; it was judged unlikely to achieve sufficient durable weight loss on its own.",
+  "tags": [
+   "pharmacotherapy_considered"
+  ]
+ },
+ {
   "id": "D02",
   "kind": "document_header",
   "date": "2026-09-21",

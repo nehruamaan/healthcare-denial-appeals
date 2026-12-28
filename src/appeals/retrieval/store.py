@@ -57,6 +57,33 @@ CREATE VIRTUAL TABLE chart_fts USING fts5(case_key UNINDEXED, item_id UNINDEXED,
 _DOCTYPE = re.compile(r"\(([a-z_]+)\)")
 
 
+def load_case(con, case_dir) -> None:
+    """(Re)load one frozen case's chart items. Tags are deliberately dropped."""
+    con.execute("DELETE FROM chart_items WHERE case_key=?", (case_dir.name,))
+    con.execute("DELETE FROM chart_fts WHERE case_key=?", (case_dir.name,))
+    items = json.loads((case_dir / "chart_items.json").read_text())
+    doc_type: dict[str, str] = {}
+    for it in items:
+        if it["kind"] == "document_header":
+            m = _DOCTYPE.search(it["text"])
+            doc_type[it["id"]] = m.group(1) if m else ""
+    vecs = embed([it["text"] for it in items])
+    for it, v in zip(items, vecs):
+        doc_id = it["id"].split(".")[0] if it["id"].startswith("D") else ""
+        con.execute("INSERT INTO chart_items VALUES(?,?,?,?,?,?,?,?)",
+                    (case_dir.name, it["id"], it["kind"], it["date"], doc_id, doc_type.get(doc_id, ""),
+                     it["text"], v.tobytes()))
+        con.execute("INSERT INTO chart_fts VALUES(?,?,?)", (case_dir.name, it["id"], it["text"]))
+
+
+def refresh(case_ids: list[str], path=DB_PATH) -> None:
+    con = connect(path)
+    for c in case_ids:
+        for d in FROZEN.glob(c + "__*"):
+            load_case(con, d)
+    con.commit(); con.close()
+
+
 def build(path=DB_PATH) -> None:
     if path.exists():
         path.unlink()
@@ -85,23 +112,9 @@ def build(path=DB_PATH) -> None:
                          c["page"], c.get("section"), c["excerpt"], c["status"], c["ambiguity"], json.dumps(c, default=str)))
         for n in d.get("not_required", []):
             con.execute("INSERT INTO not_required VALUES(?,?,?)", (key, n.get("pathway"), n["text"]))
-    # chart items per frozen case (tags deliberately dropped)
     for case_dir in sorted(FROZEN.iterdir()):
-        if not case_dir.is_dir():
-            continue
-        items = json.loads((case_dir / "chart_items.json").read_text())
-        doc_type: dict[str, str] = {}
-        for it in items:
-            if it["kind"] == "document_header":
-                m = _DOCTYPE.search(it["text"])
-                doc_type[it["id"]] = m.group(1) if m else ""
-        vecs = embed([it["text"] for it in items])
-        for it, v in zip(items, vecs):
-            doc_id = it["id"].split(".")[0] if it["id"].startswith("D") else ""
-            con.execute("INSERT INTO chart_items VALUES(?,?,?,?,?,?,?,?)",
-                        (case_dir.name, it["id"], it["kind"], it["date"], doc_id, doc_type.get(doc_id, ""),
-                         it["text"], v.tobytes()))
-            con.execute("INSERT INTO chart_fts VALUES(?,?,?)", (case_dir.name, it["id"], it["text"]))
+        if case_dir.is_dir():
+            load_case(con, case_dir)
     con.commit()
     n = {t: con.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
          for t in ("policy_clauses", "criteria", "not_required", "chart_items")}

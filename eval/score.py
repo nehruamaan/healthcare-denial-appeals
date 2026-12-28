@@ -16,6 +16,10 @@ SCORED_SEPARATELY = {"SL-06"}
 def load(set_name=None):
     rows = [json.loads(l) for l in (RESULTS / "run_state.jsonl").read_text().splitlines() if l.strip()]
     last = {r["job"]: r for r in rows}      # later records (retries) replace earlier ones
+    if set_name == "v2":     # main run, with the changed cases replaced by their v2 reruns
+        new = [r for r in last.values() if r["set"] == "v2"]
+        changed = {(r["case"], r["arm"]) for r in new}
+        return [r for r in last.values() if r["set"] == "main" and (r["case"], r["arm"]) not in changed] + new
     return [r for r in last.values() if set_name in (None, r["set"])]
 
 

@@ -194,5 +194,17 @@
   "tags": [
    "cobb_angle"
   ]
+ },
+ {
+  "id": "D02.p2",
+  "kind": "doc_paragraph",
+  "doc": "D02",
+  "doc_type": "imaging",
+  "date": "2026-08-26",
+  "text": "No spondylolisthesis. Flexion-extension views show no abnormal translation or angular instability.",
+  "tags": [
+   "meyerding_grade",
+   "translation_mm"
+  ]
  }
 ]

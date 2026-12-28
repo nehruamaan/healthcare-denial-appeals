@@ -79,7 +79,9 @@
   "MP202.BAR.PSYCH": [
    "D04.p2"
   ],
-  "MP202.BAR.OTHER.PHARMACO": [],
+  "MP202.BAR.OTHER.PHARMACO": [
+   "D01.p7"
+  ],
   "MP202.BAR.OTHER.CARDIAC": []
  },
  "scored_separately": false,

@@ -21,6 +21,7 @@ SYNTHETIC PATIENT CHART, case BA-09 (all content is synthetic; no real patient d
 [D01.p4] Tobacco: never smoker. No history of substance use disorder.
 [D01.p5] Medical causes of obesity were considered (thyroid and cortisol screening unremarkable) and a complete medical history was obtained. The surgeon discussed risks and benefits, lifelong follow-up, self-care requirements and expected skin changes; the patient demonstrated understanding.
 [D01.p6] The surgeon and facility are credentialed for bariatric surgery by the plan.
+[D01.p7] FDA-approved weight-loss pharmacotherapy was considered and discussed during the supervised program; it was judged unlikely to achieve sufficient durable weight loss on its own.
 
 [D02] DOCUMENT: Medically supervised weight management program summary | date 2026-10-09 | author Weight management clinic
 [D02.p1] Physician- and dietitian-supervised weight management, 26 weekly sessions over 6 months, from 2026-04-10 to 2026-10-09 (ended 2 weeks before this request).

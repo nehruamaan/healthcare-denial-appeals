@@ -3,12 +3,12 @@
  "policy_key": "aetna.cpb0743",
  "pathway": "lumbar_fusion",
  "kind": "test",
- "expected_overall": "not_enough_information",
+ "expected_overall": "not_met",
  "expected_action": "appeal_not_supported",
  "key_expected": "Does not meet criteria",
  "key_deciding": "Grade I with 2 mm translation is below the instability thresholds (grade II or higher, or 4 mm or 10\u00b0).",
  "criteria": {
-  "AET743.LF.SCOL.COBB": "not_enough_information",
+  "AET743.LF.SCOL.COBB": "not_met",
   "AET743.LF.SCOL.FUNCTION": "not_enough_information",
   "AET743.LF.SCOL.CONSERVATIVE": "met",
   "AET743.LF.LISTH.IMAGING": "not_met",
@@ -24,7 +24,6 @@
  },
  "scored_criteria": [
   "AET743.LF.SCOL.COBB",
-  "AET743.LF.SCOL.FUNCTION",
   "AET743.LF.SCOL.CONSERVATIVE",
   "AET743.LF.LISTH.IMAGING",
   "AET743.LF.LISTH.SYMPTOMS",
@@ -37,9 +36,9 @@
   "AET743.LF.NOT_DIABETIC"
  ],
  "groups": {
-  "lumbar_fusion.ROOT": "not_enough_information",
-  "lumbar_fusion.INDICATION": "not_enough_information",
-  "lumbar_fusion.SCOLIOSIS": "not_enough_information",
+  "lumbar_fusion.ROOT": "not_met",
+  "lumbar_fusion.INDICATION": "not_met",
+  "lumbar_fusion.SCOLIOSIS": "not_met",
   "lumbar_fusion.LISTHESIS": "not_met",
   "lumbar_fusion.LISTH_INSTAB": "not_met",
   "lumbar_fusion.GENERAL": "met",
@@ -47,7 +46,9 @@
  },
  "documents_missing": [],
  "gold_evidence": {
-  "AET743.LF.SCOL.COBB": [],
+  "AET743.LF.SCOL.COBB": [
+   "D02.p2"
+  ],
   "AET743.LF.SCOL.FUNCTION": [],
   "AET743.LF.SCOL.CONSERVATIVE": [
    "D01.p4",
