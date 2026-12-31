@@ -1,0 +1,2 @@
+baseline  n=29 action_acc=0.97 crit_acc=0.76 faith=0.80 false_supported=0 false_not_supported=0 invented=0 bad_quotes=26 med_tokens=12794 med_lat=107s
+agent     n=29 action_acc=1.00 crit_acc=0.99 faith=1.00 false_supported=0 false_not_supported=0 invented=0 bad_quotes=0 med_tokens=4573 med_lat=105s

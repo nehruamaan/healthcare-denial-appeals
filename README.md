@@ -17,7 +17,7 @@ Tests whether a purpose-built, retrieval-based denial-appeal agent beats a basel
 | 30 test and 3 practice cases | done; dataset is now version 2 |
 | Retrieval, both arms, citation check, resumable runner, scorer | done |
 | Main run, version 1 (30 pairs, 60 calls) | done; frozen in `results/v1/`, git tag `results-v1` |
-| Version 2 reruns (6 corrected cases, 12 calls) | 11 of 12; the baseline on LF-06 waits on the daily quota |
+| Version 2 reruns (6 corrected cases, 12 calls) | done, 12 of 12; frozen in `results/v2/` |
 | Variability and missing-policy runs | not run |
 | Local judge, blind side-by-side, timed review, paired tests | not built |
 | Cost model prices and review minutes | not filled in |
@@ -83,13 +83,13 @@ Planned but not built: local Ollama judge for letter quality and unsupported cla
 | | Baseline v1 | Agent v1 | Baseline v2 | Agent v2 |
 |---|---|---|---|---|
 | Right action | 28 of 29 | 26 of 29 | 28 of 29 | 29 of 29 |
-| Criterion accuracy (**not comparable, see below**) | 75% | 95% | 75% | 99% |
+| Criterion accuracy (**not comparable, see below**) | 75% | 95% | 76% | 99% |
 | Citation faithfulness (word-for-word check) | 0.81 | 1.00 | 0.80 | 1.00 |
 | Quotes failing the check | 23 | 0 | 26 | 0 |
 
 Median prompt tokens in version 1: baseline 12.8K, agent 4.6K.
 
-**Version 2 is not an independent test.** Six charts were missing facts that the answer key relied on. They were corrected after the version 1 results had been seen. One rerun is outstanding, so the version 1 baseline answer for LF-06 is scored against the new key.
+**Version 2 is not an independent test.** Six charts were missing facts that the answer key relied on. They were corrected after the version 1 results had been seen.
 
 **The criterion accuracy gap mostly comes from scoring.** The agent is given the rule checklist. The baseline writes its own, often putting several rules in one line, and that one status is then graded against each rule it matches.
 
@@ -104,7 +104,6 @@ The 65 one-to-one criteria were picked out after the run and are probably the ea
 
 ## Open items
 
-- Finish the last version 2 call.
 - Give the baseline the same checklist so criterion accuracy can be compared fairly (a new prompt version).
 - Run the missing-policy and variability sets.
 - Second-pass review of the criteria and the answer key.
