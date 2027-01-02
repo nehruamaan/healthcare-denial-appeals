@@ -2,6 +2,39 @@
 
 A retrieval-based agent that reads an insurance denial, checks the patient chart against the payer's medical policy rule by rule, and drafts an appeal for a clinician to approve. It is evaluated against a general-purpose model call given the same chart and policy, to inform a build / buy / extend decision for a health system.
 
+## The idea
+
+Most of the work in an appeal is matching: finding the payer's rule, finding the fact in the chart that answers it, and citing both. This project gives that work to AI and leaves the judgment with clinicians. The question it tests is **whether a hospital gains anything by building a purpose-built agent, compared with giving the same documents to a general model.**
+
+## Why it matters
+
+- **Denials are expensive to fight.** Hospitals spent an average of $57.23 per denied claim in 2023, up from $43.84 a year earlier, and about 70% of denials were eventually overturned ([Premier](https://premierinc.com/newsroom/blog/claims-adjudication-costs-providers-25-7-billion)).
+- **Most denials are never challenged.** In Medicare Advantage, 11.5% of denied prior authorization requests were appealed in 2024, yet 80.7% of those appeals succeeded at least in part ([KFF](https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/)).
+- **It takes dedicated staff.** Northwell Health's CEO describes about 400 employees whose sole job is fighting denials, with over 90% overturned ([Fortune](https://fortune.com/2026/11/10/google-gemini-for-healthcare-and-hospitals-northwell-medical-costs-affordability-insurance/)).
+
+## What it aims to improve
+
+| Today | With the agent |
+|---|---|
+| Staff search long policies for the rules that apply | The full rule set for the cited policy is retrieved exactly |
+| Evidence is gathered from the chart by hand | Each rule is paired with a chart quote and its location |
+| Gaps can surface after submission | Missing documents are flagged before the appeal is sent |
+| Checking a draft means rereading the sources | Every quote is checked word for word and cited by page |
+
+The goal is less preparation time per appeal, which makes more denials worth appealing. Timed review will measure it.
+
+## How AI should be integrated, with people in control
+
+| Step | Who does it |
+|---|---|
+| Find the policy, rules and chart evidence | AI |
+| Check quotes and combine rules | Code, so the result can be audited |
+| Flag missing documents or a missing policy | AI and code; staff resolve them |
+| Judge medical necessity, edit and approve the letter | **Clinician** |
+| Submit to the payer | **Staff, outside the tool** |
+
+Every draft is marked pending approval, and the software has no submit function. In a hospital deployment, chart access should be read-only, and reviewer edits should be logged so that errors are found and corrected.
+
 ## What has been built
 
 - **Custom hybrid retrieval:** deterministic policy and criteria filters, then keyword and semantic search within the eligible set.
@@ -45,13 +78,37 @@ The agent produced fully verifiable, criterion-level drafts from about a third o
 
 *Evaluated on synthetic patient data; clinical review of the answer key is the next validation step.*
 
+## Options for a hospital
+
+Google launched [Gemini for healthcare](https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare) in preview in November 2026, and it drafts appeals from the record and the plan's policy. The choice is therefore less about whether to use AI than about which parts a hospital should own.
+
+| | Subscribe: Gemini for healthcare | Build: this agent on a pay-per-use model | Build: tuned local model |
+|---|---|---|---|
+| Model cost | No product price published; Gemini enterprise seats [start at $30 a month](https://cloud.google.com/gemini/pricing) | About $0.05 per appeal (measured tokens at [January 2027 rates](https://ai.google.dev/gemini-api/docs/pricing)) | About $44,000 a year for one always-on [cloud A100 GPU](https://cloud.google.com/products/compute/pricing/accelerator-optimized) |
+| Example | 25 seats: from $9,000 a year | 5,000 appeals: about $240 a year | Same cost at any volume the GPU can handle |
+| Other costs | Integration, training | Engineering, hosting, policy upkeep | All of those, plus tuning, validation and model operations |
+| Strengths | Connects to health records, vendor support | Control over rules, checks and audit trail | Patient data can stay in the hospital's own environment; can learn from the hospital's own appeals |
+| Check first | HIPAA terms while in preview | HIPAA agreement with the model provider | Accuracy against a hosted model |
+
+**Where a local model fits.** On model fees alone, one GPU breaks even with pay-per-use at roughly 900,000 appeals a year, so cost is not the reason to run one. The case for it is data control, a model version that does not change unexpectedly, and tuning on past appeals and their outcomes. Open medical models such as [MedGemma 2](https://developers.google.com/health-ai-developer-foundations/medgemma) run on a single 80 GB GPU, though Google notes they need further adaptation and validation. Because retrieval and checking sit outside the model here, a local model can be swapped in and scored on the same cases.
+
+## What this should tell hospitals
+
+The working recommendation, which the next steps will test:
+
+1. **Own the policy rules and the verification layer.** These hold the hospital's knowledge and make any model's output auditable.
+2. **Treat the model as replaceable.** Subscribe, pay per use or run locally, depending on volume and data requirements.
+3. **Judge tools on reviewer minutes and verifiable citations,** since staff time costs far more than model fees.
+4. **Keep approval with clinicians,** and expand only as measured accuracy supports it.
+
 ## Next steps
 
 1. Compare against a baseline given the same criteria checklist, to isolate the contribution of retrieval.
 2. Independent clinical review of the criteria and answer key.
 3. Timed, blind review of drafts to measure reviewer effort.
-4. Cost and return model for a health-system rollout.
-5. Repeat runs and missing-policy testing.
+4. Full cost and return model, including staff time and integration.
+5. Score an open medical model on the same cases, before and after tuning.
+6. Repeat runs and missing-policy testing.
 
 ## Running it
 
