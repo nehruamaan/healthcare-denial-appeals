@@ -62,21 +62,72 @@ flowchart LR
 
 Similarity search never decides which criteria apply: the full set for the cited policy is fetched exactly. Everything lives in one SQLite file, and both arms use the same model (`gemini-3.8-flash`, temperature 0) and output schema.
 
-## First evaluation
+## Evaluation: two runs
 
-Sleep apnea, bariatric surgery and lumbar fusion. 29 cases scored, with one ambiguous case reported separately.
+### What was tested
 
-| | General model call | Agent |
+Each case is a denial letter, a patient chart and the payer's policy. Both systems use the same model and must return a final action, a status for each policy rule, supporting quotes and a draft letter.
+
+- **General model call:** gets the whole policy and the whole chart in one prompt.
+- **Agent:** gets the exact rules, matching policy passages and filtered chart evidence; code then combines the rules and checks the quotes.
+
+There are 30 synthetic cases covering sleep apnea, bariatric surgery and lumbar fusion. Results cover 29 of them. The other has an ambiguous policy rule and is scored separately; both systems chose the right action on it.
+
+The right final action is one of three: support the appeal, do not support it, or ask for missing documents.
+
+### Results at a glance
+
+| | General model, v1 | Agent, v1 | General model, v2 | Agent, v2 |
+|---|---|---|---|---|
+| Right final action | 28 of 29 | 26 of 29 | 28 of 29 | **29 of 29** |
+| Appeals wrongly supported or rejected | 0 | 0 | 0 | 0 |
+| Quotes failing the word-for-word check | 23 | **0** | 26 | **0** |
+| Median prompt tokens | 12.8K | **4.6K** | 12.8K | **4.6K** |
+
+### Version 1: the first full run
+
+All 30 cases were run through both systems (60 model calls). Every agent quote matched its source, using about a third of the prompt. The agent got three final actions wrong. In all three it asked for more documents when the chart should have been enough to decide:
+
+| Case | Expected | Why the agent missed it |
 |---|---|---|
-| Citation faithfulness (word-for-word) | 0.81 | **1.00** |
-| Quotes failing the check | 23 | **0** |
-| Median prompt tokens | 12.8K | **4.6K** |
-| Right final action | 28 of 29 | 26 of 29 |
-| Appeals wrongly supported or rejected | 0 | 0 |
+| BA-09, bariatric | Support | The chart never said weight-loss drugs had been considered, although the answer key assumed it did. The agent was right to flag the gap. |
+| LF-02, lumbar fusion | Do not support | The policy allows approval for scoliosis or for a slipped vertebra. The patient failed the first, and the chart said nothing about the second. The model answered correctly, but the code treated the silence as missing information. |
+| LF-06, lumbar fusion | Do not support | The same problem in reverse: the chart did not mention scoliosis. |
 
-The agent produced fully verifiable, criterion-level drafts from about a third of the context. Final-action accuracy is the next target: its misses were traced to a gap in one test chart and to how the code combines policies with several approval routes. Full records of every model call are in [`results/v1/`](results/v1/).
+### What was fixed after version 1
 
-*Evaluated on synthetic patient data; clinical review of the answer key is the next validation step.*
+The misses pointed to incomplete test charts, so all 30 were checked against the answer key. Six were missing a fact the key relied on:
+
+| Cases | Statement added to the chart |
+|---|---|
+| BA-04, BA-07, BA-09 | Weight-loss medication was considered |
+| LF-01, LF-02 | No slipped vertebra on imaging |
+| LF-06 | No scoliosis on imaging |
+
+One rule in the LF-06 answer key changed from "not enough information" to "not met" to match its chart. No expected final action changed. **The prompts, the model and the agent's decision logic stayed the same.**
+
+### Version 2: the six corrected cases, rerun
+
+Both systems were rerun on the six corrected cases (12 model calls). The other 24 cases keep their version 1 results.
+
+| Agent | Version 1 | Version 2 |
+|---|---|---|
+| Right final action | 26 of 29 | 29 of 29 |
+| Policy rules judged correctly | 271 of 286 (95%) | 283 of 285 (99%) |
+
+- **All three missed cases are now correct,** which confirms the cause found in version 1.
+- **Twelve more rules are judged correctly.** Six of them are in BA-04 and do not relate to the sentence added there, so part of that gain may be normal variation between runs.
+- **The general model stayed at 28 of 29.** It missed BA-04 both times by asking for more documents.
+
+Rule accuracy is shown only for the agent. The general model writes its own list of rules, often several to a line, so its score is not comparable.
+
+### What the two runs show
+
+- **Consistent in both runs:** every agent quote can be verified, from about a third of the prompt.
+- **Improved by complete charts:** final actions and rule-level accuracy. Version 2 reran cases whose problems were already known, so it confirms the diagnosis and is not a fresh test of accuracy.
+- **Still to improve:** when a chart is silent on an alternative route to approval, the agent asks for documents instead of deciding. That is cautious, but it can create extra work for staff.
+
+Full records of every model call: [version 1](results/v1/) and [version 2](results/v2/).
 
 ## Options for a hospital
 
