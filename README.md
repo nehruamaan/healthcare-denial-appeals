@@ -86,7 +86,7 @@ The right final action is one of three: support the appeal, do not support it, o
 
 ### Version 1: the first full run
 
-All 30 cases were run through both systems (60 model calls). Every agent quote matched its source, using about a third of the prompt. The agent got three final actions wrong. In all three it asked for more documents when the chart should have been enough to decide:
+All 30 cases were run through both systems (60 model calls). Every agent quote matched its source, using about a third of the prompt. The agent got three final actions wrong. In all three it asked for more documents instead of deciding:
 
 | Case | Expected | Why the agent missed it |
 |---|---|---|
